@@ -1,4 +1,4 @@
-import { articleAnthropicIpo, articleBond, articleCrackgate, articleCrowdStrikeZscaler, articleEchecs, articleEpilepsie, articleFed, articleGpt6Proteines, articleGta, articleHunger, articleHungerAffiche, articleHuntingWives, articleJensen, articleLigueChampions, articleLupin, articleMotorola, articleOsta, articleRhum, articleRiemann, articleSanofiInsmed, articleSchrub, articleSooryavanshi, articleTheBody, articleVartan, articleVilleneuve, articleWickedForGood, articleDirect,
+import { articleAnthropicIpo, articleMileyMariage, articlePittJolie, articleBond, articleCrackgate, articleCrowdStrikeZscaler, articleEchecs, articleEpilepsie, articleFed, articleGpt6Proteines, articleGta, articleHunger, articleHungerAffiche, articleHuntingWives, articleJensen, articleLigueChampions, articleLupin, articleMotorola, articleOsta, articleRhum, articleRiemann, articleSanofiInsmed, articleSchrub, articleSooryavanshi, articleTheBody, articleVartan, articleVilleneuve, articleWickedForGood, articleDirect,
   articleFable,
   articleHydrogen,
 } from "./images";
@@ -133,6 +133,56 @@ export const ARTICLES: Article[] = [
       "<h2>La presse divisée, le public conquis</h2>",
       "<p>Les critiques, elles, sont partagées : le film affiche environ 68 % d'avis positifs sur Rotten Tomatoes et 56 sur 100 sur Metacritic. Le public, en revanche, a tranché : 94 % d'avis favorables sur Rotten Tomatoes et un CinemaScore de A-, supérieur au B+ du précédent préquel. Avec un budget de production estimé à 200 millions de dollars selon Collider, le film est déjà bien engagé sur la voie de la rentabilité. Prochain test dès cette semaine : le week-end de Thanksgiving, où il affrontera le nouveau film d'animation Disney, « Hexed ».</p>",
       "<p><strong>Sources :</strong> <a href='https://www.boxofficepro.com/weekend-box-office-hunger-games-sunrise-on-the-reaping-sweeps-the-competition-with-120m-debut/'>Boxoffice Pro</a> ; <a href='https://www.thewrap.com/creative-content/movies/hunger-games-sunrise-on-the-reaping-deadlifts-box-office-225-million-opening/'>TheWrap</a> ; <a href='https://ew.com/the-hunger-games-declares-victory-225-million-global-box-office-12273412'>Entertainment Weekly</a> ; <a href='https://collider.com/hunger-games-sunrise-on-the-reaping-box-office-250-million/'>Collider</a>. Photo : Gabriel Hutchinson / WikiPortraits, licence CC BY-SA 4.0, via Wikimedia Commons.</p>",
+    ],
+  },
+  {
+    id: "brad-pitt-angelina-jolie-accord-miraval-fin-guerre",
+    imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Esztergom_-_Angelina_Jolie_-_Brad_Pitt.JPG/1280px-Esztergom_-_Angelina_Jolie_-_Brad_Pitt.JPG",
+    rubrique: "cine",
+    branche: "coulisses",
+    tag: "Célébrités",
+    titre: "Brad Pitt et Angelina Jolie enterrent la hache de guerre : l'accord choc qui met fin à dix ans de bataille pour Château Miraval",
+    chapo: "C'est la fin d'une des plus longues guerres judiciaires d'Hollywood. Le mercredi 25 novembre 2026, Brad Pitt et Angelina Jolie ont annoncé un accord à l'amiable dans le procès qui les opposait depuis 2022 pour Château Miraval, le domaine viticole français acheté ensemble. Dix ans après leur séparation, les ex-« Brangelina » tournent enfin la page.",
+    image: articlePittJolie,
+    legende: "Brad Pitt et Angelina Jolie photographiés à Esztergom, en Hongrie. (Photo : Villy, CC BY-SA 3.0, via Wikimedia Commons)",
+    auteur: "Stanley Mazile",
+    date: "28 novembre 2026",
+    dateIso: "2026-11-28",
+    lecture: "4 min de lecture",
+    corps: [
+      "<p>Dix ans après leur rupture, Brad Pitt, 62 ans, et Angelina Jolie, 51 ans, ont mis fin à leur dernier grand affrontement judiciaire. Dans une déclaration commune transmise le mercredi 25 novembre 2026 par leurs représentants et relayée par CNN, People et USA Today, les deux stars annoncent avoir réglé à l'amiable le litige qui les opposait depuis février 2022 autour de Château Miraval, le domaine viticole du sud de la France qu'ils avaient acheté ensemble et où ils s'étaient mariés en 2014.</p>",
+      "<blockquote>« Nous avons réglé ce litige à l'amiable, dans le meilleur intérêt de notre famille, et nous ne ferons aucun autre commentaire. » — Déclaration commune de Brad Pitt et Angelina Jolie, transmise par leurs représentants le 25 novembre 2026 (traduction MaSt)</blockquote>",
+      "<h2>Quatre ans de procédure pour un domaine viticole</h2>",
+      "<p>Tout commence en février 2022, lorsque Brad Pitt attaque son ex-épouse en justice : selon lui, Angelina Jolie a violé leur accord en vendant sa participation de 50 % dans Miraval au groupe Stoli, le géant des spiritueux derrière la vodka Stolichnaya, sans son consentement. La contre-attaque de l'actrice fait éclater au grand jour des accusations d'abus liées au fameux incident de l'avion privé de septembre 2016 — celui qui avait précipité leur séparation —, des allégations que Brad Pitt a toujours niées. Le procès devait s'ouvrir le 4 août 2027 : il n'aura jamais lieu.</p>",
+      "<p>Leur divorce, lui, avait déjà été finalisé le 30 décembre 2024, après plus de huit ans de procédure. Le dossier Miraval restait le dernier front ouvert entre les deux ex-époux, parents de six enfants. Quelques semaines avant l'accord, le 2 novembre 2026, la justice avait encore accordé à leur plus jeune fille le changement de nom qu'elle demandait — un signe de plus que la page familiale se tournait.</p>",
+      "<h2>Ce que l'accord ne dit pas</h2>",
+      "<p>Les termes de l'arrangement n'ont pas été dévoilés : impossible de savoir, à ce stade, qui conserve quoi dans le domaine, ni si de l'argent a changé de mains. Selon Just Jared, Brad Pitt poursuivrait par ailleurs ses demandes contre Yuri Shefler, le milliardaire derrière le groupe Stoli qui avait racheté la part d'Angelina Jolie — l'accord ne réglerait donc que le conflit entre les deux ex-époux. Reste une certitude : après une décennie de procédures, le couple le plus scruté d'Hollywood a choisi la paix.</p>",
+      "<p><strong>Sources :</strong> <a href='https://www.cnn.com/2026/11/26/entertainment/angelina-jolie-brad-pitt-winery-lawsuit-scli-intl'>CNN</a> ; <a href='https://people.com/brad-pitt-and-angelina-jolie-settle-winery-legal-battle-10-years-after-split-12280668'>People</a> ; <a href='https://www.usatoday.com/story/entertainment/movies/2026/11/25/angelina-jolie-brad-pitt-winery-lawsuit-settlement/92963700007/'>USA Today</a>. Photo : Villy, licence CC BY-SA 3.0, via Wikimedia Commons.</p>",
+    ],
+  },
+  {
+    id: "miley-cyrus-mariage-maxx-morando-palm-springs",
+    imageUrl: "https://upload.wikimedia.org/wikipedia/commons/1/14/Miley_Cyrus_Lollapalooza_Argentina_2022.jpg",
+    rubrique: "cine",
+    branche: "coulisses",
+    tag: "Célébrités",
+    titre: "Miley Cyrus s'est mariée ! Le mariage surprise avec Maxx Morando à Palm Springs, dans l'ancienne maison de Frank Sinatra",
+    chapo: "La nouvelle a pris tout le monde de court. Le samedi 21 novembre 2026, Miley Cyrus, 33 ans, a épousé le batteur Maxx Morando, 28 ans, lors d'une cérémonie intime au bord d'une piscine à Palm Springs, en Californie. Robe Saint Laurent, officiant rock'n'roll et famille réunie : récit d'un mariage que la star a révélé le lendemain en photos.",
+    image: articleMileyMariage,
+    legende: "Miley Cyrus sur scène au festival Lollapalooza Argentine, en 2022. (Photo : Santi Miramon, CC BY 3.0, via Wikimedia Commons)",
+    auteur: "Stanley Mazile",
+    date: "28 novembre 2026",
+    dateIso: "2026-11-28",
+    lecture: "4 min de lecture",
+    corps: [
+      "<p>Miley Cyrus est une femme mariée. La chanteuse de 33 ans et Maxx Morando, 28 ans, batteur du groupe Liily, se sont dit « oui » le samedi 21 novembre 2026 à Palm Springs, en Californie, comme l'ont confirmé plusieurs sources au magazine People. La star a officialisé la nouvelle dès le lendemain, dimanche 22 novembre 2026, en publiant les photos officielles du mariage sur Instagram, avec une légende d'une simplicité désarmante.</p>",
+      "<blockquote>« M + M 🤍 11.21.26 » — La légende publiée par Miley Cyrus sur Instagram, le dimanche 22 novembre 2026, pour dévoiler ses photos de mariage</blockquote>",
+      "<h2>Une cérémonie au bord de la piscine, dans l'ancienne demeure de Sinatra</h2>",
+      "<p>Selon Variety, la cérémonie s'est tenue dans l'ancienne maison de Frank Sinatra à Palm Springs, au bord d'une piscine, sous une arche de fleurs blanches. Miley Cyrus portait une robe longue en soie Saint Laurent signée Anthony Vaccarello. L'officiant n'était autre que Wayne Coyne, le chanteur des Flaming Lips. Autour des mariés, la famille au complet : sa mère Tish Cyrus, son père Billy Ray Cyrus et sa sœur Noah Cyrus, ainsi qu'Elizabeth Hurley, la compagne de Billy Ray, et son fils Damian. « La nuit la plus magique », a résumé Tish Cyrus sur les réseaux sociaux.</p>",
+      "<p>Le couple a prolongé la fête de façon très personnelle : dès le dimanche 22 novembre 2026, le tatoueur Jamie Gene Lopez a dévoilé sur Instagram les tatouages assortis que les deux mariés se sont fait faire pour sceller leur union.</p>",
+      "<h2>Cinq ans d'amour et une demande au Japon</h2>",
+      "<p>Miley Cyrus et Maxx Morando sont ensemble depuis environ cinq ans. Leurs fiançailles avaient été confirmées en décembre 2025 : le batteur avait demandé la chanteuse en mariage à Kyoto, au Japon, « au tout dernier moment du tout dernier jour » d'un voyage effectué l'année précédente, comme il l'a raconté au magazine Wonderland en juillet 2026. Le mariage arrive deux mois seulement après la sortie de sa chanson « Let's Get Married » — « Marions-nous » : les fans y voient aujourd'hui un indice qu'elle leur avait glissé en pleine lumière.</p>",
+      "<p><strong>Sources :</strong> <a href='https://people.com/miley-cyrus-marries-maxx-morando-11877139'>People</a> ; <a href='https://ew.com/miley-cyrus-marries-maxx-morando-after-5-years-of-dating-12267542'>Entertainment Weekly</a> ; <a href='https://people.com/who-is-maxx-morando-miley-cyrus-husband-12274368'>People (portrait de Maxx Morando)</a>. Photo : Santi Miramon, licence CC BY 3.0, via Wikimedia Commons.</p>",
     ],
   },
   {
@@ -847,6 +897,8 @@ export const ARTICLES: Article[] = [
 ];
 
 export const FIL_INFO: string[] = [
+  "People : Brad Pitt et Angelina Jolie règlent leur guerre pour Château Miraval — accord annoncé le mercredi 25 novembre 2026, dix ans après leur séparation",
+  "People : Miley Cyrus a épousé Maxx Morando le samedi 21 novembre 2026 à Palm Springs — les photos officielles font le tour du monde",
   "IA : Google change le cerveau de son moteur de recherche — Gemini 4 Hydrogen déployé pour tous les utilisateurs, dans le monde entier",
   "Tech : Meta lance Direct, la messagerie autonome d'Instagram — utilisable même sans compte Instagram",
   "IA : Claude Fable 5.2 affole les compteurs — 1 000 agents IA créent un système d'exploitation en huit jours, Fermat formalisé en 30 heures",
@@ -861,8 +913,6 @@ export const FIL_INFO: string[] = [
   "Séries : « The Body » double son audience en 2e semaine (9,5 M de vues, +86 %) et prend la tête de Netflix",
   "Sport : six mois après son opération et une fracture du sacrum, Yann Schrub signe un retour bouleversant à Allonnes, 2e à quatre secondes de la victoire",
   "Jeux vidéo : « Danse ta vie » de Sylvie Vartan explose de 2 500 % sur Spotify grâce à GTA VI — « une surprise totale » pour la chanteuse de 82 ans",
-  "IA & santé : Meta ouvre ses modèles aux chercheurs pour traquer le foyer invisible des crises d'épilepsie",
-  "Tech : Huawei lance OSTA, sa première marque depuis Honor — l'O1 Pro (200 Mpx, 7 000 mAh) en rupture de stock dès le premier jour en version 16 Go",
 ];
 
 /** Sélection « Les plus lus » de la page d'accueil, dans l'ordre du design. */
@@ -871,5 +921,5 @@ export const TOP_IDS: string[] = [
   "claude-fable-5-2-mythos-anthropic-records",
   "the-hunting-wives-saison-2-netflix-thanksgiving",
   "crowdstrike-rachete-zscaler-439-milliards-record-cybersecurite",
-  "vaibhav-sooryavanshi-15-ans-204-runs-53-balles",
+  "brad-pitt-angelina-jolie-accord-miraval-fin-guerre",
 ];

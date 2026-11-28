@@ -3,6 +3,8 @@ import type { ContenuLang } from "../contenu";
 
 const donnees: ContenuLang = {
  "filInfo": [
+  "People : Brad Pitt ak Angelina Jolie regle lagè yo pou Château Miraval — akò a anonse mèkredi 25 novanm 2026, dis an apre separasyon yo",
+  "People : Miley Cyrus marye ak Maxx Morando samdi 21 novanm 2026 nan Palm Springs — foto ofisyèl yo ap fè tou latè",
   "IA : Google chanje sèvo motè rechèch li a — Gemini 4 Hydrogen deplwaye pou tout itilizatè, nan lemonn antye",
   "Teknoloji : Meta lanse Direct, aplikasyon mesajri Instagram la ki endepandan — ou ka itilize l menm san kont Instagram",
   "IA : Claude Fable 5.2 fè kontè yo vole — 1 000 ajan IA kreye yon sistèm operasyon nan uit jou, Fermat fòmalize nan 30 èdtan",
@@ -16,9 +18,7 @@ const donnees: ContenuLang = {
   "Sinema : « Villeneuve » depase 1,9 M$ nan box-office kebekwa a nan 12 jou — bann-annons la te fè Jacques, pitit gason Gilles la, kriye",
   "Seri : « The Body » double odyans li nan 2yèm semèn (9,5 M vi, +86 %) epi li pran tèt Netflix",
   "Espò : sis mwa apre operasyon li ak yon frakti sakrom, Yann Schrub siyen yon retou ki boulvèse moun nan Allonnes, 2yèm a kat segonn de viktwa a",
-  "Jwèt videyo : « Danse ta vie » Sylvie Vartan eksploze de 2 500 % sou Spotify gras a GTA VI — « yon sipriz total » pou chantèz 82 lane a",
-  "IA & sante : Meta louvri modèl li yo bay chèchè yo pou yo kouri dèyè fwaye envizib kriz epilepsi yo",
-  "Tek : Huawei lanse OSTA, premye mak li depi Honor — O1 Pro a (200 Mpx, 7 000 mAh) fini nan stok depi premye jou a nan vèsyon 16 Go a"
+  "Jwèt videyo : « Danse ta vie » Sylvie Vartan eksploze de 2 500 % sou Spotify gras a GTA VI — « yon sipriz total » pou chantèz 82 lane a"
  ],
  "articles": {
   "hunger-games-sunrise-on-the-reaping-225-millions-box-office": {
@@ -514,6 +514,38 @@ const donnees: ContenuLang = {
     "<h2>Fermat boukle nan 30 èdtan, twou nwa yo eliside</h2>",
     "<p>Bò syans, kontè yo vole tou. Yon premye fòmalizasyon dènye teyorèm Fermat a — tradiksyon konplè li nan yon lang òdinatè ka verifye — te mande 11 jou pou yon vèsyon rechèch Claude. Yon ekip 1 000 ajan Fable 5.2 refè l, antyèman, nan 30 èdtan, ak twa fwa mwens jeton aksyon epi yon demonstrasyon sèt fwa pi kout. Fable 5.2 rezoud tou de pwoblèm ouvè nan fizik twou nwa yo, pami yo yon kalkil yo te eskiye an 2003 epi yo pa t janm fini, epi li konsevwa depi zewo twa aparèy elektwonik ki fonksyone — kat kat kouch yo woute, bwatye yo modelize, lojisyèl yo pwograme —, tout operasyonèl san okenn modifikasyon elektrik. Sou ban tès Anthropic pibliye yo, Fable 5.2 siyen sitou 49,1 % sou FrontierCode 2.0, pi bon eskò pami modèl yo pibliye yo teste ak efò maksimòm, epi 89,3 % sou OSWorld 2.1. Epi nan sibèsekirite, Mythos 5.2 chase fay tankou okenn lòt : dapre yon konpayi sekirite Anthropic site, yon bog konfime sou sis Mythos te jwenn te chape anba tout lòt modèl fwontyè yo te teste ; modèl la rive 89,6 % sou evalyasyon entèn CVE Rediscovery a. Ba a fenk monte, yon lòt fwa ankò.</p>",
     "<p><strong>Sources :</strong> <a href='https://www.anthropic.com/claude-fable-and-mythos-5-2'>Anthropic — « Introducing Claude Fable 5.2 and Claude Mythos 5.2 », atik ofisyèl 9 novanm 2026 (seksyon Newsroom anthropic.com)</a>. Foto : TechCrunch, lisans CC BY 2.0, via Wikimedia Commons.</p>"
+   ]
+  },
+  "brad-pitt-angelina-jolie-accord-miraval-fin-guerre": {
+   "titre": "Brad Pitt ak Angelina Jolie antere rach lagè a : akò sezisman ki mete fen nan dis an batay pou Château Miraval",
+   "chapo": "Se fen youn nan lagè lajistis ki pi long nan Hollywood. Mèkredi 25 novanm 2026, Brad Pitt ak Angelina Jolie anonse yon akò an deyò tribinal nan pwosè ki te opoze yo depi 2022 pou Château Miraval, domèn diven fransè yo te achte ansanm. Dis an apre separasyon yo, ansyen « Brangelina » yo vire paj la tout bon.",
+   "tag": "Selèbrité",
+   "legende": "Brad Pitt ak Angelina Jolie, foto yo pran nan Esztergom, nan Ongri. (Foto : Villy, CC BY-SA 3.0, sou Wikimedia Commons)",
+   "corps": [
+    "<p>Dis an apre yo te separe, Brad Pitt, 62 an, ak Angelina Jolie, 51 an, mete fen nan dènye gwo batay lajistis yo. Nan yon deklarasyon ansanm reprezantan yo te pase mèkredi 25 novanm 2026, epi CNN, People ak USA Today te rapòte l, de vedèt yo anonse yo regle an zanmi konfli ki te opoze yo depi fevriye 2022 pou Château Miraval, domèn diven nan sid Lafrans yo te achte ansanm epi kote yo te marye an 2014.</p>",
+    "<blockquote>« Nou regle konfli sa a an zanmi, nan pi bon enterè fanmi nou, epi nou p ap fè okenn lòt kòmantè. » — Deklarasyon ansanm Brad Pitt ak Angelina Jolie, reprezantan yo te pase l 25 novanm 2026 (tradiksyon MaSt)</blockquote>",
+    "<h2>Kat an pwosè pou yon domèn diven</h2>",
+    "<p>Tout bagay te kòmanse an fevriye 2022, lè Brad Pitt te pote plent kont ansyen madanm li : dapre li, Angelina Jolie te vyole akò yo lè l te vann pati 50 % li nan Miraval bay gwoup Stoli, gran konpayi alkòl ki dèyè vodka Stolichnaya a, san konsantman li. Kont-atak aktris la te fè akizasyon abi ki gen rapò ak ensidan avyon prive septanm 2016 la — sa k te lakòz separasyon yo a — soti nan limyè ; Brad Pitt toujou demanti akizasyon sa yo. Pwosè a te dwe kòmanse 4 out 2027 : li p ap janm fèt.</p>",
+    "<p>Divòs yo te fini depi 30 desanm 2024, apre plis pase uit an pwosedi. Dosye Miraval la te rete dènye fwon ki te louvri ant de ansyen marye yo, paran sis pitit. Kèk semèn anvan akò a, 2 novanm 2026, lajistis te akòde pi jèn pitit fi yo chanjman non li te mande a — yon lòt siy paj fanmi an t ap vire.</p>",
+    "<h2>Sa akò a pa di</h2>",
+    "<p>Kondisyon akò a pa devwale : nan etap sa a, nou pa ka konnen kilès k ap kenbe kisa nan domèn nan, ni si lajan te chanje men. Dapre Just Jared, Brad Pitt ta kontinye pouswiv reklamasyon l yo kont Yuri Shefler, milyadè ki dèyè gwoup Stoli a ki te achte pati Angelina Jolie a — akò a ta regle sèlman konfli ant de ansyen marye yo. Yon sèl sètitid rete : apre dis an pwosedi, koup Hollywood ki pi siveye a chwazi lapè.</p>",
+    "<p><strong>Sous :</strong> <a href='https://www.cnn.com/2026/11/26/entertainment/angelina-jolie-brad-pitt-winery-lawsuit-scli-intl'>CNN</a> ; <a href='https://people.com/brad-pitt-and-angelina-jolie-settle-winery-legal-battle-10-years-after-split-12280668'>People</a> ; <a href='https://www.usatoday.com/story/entertainment/movies/2026/11/25/angelina-jolie-brad-pitt-winery-lawsuit-settlement/92963700007/'>USA Today</a>. Foto : Villy, lisans CC BY-SA 3.0, sou Wikimedia Commons.</p>"
+   ]
+  },
+  "miley-cyrus-mariage-maxx-morando-palm-springs": {
+   "titre": "Miley Cyrus marye ! Maryaj sipriz la ak Maxx Morando nan Palm Springs, nan ansyen kay Frank Sinatra",
+   "chapo": "Nouvèl la pran tout moun pa sipriz. Samdi 21 novanm 2026, Miley Cyrus, 33 an, marye ak batè Maxx Morando, 28 an, nan yon seremoni entim bò yon pisin nan Palm Springs, Kalifòni. Wòb Saint Laurent, ofisyan rock'n'roll ak tout fanmi an reyini : istwa yon maryaj vedèt la te devwale nan foto nan demen.",
+   "tag": "Selèbrité",
+   "legende": "Miley Cyrus sou sèn nan festival Lollapalooza Argentine, an 2022. (Foto : Santi Miramon, CC BY 3.0, sou Wikimedia Commons)",
+   "corps": [
+    "<p>Miley Cyrus se yon fanm marye kounye a. Chantèz 33 an an ak Maxx Morando, 28 an, batè gwoup Liily, te di « wi » samdi 21 novanm 2026 nan Palm Springs, Kalifòni, jan plizyè sous te konfime l bay magazin People. Vedèt la te ofisyalize nouvèl la nan demen menm, dimanch 22 novanm 2026, lè l te pibliye foto ofisyèl maryaj la sou Instagram, ak yon lejand ki senp anpil.</p>",
+    "<blockquote>« M + M 🤍 11.21.26 » — Lejand Miley Cyrus te pibliye sou Instagram, dimanch 22 novanm 2026, pou l devwale foto maryaj li yo</blockquote>",
+    "<h2>Yon seremoni bò pisin, nan ansyen kay Sinatra</h2>",
+    "<p>Dapre Variety, seremoni an te fèt nan ansyen kay Frank Sinatra nan Palm Springs, bò yon pisin, anba yon ach flè blan. Miley Cyrus te mete yon wòb long an swa Saint Laurent, Anthony Vaccarello te siyen l. Ofisyan an se te Wayne Coyne, chantè Flaming Lips yo. Bò kote marye yo, tout fanmi an : manman l Tish Cyrus, papa l Billy Ray Cyrus ak sè l Noah Cyrus, epi Elizabeth Hurley, konpay Billy Ray, ak pitit gason l Damian. « Pi bèl nuit majik la », Tish Cyrus te rezime sou rezo sosyal yo.</p>",
+    "<p>Koup la te kontinye fèt la nan yon fason trè pèsonèl : dimanch 22 novanm 2026, tatouè Jamie Gene Lopez te devwale sou Instagram tatouyaj parèy de nouvo marye yo te fè pou sele inyon yo.</p>",
+    "<h2>Senkan lanmou ak yon demann maryaj nan Japon</h2>",
+    "<p>Miley Cyrus ak Maxx Morando ansanm depi anviwon senkan. Fiyansay yo te konfime an desanm 2025 : batè a te mande chantèz la maryaj nan Kyoto, nan Japon, « nan dènye moman dènye jou a » nan yon vwayaj li te fè ane anvan an, jan l te rakonte l bay magazin Wonderland an jiyè 2026. Maryaj la rive sèlman de mwa apre soti chante l « Let's Get Married » — « Ann marye » — : fanatik yo wè ladan l jodi a yon endis li te kite pou yo an plen limyè.</p>",
+    "<p><strong>Sous :</strong> <a href='https://people.com/miley-cyrus-marries-maxx-morando-11877139'>People</a> ; <a href='https://ew.com/miley-cyrus-marries-maxx-morando-after-5-years-of-dating-12267542'>Entertainment Weekly</a> ; <a href='https://people.com/who-is-maxx-morando-miley-cyrus-husband-12274368'>People (pòtrè Maxx Morando)</a>. Foto : Santi Miramon, lisans CC BY 3.0, sou Wikimedia Commons.</p>"
    ]
   }
  },

@@ -3,6 +3,8 @@ import type { ContenuLang } from "../contenu";
 
 const donnees: ContenuLang = {
  "filInfo": [
+  "People: Brad Pitt e Angelina Jolie encerram a guerra pelo Château Miraval — acordo anunciado na quarta-feira, 25 de novembro de 2026, dez anos após a separação",
+  "People: Miley Cyrus casou-se com Maxx Morando no sábado, 21 de novembro de 2026, em Palm Springs — as fotos oficiais correm o mundo",
   "IA: a Google muda o cérebro do seu motor de busca — Gemini 4 Hydrogen lançado para todos os utilizadores, no mundo inteiro",
   "Tech: a Meta lança o Direct, a aplicação de mensagens autónoma do Instagram — utilizável mesmo sem conta do Instagram",
   "IA: Claude Fable 5.2 dispara os contadores — 1 000 agentes de IA criam um sistema operativo em oito dias, Fermat formalizado em 30 horas",
@@ -16,9 +18,7 @@ const donnees: ContenuLang = {
   "Cinema : « Villeneuve » ultrapassa 1,9 M$ na bilheteria do Quebec em 12 dias — o trailer fez chorar Jacques, o filho de Gilles",
   "Séries : « The Body » dobra a sua audiência na 2.ª semana (9,5 M de visualizações, +86 %) e assume a liderança da Netflix",
   "Esporte : seis meses depois da sua operação e de uma fratura do sacro, Yann Schrub assina um regresso comovente em Allonnes, 2.º a quatro segundos da vitória",
-  "Videogames : « Danse ta vie » de Sylvie Vartan explode 2 500 % no Spotify graças a GTA VI — « uma surpresa total » para a cantora de 82 anos",
-  "IA & saúde : a Meta abre os seus modelos aos pesquisadores para rastrear o foco invisível das crises de epilepsia",
-  "Tech : a Huawei lança a OSTA, a sua primeira marca desde a Honor — o O1 Pro (200 Mpx, 7 000 mAh) esgotado logo no primeiro dia na versão de 16 GB"
+  "Videogames : « Danse ta vie » de Sylvie Vartan explode 2 500 % no Spotify graças a GTA VI — « uma surpresa total » para a cantora de 82 anos"
  ],
  "articles": {
   "hunger-games-sunrise-on-the-reaping-225-millions-box-office": {
@@ -514,6 +514,38 @@ const donnees: ContenuLang = {
     "<h2>Fermat fechado em 30 horas, buracos negros elucidados</h2>",
     "<p>Na ciência, os contadores também disparam. Uma primeira formalização do último teorema de Fermat — a sua tradução completa para uma linguagem verificável por computador — tinha exigido 11 dias a uma versão de investigação do Claude. Uma equipa de 1 000 agentes Fable 5.2 refez tudo, por completo, em 30 horas, com três vezes menos tokens de ação e uma demonstração sete vezes mais curta. O Fable 5.2 resolveu também dois problemas em aberto da física dos buracos negros, incluindo um cálculo esboçado em 2003 e nunca concluído, e concebeu do zero três dispositivos eletrónicos funcionais — placas de quatro camadas roteadas, caixas modeladas, software programado —, todos operacionais sem qualquer modificação elétrica. Nos testes publicados pela Anthropic, o Fable 5.2 assina nomeadamente 49,1 % no FrontierCode 2.0, a melhor pontuação dos modelos publicados testados com esforço máximo, e 89,3 % no OSWorld 2.1. E em cibersegurança, o Mythos 5.2 caça falhas como nenhum outro: segundo uma empresa de segurança citada pela Anthropic, uma em cada seis falhas confirmadas encontradas pelo Mythos tinha escapado a todos os outros modelos de fronteira testados; o modelo atinge 89,6 % na avaliação interna CVE Rediscovery. A fasquia, mais uma vez, acaba de subir.</p>",
     "<p><strong>Sources :</strong> <a href='https://www.anthropic.com/claude-fable-and-mythos-5-2'>Anthropic — «Introducing Claude Fable 5.2 and Claude Mythos 5.2», artigo oficial de 9 de novembro de 2026 (secção Newsroom de anthropic.com)</a>. Foto: TechCrunch, licença CC BY 2.0, via Wikimedia Commons.</p>"
+   ]
+  },
+  "brad-pitt-angelina-jolie-accord-miraval-fin-guerre": {
+   "titre": "Brad Pitt e Angelina Jolie enterram o machado de guerra: o acordo chocante que põe fim a dez anos de batalha pelo Château Miraval",
+   "chapo": "É o fim de uma das mais longas guerras judiciais de Hollywood. Na quarta-feira, 25 de novembro de 2026, Brad Pitt e Angelina Jolie anunciaram um acordo extrajudicial no processo que os opunha desde 2022 pelo Château Miraval, a vinícola francesa que compraram juntos. Dez anos depois da separação, os ex-«Brangelina» viram finalmente a página.",
+   "tag": "Celebridades",
+   "legende": "Brad Pitt e Angelina Jolie fotografados em Esztergom, na Hungria. (Foto: Villy, CC BY-SA 3.0, via Wikimedia Commons)",
+   "corps": [
+    "<p>Dez anos depois da rutura, Brad Pitt, de 62 anos, e Angelina Jolie, de 51, puseram fim ao seu último grande confronto judicial. Numa declaração conjunta transmitida na quarta-feira, 25 de novembro de 2026, pelos seus representantes e divulgada pela CNN, pela People e pelo USA Today, as duas estrelas anunciam ter resolvido amigavelmente o litígio que os opunha desde fevereiro de 2022 em torno do Château Miraval, a propriedade vitícola no sul de França que compraram juntos e onde se casaram em 2014.</p>",
+    "<blockquote>«Resolvemos este litígio amigavelmente, no melhor interesse da nossa família, e não faremos mais comentários.» — Declaração conjunta de Brad Pitt e Angelina Jolie, transmitida pelos seus representantes a 25 de novembro de 2026 (tradução MaSt)</blockquote>",
+    "<h2>Quatro anos de processo por uma propriedade vitícola</h2>",
+    "<p>Tudo começou em fevereiro de 2022, quando Brad Pitt processou a ex-mulher: segundo ele, Angelina Jolie violou o acordo ao vender a sua participação de 50 % no Miraval ao grupo Stoli, o gigante das bebidas espirituosas por detrás da vodka Stolichnaya, sem o seu consentimento. A contrarresposta da atriz trouxe a público acusações de abusos ligadas ao famoso incidente do avião privado de setembro de 2016 — aquele que precipitou a separação —, alegações que Brad Pitt sempre negou. O julgamento devia começar a 4 de agosto de 2027: nunca acontecerá.</p>",
+    "<p>O divórcio já tinha sido finalizado a 30 de dezembro de 2024, após mais de oito anos de processo. O caso Miraval era a última frente aberta entre os dois ex-cônjuges, pais de seis filhos. Poucas semanas antes do acordo, a 2 de novembro de 2026, a justiça concedeu ainda à filha mais nova a mudança de nome que ela pedira — mais um sinal de que a página familiar estava a virar.</p>",
+    "<h2>O que o acordo não diz</h2>",
+    "<p>Os termos do entendimento não foram divulgados: nesta fase, é impossível saber quem fica com o quê na propriedade, nem se houve dinheiro a mudar de mãos. Segundo o Just Jared, Brad Pitt continuará a avançar com as suas ações contra Yuri Shefler, o bilionário por detrás do grupo Stoli que comprou a parte de Angelina Jolie — o acordo resolveria, assim, apenas o conflito entre os dois ex-cônjuges. Resta uma certeza: depois de uma década de processos, o casal mais observado de Hollywood escolheu a paz.</p>",
+    "<p><strong>Fontes:</strong> <a href='https://www.cnn.com/2026/11/26/entertainment/angelina-jolie-brad-pitt-winery-lawsuit-scli-intl'>CNN</a>; <a href='https://people.com/brad-pitt-and-angelina-jolie-settle-winery-legal-battle-10-years-after-split-12280668'>People</a>; <a href='https://www.usatoday.com/story/entertainment/movies/2026/11/25/angelina-jolie-brad-pitt-winery-lawsuit-settlement/92963700007/'>USA Today</a>. Foto: Villy, licença CC BY-SA 3.0, via Wikimedia Commons.</p>"
+   ]
+  },
+  "miley-cyrus-mariage-maxx-morando-palm-springs": {
+   "titre": "Miley Cyrus casou-se! O casamento surpresa com Maxx Morando em Palm Springs, na antiga casa de Frank Sinatra",
+   "chapo": "A notícia apanhou toda a gente de surpresa. No sábado, 21 de novembro de 2026, Miley Cyrus, de 33 anos, casou-se com o baterista Maxx Morando, de 28, numa cerimónia íntima à beira de uma piscina em Palm Springs, na Califórnia. Vestido Saint Laurent, celebrante rock'n'roll e família reunida: o relato de um casamento que a estrela revelou em fotos no dia seguinte.",
+   "tag": "Celebridades",
+   "legende": "Miley Cyrus no palco do festival Lollapalooza Argentina, em 2022. (Foto: Santi Miramon, CC BY 3.0, via Wikimedia Commons)",
+   "corps": [
+    "<p>Miley Cyrus é uma mulher casada. A cantora, de 33 anos, e Maxx Morando, de 28, baterista da banda Liily, disseram «sim» no sábado, 21 de novembro de 2026, em Palm Springs, na Califórnia, como confirmaram várias fontes à revista People. A estrela oficializou a novidade logo no dia seguinte, domingo, 22 de novembro de 2026, ao publicar as fotos oficiais do casamento no Instagram, com uma legenda de uma simplicidade desarmante.</p>",
+    "<blockquote>«M + M 🤍 11.21.26» — A legenda publicada por Miley Cyrus no Instagram, no domingo, 22 de novembro de 2026, para revelar as suas fotos de casamento</blockquote>",
+    "<h2>Uma cerimónia à beira da piscina, na antiga casa de Sinatra</h2>",
+    "<p>Segundo a Variety, a cerimónia realizou-se na antiga casa de Frank Sinatra em Palm Springs, à beira de uma piscina, sob um arco de flores brancas. Miley Cyrus usou um vestido comprido de seda Saint Laurent assinado por Anthony Vaccarello. O celebrante foi nada menos que Wayne Coyne, o vocalista dos Flaming Lips. À volta dos noivos, a família completa: a mãe, Tish Cyrus, o pai, Billy Ray Cyrus, e a irmã, Noah Cyrus, além de Elizabeth Hurley, companheira de Billy Ray, e o filho dela, Damian. «A noite mais mágica», resumiu Tish Cyrus nas redes sociais.</p>",
+    "<p>O casal prolongou a festa de forma muito pessoal: no domingo, 22 de novembro de 2026, o tatuador Jamie Gene Lopez revelou no Instagram as tatuagens iguais que os dois recém-casados fizeram para selar a união.</p>",
+    "<h2>Cinco anos de amor e um pedido no Japão</h2>",
+    "<p>Miley Cyrus e Maxx Morando estão juntos há cerca de cinco anos. O noivado fora confirmado em dezembro de 2025: o baterista pedira a cantora em casamento em Quioto, no Japão, «no último momento do último dia» de uma viagem feita no ano anterior, como contou à revista Wonderland em julho de 2026. O casamento chega apenas dois meses depois do lançamento da sua canção «Let's Get Married» — «Vamos casar-nos» —: os fãs veem hoje nela uma pista que ela lhes deixara em plena luz do dia.</p>",
+    "<p><strong>Fontes:</strong> <a href='https://people.com/miley-cyrus-marries-maxx-morando-11877139'>People</a>; <a href='https://ew.com/miley-cyrus-marries-maxx-morando-after-5-years-of-dating-12267542'>Entertainment Weekly</a>; <a href='https://people.com/who-is-maxx-morando-miley-cyrus-husband-12274368'>People (retrato de Maxx Morando)</a>. Foto: Santi Miramon, licença CC BY 3.0, via Wikimedia Commons.</p>"
    ]
   }
  },

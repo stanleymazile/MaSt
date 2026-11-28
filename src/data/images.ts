@@ -99,3 +99,5 @@ export const articleCrowdStrikeZscaler = "https://thumb.wikimedia.org/wikipedia/
 export const articleHydrogen = "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Sundar_Pichai_%282023%29.jpg/1280px-Sundar_Pichai_%282023%29.jpg";
 export const articleDirect = "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Meta_Platforms_Headquarters_Menlo_Park_California.jpg/1280px-Meta_Platforms_Headquarters_Menlo_Park_California.jpg";
 export const articleFable = "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Dario_Amodei_at_TechCrunch_Disrupt_2023_03.jpg/1280px-Dario_Amodei_at_TechCrunch_Disrupt_2023_03.jpg";
+export const articlePittJolie = "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Esztergom_-_Angelina_Jolie_-_Brad_Pitt.JPG/1280px-Esztergom_-_Angelina_Jolie_-_Brad_Pitt.JPG";
+export const articleMileyMariage = "https://upload.wikimedia.org/wikipedia/commons/1/14/Miley_Cyrus_Lollapalooza_Argentina_2022.jpg";
