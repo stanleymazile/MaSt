@@ -92,3 +92,7 @@ export const articleSooryavanshi = "https://upload.wikimedia.org/wikipedia/commo
 export const articleAnthropicIpo = "https://upload.wikimedia.org/wikipedia/commons/9/9e/Dario_Amodei_in_2023.jpg";
 
 export const articleLigueChampions = "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Paris_Parc_des_Princes_1.jpg/1920px-Paris_Parc_des_Princes_1.jpg";
+
+export const articleHuntingWives = "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Actress_Malin_Akerman_Visits_TODAY_Show_%2850025994896%29.jpg/1920px-Actress_Malin_Akerman_Visits_TODAY_Show_%2850025994896%29.jpg";
+
+export const articleCrowdStrikeZscaler = "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/150_Mathilda_Place.jpg/1920px-150_Mathilda_Place.jpg";

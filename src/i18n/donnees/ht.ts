@@ -3,6 +3,8 @@ import type { ContenuLang } from "../contenu";
 
 const donnees: ContenuLang = {
  "filInfo": [
+  "Seri : « The Hunting Wives » sezon 2 sou entènèt jedi sa a sou Netflix — uit epizòd, plis pase 20 milyon vizyonaj pou sezon 1, sezon 3 deja kòmande",
+  "Biznis : CrowdStrike achte Zscaler pou 43,9 milya dola, pi gwo akizisyon nan istwa sekirite enfòmatik la",
   "IA : Anthropic, pi gwo antre nan Bous nan istwa (81,3 milya dola), kenbe pri li yon semèn apre",
   "Foutbòl : PSG pèdi envensibilite li devan Roma (2-2) epi Bayern tonbe nan Lille — nwit foli nan Lig chanpyon",
   "IA : GPT-6 desine pwoteyin ki mache tout bon nan laboratwa — 35 design sou 322 mare sou sib yo",
@@ -440,6 +442,36 @@ const donnees: ContenuLang = {
    "legende": "Parc des Princes, teyat match nil 2-2 ant PSG ak Roma. (Foto : Валерий Дед, CC BY 3.0, via Wikimedia Commons)",
    "tag": "Foutbòl",
    "titre": "Lig chanpyon : PSG pèdi envensibilite li, Bayern tonbe nan Lille — nwit kote jeyan yo te tranble"
+  },
+  "the-hunting-wives-saison-2-netflix-thanksgiving": {
+   "titre": "« The Hunting Wives » : trilè teksan ki te rann Netflix ako a retounen pou yon sezon 2 — epi sezon 3 a deja kòmande",
+   "chapo": "Uit nouvo epizòd sou entènèt jedi sa a, 26 novanm, jou Thanksgiving : Sophie ak Margo plonje ankò nan sekrè Maple Brook yo. Apre plis pase 20 milyon vizyonaj pou premye sezon li, seri Rebecca Cutter a vin plezi koupab Amerik la.",
+   "tag": "Netflix",
+   "legende": "Malin Åkerman, alias Margo Banks nan « The Hunting Wives », pandan yon pasaj nan TODAY Show. (Foto : Anthony Quintano, CC BY 2.0, via Wikimedia Commons)",
+   "corps": [
+    "<p>Se randevou Netflix chwazi pou Thanksgiving la. Jedi sa a, 26 novanm, platfòm la mete sou entènèt uit epizòd sezon 2 « The Hunting Wives » la, trilè ewotik ak kriminèl li ki chita nan lès Texas. Sophie O'Neil (Brittany Snow), ki soti Boston, ak Margo Banks (Malin Åkerman), yon mondèn ki sediktris menm jan li danjere, jwenn yo ankò nan kè yon nouvo twal sekrè, dezi ak kadav nan Maple Brook, ti vil imajinè kote madanm modèl yo chase wikenn epi yo antere sekrè yo lasemèn.</p>",
+    "<h2>Plis pase 20 milyon vizyonaj : fenomèn ki te fèt nan ete 2025</h2>",
+    "<p>Anyen pa t predestine adaptasyon woman May Cobb la, ki te parèt an 2021, pou l vin yon fenomèn. Premye sezon an, yo te lanse l an jiyè 2025, te rasanble plis pase 20 milyon vizyonaj nan senk semèn nan Top 10 mondyal seri anglòfòn yo, dapre Netflix Tudum — pami yo 5,2 milyon depi semèn lansman li — ak yon eskò 81 % sou Rotten Tomatoes. Kreyatris ak showrunner Rebecca Cutter te avèti l deja : fen sezon 1 an te poze tout baz swit la, ak Sophie yo jwenn sou plas yon gwo krim, san l pa konn sa pou l fè.</p>",
+    "<h2>Chaserès oswa chase ?</h2>",
+    "<p>Sinopsis ofisyèl sezon 2 sa a rezime nan yon tansyon : « Sophie ak Margo nan kont, men vye sekrè ak nouvo ènmi fòse yo byento re kontre. Pandan y ap jwe jwèt danjere yo, kesyon an poze : èske se yo chaserès yo, oswa se yo yo chase ? » Jaime Ray Newman, ki jwe Callie, pi bon zanmi Margo ak madanm cherif lokal la, pwomèt yon pèsonaj « ki pi devlope » sezon sa a. Avan-premyè sezon 2 a te fèt 12 novanm nan Los Angeles.</p>",
+    "<p>Prèv Netflix kwè di nan poul ze lò li a : sezon 3 a deja kòmande, anons yo te fè nan kòmansman oktòb, plis pase yon mwa anvan difizyon sezon 2 a. Pou fanatik yo, pwogram Thanksgiving la donk tout jwenn : uit epizòd pou devore, epi sètitid Maple Brook poko fini fè mò.</p>",
+    "<p>Sous : <a href='https://www.usatoday.com/story/entertainment/tv-streaming/2026/11/25/the-hunting-wives-season-2-release-date-time/92921166007/'>USA Today</a>, <a href='https://www.tvguide.com/news/new-netflix-shows-and-movies-november-2026/'>TV Guide</a>, <a href='https://collider.com/the-hunting-wives-season-2-netflix-november-2026/'>Collider</a>, <a href='https://screenrant.com/best-new-netflix-shows-to-watch-week-november-23-2026/'>ScreenRant</a>, <a href='https://people.com/hunting-wives-jaime-ray-newman-reflects-new-career-heights-exclusive-12277288'>People</a>. Foto : Anthony Quintano, lisans CC BY 2.0, via Wikimedia Commons.</p>"
+   ]
+  },
+  "crowdstrike-rachete-zscaler-439-milliards-record-cybersecurite": {
+   "titre": "CrowdStrike vale Zscaler pou 43,9 milya dola : pi gwo akizisyon nan istwa sekirite enfòmatik la",
+   "chapo": "Yon echanj aksyon rekò, yon prim 34 % ak yon fiti jeyan ki gen plis pase 10 milya dola revni rekòman : operasyon yo anonse lendi a ini de chanpyon ameriken sekirite tèminal ak nwaj la, nan yon moman atak IA ranfòse yo ap enkyete konsèy administrasyon yo.",
+   "tag": "Sekirite enfòmatik",
+   "legende": "150 Mathilda Place, nan Sunnyvale (Kalifòni) : ansyen syèj CrowdStrike, jodi a biwo Silicon Valley li. (Foto : Coolcaesar, CC BY 4.0, via Wikimedia Commons)",
+   "corps": [
+    "<p>Sekirite enfòmatik la fèk chanje echèl. Lendi 23 novanm, CrowdStrike anonse akizisyon Zscaler pou anviwon 43,9 milya dola, antyèman an aksyon — pi gwo akizisyon yo janm reyalize nan sektè a, dapre Reuters. Akò fizyon an te siyen 22 novanm epi konsèy administrasyon de antrepriz yo te apwouve l a inanimite.</p>",
+    "<h2>1,135 aksyon CrowdStrike pou chak aksyon Zscaler</h2>",
+    "<p>Aksyonè Zscaler yo pral resevwa 1,135 aksyon CrowdStrike pou chak aksyon yo, sa vle di anviwon 260,41 dola pa aksyon sou baz pri fèmen CrowdStrike 20 novanm — yon prim anviwon 34 %. Nan fen operasyon an, aksyonè aktyèl CrowdStrike yo pral kenbe anviwon 84 % nouvo ansanm lan. Akò a prevwa frè separasyon 1,4 milya dola sou kont Zscaler nan sèten sikonstans, sitou si l ta aksepte yon òf rival.</p>",
+    "<h2>Yon jeyan ki fèt pou epòk ajan IA yo</h2>",
+    "<p>Maryaj la estratejik : platfòm Falcon CrowdStrike la veye tèminal ak sèvè yo, pandan Zero Trust Exchange Zscaler a pwoteje aksè rezo itilizatè yo, aplikasyon yo… epi kounye a ajan IA yo. Ansam, de gwoup yo pral depase 10 milya dola revni rekòman chak ane. Jay Chaudhry, fondatè Zscaler, pral kontinye dirije aktivite Zscaler a epi l pral antre nan konsèy administrasyon CrowdStrike. Yo prevwa fèmen an nan dezyèm semès egzèsis 2028 CrowdStrike la — sa vle di rive nan kòmansman 2028 — si aksyonè Zscaler yo vote epi otorite regilasyon yo bay otorizasyon.</p>",
+    "<p>Siyal yo voye bay mache a klè : pandan atak yo ap vin pi sofistike gras a entèlijans atifisyèl, defans enfòmatik la pa zafè espesyalis ankò, men zafè jeyan. Epi nouvo ansanm CrowdStrike-Zscaler a gen entansyon premye ladan yo.</p>",
+    "<p>Sous : <a href='https://www.nasdaq.com/articles/crowdstrike-acquire-zscaler-inc-all-stock-transaction-valued-approximately-439-billion'>Nasdaq (kominike ofisyèl)</a>, <a href='https://www.wsj.com/business/deals/crowdstrike-to-buy-zscaler-in-43-9-billion-stock-swap-4c926031'>The Wall Street Journal</a>, <a href='https://techcrunch.com/2026/11/23/crowdstrike-to-acquire-zscaler-for-44-billion/'>TechCrunch</a>, <a href='https://www.channelnewsasia.com/business/crowdstrike-snaps-zscaler-in-44-billion-deal-cyber-threats-mount-6574651'>Reuters via Channel News Asia</a>. Foto : Coolcaesar, lisans CC BY 4.0, via Wikimedia Commons.</p>"
+   ]
   }
  },
  "telephones": {

@@ -3,6 +3,8 @@ import type { ContenuLang } from "../contenu";
 
 const donnees: ContenuLang = {
  "filInfo": [
+  "Series: “The Hunting Wives” season 2 online this Thursday on Netflix — eight episodes, more than 20 million views for season 1, season 3 already ordered",
+  "Business: CrowdStrike buys Zscaler for $43.9 billion, the biggest acquisition in cybersecurity history",
   "AI: Anthropic, the biggest IPO in history ($81.3 billion), is holding its price one week on",
   "Football: PSG lose their invincibility against Roma (2-2) and Bayern fall at Lille — a wild night in the Champions League",
   "AI: GPT-6 designs proteins that actually work in the lab — 35 designs out of 322 latched onto their target",
@@ -440,6 +442,36 @@ const donnees: ContenuLang = {
    "legende": "The Parc des Princes, scene of the 2-2 draw between PSG and Roma. (Photo: Валерий Дед, CC BY 3.0, via Wikimedia Commons)",
    "tag": "Football",
    "titre": "Champions League: PSG lose their invincibility, Bayern fall at Lille — the night the giants trembled"
+  },
+  "the-hunting-wives-saison-2-netflix-thanksgiving": {
+   "titre": "“The Hunting Wives”: the Texan thriller that got Netflix hooked returns for a season 2 — and season 3 is already ordered",
+   "chapo": "Eight new episodes released this Thursday, November 26, Thanksgiving Day: Sophie and Margo dive back into the secrets of Maple Brook. After more than 20 million views for its first season, Rebecca Cutter's series has become America's guilty pleasure.",
+   "tag": "Netflix",
+   "legende": "Malin Åkerman, a.k.a. Margo Banks in “The Hunting Wives”, during an appearance on the TODAY Show. (Photo: Anthony Quintano, CC BY 2.0, via Wikimedia Commons)",
+   "corps": [
+    "<p>It is the date Netflix chose for Thanksgiving. This Thursday, November 26, the platform released the eight episodes of season 2 of “The Hunting Wives”, its erotic crime thriller set in East Texas. Sophie O'Neil (Brittany Snow), a transplant from Boston, and Margo Banks (Malin Åkerman), a socialite as seductive as she is dangerous, find themselves once again at the heart of a web of secrets, desires and corpses in Maple Brook, the fictional small town where model wives hunt on weekends and bury their secrets during the week.</p>",
+    "<h2>More than 20 million views: the phenomenon born in the summer of 2025</h2>",
+    "<p>Nothing predestined this adaptation of May Cobb's 2021 novel to become a phenomenon. Launched in July 2025, the first season amassed more than 20 million views in five weeks in the global Top 10 of English-language series, according to Netflix Tudum — including 5.2 million in its launch week alone — with a score of 81% on Rotten Tomatoes. Creator and showrunner Rebecca Cutter had warned, though: the end of season 1 laid all the groundwork for what follows, with Sophie found at the scene of a major crime, not knowing what to do.</p>",
+    "<h2>Huntresses or hunted?</h2>",
+    "<p>The official synopsis of this season 2 boils down to one tension: “Sophie and Margo are on the outs, but old secrets and new enemies soon force them back together. As they play their dangerous games, the question arises: are they the huntresses, or the hunted?” Jaime Ray Newman, who plays Callie, Margo's best friend and wife of the local sheriff, promises a “more fleshed-out” character this season. The season 2 premiere took place on November 12 in Los Angeles.</p>",
+    "<p>Proof that Netflix believes firmly in its golden goose: season 3 has already been ordered, an announcement made in early October, more than a month before season 2 aired. For fans, the Thanksgiving program is therefore all set: eight episodes to devour, and the certainty that Maple Brook is not done producing bodies.</p>",
+    "<p>Sources: <a href='https://www.usatoday.com/story/entertainment/tv-streaming/2026/11/25/the-hunting-wives-season-2-release-date-time/92921166007/'>USA Today</a>, <a href='https://www.tvguide.com/news/new-netflix-shows-and-movies-november-2026/'>TV Guide</a>, <a href='https://collider.com/the-hunting-wives-season-2-netflix-november-2026/'>Collider</a>, <a href='https://screenrant.com/best-new-netflix-shows-to-watch-week-november-23-2026/'>ScreenRant</a>, <a href='https://people.com/hunting-wives-jaime-ray-newman-reflects-new-career-heights-exclusive-12277288'>People</a>. Photo: Anthony Quintano, CC BY 2.0 license, via Wikimedia Commons.</p>"
+   ]
+  },
+  "crowdstrike-rachete-zscaler-439-milliards-record-cybersecurite": {
+   "titre": "CrowdStrike swallows Zscaler for $43.9 billion: the biggest acquisition in cybersecurity history",
+   "chapo": "A record all-stock deal, a 34% premium and a future giant with more than $10 billion in recurring revenue: announced on Monday, the deal unites the two American champions of endpoint and cloud security, at a time when AI-powered attacks are worrying boardrooms.",
+   "tag": "Cybersecurity",
+   "legende": "150 Mathilda Place, in Sunnyvale, California: CrowdStrike's former headquarters, now its Silicon Valley office. (Photo: Coolcaesar, CC BY 4.0, via Wikimedia Commons)",
+   "corps": [
+    "<p>Cybersecurity has just changed scale. On Monday, November 23, CrowdStrike announced the acquisition of Zscaler for around $43.9 billion, entirely in shares — the largest acquisition ever made in the sector, according to Reuters. The merger agreement was signed on November 22 and unanimously approved by the boards of both companies.</p>",
+    "<h2>1.135 CrowdStrike shares for each Zscaler share</h2>",
+    "<p>Zscaler shareholders will receive 1.135 CrowdStrike shares for each of their shares, or around $260.41 per share based on CrowdStrike's closing price on November 20 — a premium of around 34%. On completion of the deal, current CrowdStrike shareholders will hold around 84% of the combined company. The agreement provides for a $1.4 billion termination fee payable by Zscaler in certain circumstances, notably if it accepted a rival offer.</p>",
+    "<h2>A giant born for the age of AI agents</h2>",
+    "<p>The marriage is strategic: CrowdStrike's Falcon platform watches over endpoints and servers, while Zscaler's Zero Trust Exchange secures network access for users, applications… and now AI agents. Together, the two groups will exceed $10 billion in annual recurring revenue. Jay Chaudhry, Zscaler's founder, will continue to lead the Zscaler business and join CrowdStrike's board. The closing is expected in the second half of CrowdStrike's fiscal 2028 — that is, by early 2028 — subject to a vote by Zscaler shareholders and regulatory approvals.</p>",
+    "<p>The signal sent to the market is clear: as attacks grow more sophisticated thanks to artificial intelligence, IT defense is no longer a matter for specialists, but for giants. And the new CrowdStrike-Zscaler combination intends to be the first of them.</p>",
+    "<p>Sources: <a href='https://www.nasdaq.com/articles/crowdstrike-acquire-zscaler-inc-all-stock-transaction-valued-approximately-439-billion'>Nasdaq (official release)</a>, <a href='https://www.wsj.com/business/deals/crowdstrike-to-buy-zscaler-in-43-9-billion-stock-swap-4c926031'>The Wall Street Journal</a>, <a href='https://techcrunch.com/2026/11/23/crowdstrike-to-acquire-zscaler-for-44-billion/'>TechCrunch</a>, <a href='https://www.channelnewsasia.com/business/crowdstrike-snaps-zscaler-in-44-billion-deal-cyber-threats-mount-6574651'>Reuters via Channel News Asia</a>. Photo: Coolcaesar, CC BY 4.0 license, via Wikimedia Commons.</p>"
+   ]
   }
  },
  "telephones": {

@@ -3,6 +3,8 @@ import type { ContenuLang } from "../contenu";
 
 const donnees: ContenuLang = {
  "filInfo": [
+  "Series: « The Hunting Wives » temporada 2 en línea este jueves en Netflix — ocho episodios, más de 20 millones de visualizaciones para la temporada 1, temporada 3 ya encargada",
+  "Negocios: CrowdStrike compra Zscaler por 43 900 millones de dólares, la mayor adquisición de la historia de la ciberseguridad",
   "IA: Anthropic, la mayor salida a Bolsa de la historia (81.300 millones de dólares), mantiene su precio una semana después",
   "Fútbol: el PSG pierde su invencibilidad ante la Roma (2-2) y el Bayern cae en Lille — noche de locura en la Champions League",
   "IA: GPT-6 diseña proteínas que funcionan de verdad en el laboratorio — 35 diseños de 322 se adhirieron a su objetivo",
@@ -440,6 +442,36 @@ const donnees: ContenuLang = {
    "legende": "El Parque de los Príncipes, escenario del empate 2-2 entre el PSG y la Roma. (Foto: Валерий Дед, CC BY 3.0, vía Wikimedia Commons)",
    "tag": "Fútbol",
    "titre": "Champions League: el PSG pierde su invencibilidad, el Bayern cae en Lille — la noche en que temblaron los gigantes"
+  },
+  "the-hunting-wives-saison-2-netflix-thanksgiving": {
+   "titre": "« The Hunting Wives »: el thriller texano que enganchó a Netflix vuelve con una temporada 2 — y la temporada 3 ya está encargada",
+   "chapo": "Ocho nuevos episodios en línea este jueves 26 de noviembre, día de Acción de Gracias: Sophie y Margo se sumergen de nuevo en los secretos de Maple Brook. Tras más de 20 millones de visualizaciones en su primera temporada, la serie de Rebecca Cutter se ha convertido en el placer culpable de América.",
+   "tag": "Netflix",
+   "legende": "Malin Åkerman, alias Margo Banks en « The Hunting Wives », durante una visita al TODAY Show. (Foto: Anthony Quintano, CC BY 2.0, vía Wikimedia Commons)",
+   "corps": [
+    "<p>Es la cita que Netflix eligió para Acción de Gracias. Este jueves 26 de noviembre, la plataforma puso en línea los ocho episodios de la temporada 2 de « The Hunting Wives », su thriller erótico y criminal ambientado en el Texas oriental. Sophie O'Neil (Brittany Snow), trasplantada de Boston, y Margo Banks (Malin Åkerman), socialité tan seductora como peligrosa, se encuentran de nuevo en el corazón de una red de secretos, deseos y cadáveres en Maple Brook, el pequeño pueblo ficticio donde las esposas modelo cazan el fin de semana y entierran sus secretos entre semana.</p>",
+    "<h2>Más de 20 millones de visualizaciones: el fenómeno nacido en el verano de 2025</h2>",
+    "<p>Nada predestinaba esta adaptación de la novela de May Cobb, publicada en 2021, a convertirse en un fenómeno. Lanzada en julio de 2025, la primera temporada acumuló más de 20 millones de visualizaciones en cinco semanas en el Top 10 mundial de series en inglés, según Netflix Tudum — de ellas 5,2 millones en su semana de lanzamiento — con una puntuación del 81 % en Rotten Tomatoes. La creadora y showrunner Rebecca Cutter ya lo había advertido: el final de la temporada 1 sentaba todas las bases de la continuación, con Sophie encontrada en la escena de un crimen mayor, sin saber qué hacer.</p>",
+    "<h2>¿Cazadoras o cazadas?</h2>",
+    "<p>La sinopsis oficial de esta temporada 2 se resume en una tensión: « Sophie y Margo están distanciadas, pero viejos secretos y nuevos enemigos pronto las obligan a reencontrarse. Mientras juegan sus juegos peligrosos, surge la pregunta: ¿son las cazadoras o las cazadas? » Jaime Ray Newman, que interpreta a Callie, la mejor amiga de Margo y esposa del sheriff local, promete un personaje « más desarrollado » esta temporada. El estreno de la temporada 2 tuvo lugar el 12 de noviembre en Los Ángeles.</p>",
+    "<p>Prueba de que Netflix cree firmemente en su gallina de los huevos de oro: la temporada 3 ya ha sido encargada, anuncio hecho a principios de octubre, más de un mes antes de la emisión de la temporada 2. Para los fans, el programa de Acción de Gracias está por tanto decidido: ocho episodios para devorar, y la certeza de que Maple Brook no ha terminado de producir cadáveres.</p>",
+    "<p>Fuentes: <a href='https://www.usatoday.com/story/entertainment/tv-streaming/2026/11/25/the-hunting-wives-season-2-release-date-time/92921166007/'>USA Today</a>, <a href='https://www.tvguide.com/news/new-netflix-shows-and-movies-november-2026/'>TV Guide</a>, <a href='https://collider.com/the-hunting-wives-season-2-netflix-november-2026/'>Collider</a>, <a href='https://screenrant.com/best-new-netflix-shows-to-watch-week-november-23-2026/'>ScreenRant</a>, <a href='https://people.com/hunting-wives-jaime-ray-newman-reflects-new-career-heights-exclusive-12277288'>People</a>. Foto: Anthony Quintano, licencia CC BY 2.0, vía Wikimedia Commons.</p>"
+   ]
+  },
+  "crowdstrike-rachete-zscaler-439-milliards-record-cybersecurite": {
+   "titre": "CrowdStrike se traga a Zscaler por 43 900 millones de dólares: la mayor adquisición de la historia de la ciberseguridad",
+   "chapo": "Un intercambio de acciones récord, una prima del 34 % y un futuro gigante con más de 10 000 millones de dólares de ingresos recurrentes: anunciada el lunes, la operación une a los dos campeones estadounidenses de la seguridad de terminales y de la nube, en un momento en que los ataques potenciados por la IA preocupan a los consejos de administración.",
+   "tag": "Ciberseguridad",
+   "legende": "El 150 Mathilda Place, en Sunnyvale (California): la antigua sede de CrowdStrike, hoy su oficina de Silicon Valley. (Foto: Coolcaesar, CC BY 4.0, vía Wikimedia Commons)",
+   "corps": [
+    "<p>La ciberseguridad acaba de cambiar de escala. El lunes 23 de noviembre, CrowdStrike anunció la adquisición de Zscaler por unos 43 900 millones de dólares, íntegramente en acciones — la mayor adquisición jamás realizada en el sector, según Reuters. El acuerdo de fusión se firmó el 22 de noviembre y fue aprobado por unanimidad por los consejos de administración de ambas empresas.</p>",
+    "<h2>1,135 acciones de CrowdStrike por cada acción de Zscaler</h2>",
+    "<p>Los accionistas de Zscaler recibirán 1,135 acciones de CrowdStrike por cada una de sus acciones, es decir, unos 260,41 dólares por acción sobre la base del precio de cierre de CrowdStrike el 20 de noviembre — una prima de alrededor del 34 %. Al término de la operación, los actuales accionistas de CrowdStrike poseerán alrededor del 84 % del nuevo conjunto. El acuerdo prevé unos gastos de ruptura de 1 400 millones de dólares a cargo de Zscaler en determinadas circunstancias, en particular si aceptara una oferta rival.</p>",
+    "<h2>Un gigante nacido para la era de los agentes IA</h2>",
+    "<p>El matrimonio es estratégico: la plataforma Falcon de CrowdStrike vigila los terminales y los servidores, cuando el Zero Trust Exchange de Zscaler asegura los accesos a la red de los usuarios, de las aplicaciones… y ahora de los agentes IA. Juntos, los dos grupos superarán los 10 000 millones de dólares de ingresos recurrentes anuales. Jay Chaudhry, fundador de Zscaler, seguirá dirigiendo la actividad Zscaler y se unirá al consejo de administración de CrowdStrike. El cierre se espera en el segundo semestre del ejercicio 2028 de CrowdStrike — es decir, de aquí a principios de 2028 — a reserva del voto de los accionistas de Zscaler y de las autorizaciones reglamentarias.</p>",
+    "<p>La señal enviada al mercado es clara: mientras los ataques se vuelven más sofisticados gracias a la inteligencia artificial, la defensa informática ya no es asunto de especialistas, sino de gigantes. Y el nuevo conjunto CrowdStrike-Zscaler pretende ser el primero de ellos.</p>",
+    "<p>Fuentes: <a href='https://www.nasdaq.com/articles/crowdstrike-acquire-zscaler-inc-all-stock-transaction-valued-approximately-439-billion'>Nasdaq (comunicado oficial)</a>, <a href='https://www.wsj.com/business/deals/crowdstrike-to-buy-zscaler-in-43-9-billion-stock-swap-4c926031'>The Wall Street Journal</a>, <a href='https://techcrunch.com/2026/11/23/crowdstrike-to-acquire-zscaler-for-44-billion/'>TechCrunch</a>, <a href='https://www.channelnewsasia.com/business/crowdstrike-snaps-zscaler-in-44-billion-deal-cyber-threats-mount-6574651'>Reuters vía Channel News Asia</a>. Foto: Coolcaesar, licencia CC BY 4.0, vía Wikimedia Commons.</p>"
+   ]
   }
  },
  "telephones": {

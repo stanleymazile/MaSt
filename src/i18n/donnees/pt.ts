@@ -3,6 +3,8 @@ import type { ContenuLang } from "../contenu";
 
 const donnees: ContenuLang = {
  "filInfo": [
+  "Séries: «The Hunting Wives» temporada 2 online nesta quinta-feira na Netflix — oito episódios, mais de 20 milhões de visualizações na temporada 1, temporada 3 já encomendada",
+  "Negócios: CrowdStrike compra a Zscaler por 43,9 bilhões de dólares, a maior aquisição da história da cibersegurança",
   "IA: Anthropic, o maior IPO da história (81,3 bilhões de dólares), segura seu preço uma semana depois",
   "Futebol: o PSG perde a invencibilidade contra a Roma (2-2) e o Bayern cai em Lille — noite de loucura na Liga dos Campeões",
   "IA: GPT-6 desenha proteínas que funcionam mesmo em laboratório — 35 designs em 322 ligaram-se ao seu alvo",
@@ -440,6 +442,36 @@ const donnees: ContenuLang = {
    "legende": "O Parque dos Príncipes, palco do empate 2-2 entre o PSG e a Roma. (Foto: Валерий Дед, CC BY 3.0, via Wikimedia Commons)",
    "tag": "Futebol",
    "titre": "Liga dos Campeões: o PSG perde a invencibilidade, o Bayern cai em Lille — a noite em que os gigantes tremeram"
+  },
+  "the-hunting-wives-saison-2-netflix-thanksgiving": {
+   "titre": "«The Hunting Wives»: o thriller texano que viciou a Netflix volta para uma temporada 2 — e a temporada 3 já foi encomendada",
+   "chapo": "Oito novos episódios online nesta quinta-feira, 26 de novembro, dia de Ação de Graças: Sophie e Margo mergulham novamente nos segredos de Maple Brook. Depois de mais de 20 milhões de visualizações na primeira temporada, a série de Rebecca Cutter tornou-se o prazer culpado da América.",
+   "tag": "Netflix",
+   "legende": "Malin Åkerman, a Margo Banks em «The Hunting Wives», durante uma passagem pelo TODAY Show. (Foto: Anthony Quintano, CC BY 2.0, via Wikimedia Commons)",
+   "corps": [
+    "<p>É o encontro que a Netflix escolheu para o Dia de Ação de Graças. Nesta quinta-feira, 26 de novembro, a plataforma colocou online os oito episódios da temporada 2 de «The Hunting Wives», o seu thriller erótico e criminal situado no Texas oriental. Sophie O'Neil (Brittany Snow), transplantada de Boston, e Margo Banks (Malin Åkerman), socialite tão sedutora quanto perigosa, encontram-se novamente no coração de uma teia de segredos, desejos e cadáveres em Maple Brook, a pequena cidade fictícia onde as esposas modelo caçam no fim de semana e enterram os seus segredos durante a semana.</p>",
+    "<h2>Mais de 20 milhões de visualizações: o fenómeno nascido no verão de 2025</h2>",
+    "<p>Nada predestinava esta adaptação do romance de May Cobb, publicado em 2021, a tornar-se um fenómeno. Lançada em julho de 2025, a primeira temporada somou mais de 20 milhões de visualizações em cinco semanas no Top 10 mundial das séries em inglês, segundo a Netflix Tudum — das quais 5,2 milhões só na semana de lançamento — com uma pontuação de 81 % no Rotten Tomatoes. A criadora e showrunner Rebecca Cutter já tinha avisado: o fim da temporada 1 lançava todas as bases da continuação, com Sophie encontrada no local de um crime maior, sem saber o que fazer.</p>",
+    "<h2>Caçadoras ou caçadas?</h2>",
+    "<p>A sinopse oficial desta temporada 2 resume-se a uma tensão: «Sophie e Margo estão de relações cortadas, mas velhos segredos e novos inimigos depressa as obrigam a reencontrar-se. Enquanto jogam os seus jogos perigosos, coloca-se a questão: são elas as caçadoras ou as caçadas?» Jaime Ray Newman, que interpreta Callie, a melhor amiga de Margo e esposa do xerife local, promete uma personagem «mais desenvolvida» nesta temporada. A antestreia da temporada 2 teve lugar a 12 de novembro em Los Angeles.</p>",
+    "<p>Prova de que a Netflix acredita firmemente na sua galinha dos ovos de ouro: a temporada 3 já foi encomendada, anúncio feito no início de outubro, mais de um mês antes da difusão da temporada 2. Para os fãs, o programa do Dia de Ação de Graças está assim encontrado: oito episódios para devorar, e a certeza de que Maple Brook não acabou de fazer mortos.</p>",
+    "<p>Fontes: <a href='https://www.usatoday.com/story/entertainment/tv-streaming/2026/11/25/the-hunting-wives-season-2-release-date-time/92921166007/'>USA Today</a>, <a href='https://www.tvguide.com/news/new-netflix-shows-and-movies-november-2026/'>TV Guide</a>, <a href='https://collider.com/the-hunting-wives-season-2-netflix-november-2026/'>Collider</a>, <a href='https://screenrant.com/best-new-netflix-shows-to-watch-week-november-23-2026/'>ScreenRant</a>, <a href='https://people.com/hunting-wives-jaime-ray-newman-reflects-new-career-heights-exclusive-12277288'>People</a>. Foto: Anthony Quintano, licença CC BY 2.0, via Wikimedia Commons.</p>"
+   ]
+  },
+  "crowdstrike-rachete-zscaler-439-milliards-record-cybersecurite": {
+   "titre": "CrowdStrike engole a Zscaler por 43,9 bilhões de dólares: a maior aquisição da história da cibersegurança",
+   "chapo": "Uma troca de ações recorde, um prémio de 34 % e um futuro gigante com mais de 10 bilhões de dólares de receitas recorrentes: anunciada na segunda-feira, a operação une os dois campeões americanos da segurança de terminais e da nuvem, numa altura em que os ataques impulsionados pela IA preocupam os conselhos de administração.",
+   "tag": "Cibersegurança",
+   "legende": "O 150 Mathilda Place, em Sunnyvale (Califórnia): a antiga sede da CrowdStrike, hoje o seu escritório no Silicon Valley. (Foto: Coolcaesar, CC BY 4.0, via Wikimedia Commons)",
+   "corps": [
+    "<p>A cibersegurança acaba de mudar de escala. Na segunda-feira, 23 de novembro, a CrowdStrike anunciou a aquisição da Zscaler por cerca de 43,9 bilhões de dólares, integralmente em ações — a maior aquisição alguma vez realizada no setor, segundo a Reuters. O acordo de fusão foi assinado em 22 de novembro e aprovado por unanimidade pelos conselhos de administração das duas empresas.</p>",
+    "<h2>1,135 ação CrowdStrike por cada ação Zscaler</h2>",
+    "<p>Os acionistas da Zscaler receberão 1,135 ação CrowdStrike por cada uma das suas ações, ou seja, cerca de 260,41 dólares por ação com base no preço de fecho da CrowdStrike em 20 de novembro — um prémio de cerca de 34 %. No final da operação, os atuais acionistas da CrowdStrike deterão cerca de 84 % do novo conjunto. O acordo prevê uma indemnização de rescisão de 1,4 bilhões de dólares a cargo da Zscaler em certas circunstâncias, nomeadamente se aceitasse uma oferta rival.</p>",
+    "<h2>Um gigante nascido para a era dos agentes IA</h2>",
+    "<p>O casamento é estratégico: a plataforma Falcon da CrowdStrike vigia os terminais e os servidores, enquanto o Zero Trust Exchange da Zscaler assegura os acessos à rede dos utilizadores, das aplicações… e agora dos agentes IA. Juntos, os dois grupos ultrapassarão os 10 bilhões de dólares de receitas recorrentes anuais. Jay Chaudhry, fundador da Zscaler, continuará a dirigir a atividade Zscaler e juntar-se-á ao conselho de administração da CrowdStrike. O fecho é esperado no segundo semestre do exercício 2028 da CrowdStrike — ou seja, até ao início de 2028 — sujeito ao voto dos acionistas da Zscaler e às autorizações regulamentares.</p>",
+    "<p>O sinal enviado ao mercado é claro: à medida que os ataques se tornam mais sofisticados graças à inteligência artificial, a defesa informática já não é assunto de especialistas, mas de gigantes. E o novo conjunto CrowdStrike-Zscaler pretende ser o primeiro deles.</p>",
+    "<p>Fontes: <a href='https://www.nasdaq.com/articles/crowdstrike-acquire-zscaler-inc-all-stock-transaction-valued-approximately-439-billion'>Nasdaq (comunicado oficial)</a>, <a href='https://www.wsj.com/business/deals/crowdstrike-to-buy-zscaler-in-43-9-billion-stock-swap-4c926031'>The Wall Street Journal</a>, <a href='https://techcrunch.com/2026/11/23/crowdstrike-to-acquire-zscaler-for-44-billion/'>TechCrunch</a>, <a href='https://www.channelnewsasia.com/business/crowdstrike-snaps-zscaler-in-44-billion-deal-cyber-threats-mount-6574651'>Reuters via Channel News Asia</a>. Foto: Coolcaesar, licença CC BY 4.0, via Wikimedia Commons.</p>"
+   ]
   }
  },
  "telephones": {

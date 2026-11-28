@@ -1,4 +1,4 @@
-import { articleAnthropicIpo, articleBond, articleCrackgate, articleEchecs, articleEpilepsie, articleFed, articleGpt6Proteines, articleGta, articleHunger, articleHungerAffiche, articleJensen, articleLigueChampions, articleLupin, articleMotorola, articleOsta, articleRhum, articleRiemann, articleSanofiInsmed, articleSchrub, articleSooryavanshi, articleTheBody, articleVartan, articleVilleneuve, articleZootopia2 } from "./images";
+import { articleAnthropicIpo, articleBond, articleCrackgate, articleCrowdStrikeZscaler, articleEchecs, articleEpilepsie, articleFed, articleGpt6Proteines, articleGta, articleHunger, articleHungerAffiche, articleHuntingWives, articleJensen, articleLigueChampions, articleLupin, articleMotorola, articleOsta, articleRhum, articleRiemann, articleSanofiInsmed, articleSchrub, articleSooryavanshi, articleTheBody, articleVartan, articleVilleneuve, articleWickedForGood } from "./images";
 
 export interface Fiche {
   affiche: string;
@@ -130,6 +130,54 @@ export const ARTICLES: Article[] = [
       "<h2>La presse divisée, le public conquis</h2>",
       "<p>Les critiques, elles, sont partagées : le film affiche environ 68 % d'avis positifs sur Rotten Tomatoes et 56 sur 100 sur Metacritic. Le public, en revanche, a tranché : 94 % d'avis favorables sur Rotten Tomatoes et un CinemaScore de A-, supérieur au B+ du précédent préquel. Avec un budget de production estimé à 200 millions de dollars selon Collider, le film est déjà bien engagé sur la voie de la rentabilité. Prochain test dès cette semaine : le week-end de Thanksgiving, où il affrontera le nouveau film d'animation Disney, « Hexed ».</p>",
       "<p><strong>Sources :</strong> <a href='https://www.boxofficepro.com/weekend-box-office-hunger-games-sunrise-on-the-reaping-sweeps-the-competition-with-120m-debut/'>Boxoffice Pro</a> ; <a href='https://www.thewrap.com/creative-content/movies/hunger-games-sunrise-on-the-reaping-deadlifts-box-office-225-million-opening/'>TheWrap</a> ; <a href='https://ew.com/the-hunger-games-declares-victory-225-million-global-box-office-12273412'>Entertainment Weekly</a> ; <a href='https://collider.com/hunger-games-sunrise-on-the-reaping-box-office-250-million/'>Collider</a>. Photo : Gabriel Hutchinson / WikiPortraits, licence CC BY-SA 4.0, via Wikimedia Commons.</p>",
+    ],
+  },
+  {
+    id: "the-hunting-wives-saison-2-netflix-thanksgiving",
+    imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Actress_Malin_Akerman_Visits_TODAY_Show_%2850025994896%29.jpg/1920px-Actress_Malin_Akerman_Visits_TODAY_Show_%2850025994896%29.jpg",
+    rubrique: "series",
+    branche: "netflix",
+    tag: "Netflix",
+    titre: "« The Hunting Wives » : le thriller texan qui a rendu Netflix accro revient pour une saison 2 — et la saison 3 est déjà commandée",
+    chapo: "Huit nouveaux épisodes mis en ligne ce jeudi 26 novembre, jour de Thanksgiving : Sophie et Margo replongent dans les secrets de Maple Brook. Après plus de 20 millions de vues pour sa première saison, la série de Rebecca Cutter est devenue le plaisir coupable de l'Amérique.",
+    image: articleHuntingWives,
+    legende: "Malin Åkerman, alias Margo Banks dans « The Hunting Wives », lors d'un passage au TODAY Show. (Photo : Anthony Quintano, CC BY 2.0, via Wikimedia Commons)",
+    auteur: "Stanley Mazile",
+    date: "26 novembre 2026",
+    dateIso: "2026-11-26",
+    lecture: "4 min",
+    corps: [
+      "<p>C'est le rendez-vous que Netflix a choisi pour Thanksgiving. Ce jeudi 26 novembre, la plateforme a mis en ligne les huit épisodes de la saison 2 de « The Hunting Wives », son thriller érotique et criminel planté dans le Texas oriental. Sophie O'Neil (Brittany Snow), transplantée de Boston, et Margo Banks (Malin Åkerman), mondaine aussi séduisante que dangereuse, se retrouvent au cœur d'une nouvelle toile de secrets, de désirs et de cadavres à Maple Brook, la petite ville fictive où les épouses modèles chassent le week-end et enterrent leurs secrets la semaine.</p>",
+      "<h2>Plus de 20 millions de vues : le phénomène né en plein été 2025</h2>",
+      "<p>Rien ne prédestinait cette adaptation du roman de May Cobb, paru en 2021, à devenir un phénomène. Lancée en juillet 2025, la première saison a amassé plus de 20 millions de vues en cinq semaines dans le Top 10 mondial des séries anglophones, selon Netflix Tudum — dont 5,2 millions dès sa semaine de lancement — avec un score de 81 % sur Rotten Tomatoes. La créatrice et showrunneuse Rebecca Cutter avait pourtant prévenu : la fin de la saison 1 posait toutes les bases de la suite, avec Sophie retrouvée sur les lieux d'un crime majeur, sans savoir quoi faire.</p>",
+      "<h2>Chasseresses ou chassées ?</h2>",
+      "<p>Le synopsis officiel de cette saison 2 tient en une tension : « Sophie et Margo sont en froid, mais de vieux secrets et de nouveaux ennemis les forcent bientôt à se retrouver. Alors qu'elles jouent leurs jeux dangereux, la question se pose : sont-elles les chasseresses ou les chassées ? » Jaime Ray Newman, qui incarne Callie, la meilleure amie de Margo et épouse du shérif local, promet un personnage « plus étoffé » cette saison. L'avant-première de la saison 2 a eu lieu le 12 novembre à Los Angeles.</p>",
+      "<p>Preuve que Netflix croit dur comme fer à sa poule aux œufs d'or : la saison 3 a déjà été commandée, annonce faite début octobre, plus d'un mois avant la diffusion de la saison 2. Pour les fans, le programme de Thanksgiving est donc tout trouvé : huit épisodes à dévorer, et la certitude que Maple Brook n'a pas fini de faire des morts.</p>",
+      "<p>Sources : <a href='https://www.usatoday.com/story/entertainment/tv-streaming/2026/11/25/the-hunting-wives-season-2-release-date-time/92921166007/'>USA Today</a>, <a href='https://www.tvguide.com/news/new-netflix-shows-and-movies-november-2026/'>TV Guide</a>, <a href='https://collider.com/the-hunting-wives-season-2-netflix-november-2026/'>Collider</a>, <a href='https://screenrant.com/best-new-netflix-shows-to-watch-week-november-23-2026/'>ScreenRant</a>, <a href='https://people.com/hunting-wives-jaime-ray-newman-reflects-new-career-heights-exclusive-12277288'>People</a>. Photo : Anthony Quintano, licence CC BY 2.0, via Wikimedia Commons.</p>",
+    ],
+  },
+  {
+    id: "crowdstrike-rachete-zscaler-439-milliards-record-cybersecurite",
+    imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/150_Mathilda_Place.jpg/1920px-150_Mathilda_Place.jpg",
+    rubrique: "business",
+    branche: "eco-bourse",
+    tag: "Cybersécurité",
+    titre: "CrowdStrike avale Zscaler pour 43,9 milliards de dollars : la plus grosse acquisition de l'histoire de la cybersécurité",
+    chapo: "Un échange d'actions record, une prime de 34 % et un futur géant à plus de 10 milliards de dollars de revenus récurrents : annoncée lundi, l'opération unit les deux champions américains de la sécurité des terminaux et du cloud, à l'heure où les attaques dopées à l'IA inquiètent les conseils d'administration.",
+    image: articleCrowdStrikeZscaler,
+    legende: "Le 150 Mathilda Place, à Sunnyvale (Californie) : l'ancien siège de CrowdStrike, aujourd'hui son bureau de la Silicon Valley. (Photo : Coolcaesar, CC BY 4.0, via Wikimedia Commons)",
+    auteur: "Stanley Mazile",
+    date: "26 novembre 2026",
+    dateIso: "2026-11-26",
+    lecture: "4 min",
+    corps: [
+      "<p>La cybersécurité vient de changer d'échelle. Lundi 23 novembre, CrowdStrike a annoncé l'acquisition de Zscaler pour environ 43,9 milliards de dollars, entièrement en actions — la plus grosse acquisition jamais réalisée dans le secteur, selon Reuters. L'accord de fusion a été signé le 22 novembre et approuvé à l'unanimité par les conseils d'administration des deux entreprises.</p>",
+      "<h2>1,135 action CrowdStrike pour chaque action Zscaler</h2>",
+      "<p>Les actionnaires de Zscaler recevront 1,135 action CrowdStrike pour chacune de leurs actions, soit environ 260,41 dollars par action sur la base du cours de clôture de CrowdStrike le 20 novembre — une prime d'environ 34 %. À l'issue de l'opération, les actionnaires actuels de CrowdStrike détiendront environ 84 % du nouvel ensemble. L'accord prévoit des frais de rupture de 1,4 milliard de dollars à la charge de Zscaler dans certaines circonstances, notamment si elle acceptait une offre rivale.</p>",
+      "<h2>Un géant né pour l'ère des agents IA</h2>",
+      "<p>Le mariage est stratégique : la plateforme Falcon de CrowdStrike surveille les terminaux et les serveurs, quand le Zero Trust Exchange de Zscaler sécurise les accès réseau des utilisateurs, des applications… et désormais des agents IA. Ensemble, les deux groupes dépasseront les 10 milliards de dollars de revenus récurrents annuels. Jay Chaudhry, fondateur de Zscaler, continuera de diriger l'activité Zscaler et rejoindra le conseil d'administration de CrowdStrike. La clôture est attendue au second semestre de l'exercice 2028 de CrowdStrike — soit d'ici début 2028 — sous réserve du vote des actionnaires de Zscaler et des autorisations réglementaires.</p>",
+      "<p>Le signal envoyé au marché est clair : alors que les attaques deviennent plus sophistiquées grâce à l'intelligence artificielle, la défense informatique n'est plus une affaire de spécialistes, mais de géants. Et le nouvel ensemble CrowdStrike-Zscaler entend être le premier d'entre eux.</p>",
+      "<p>Sources : <a href='https://www.nasdaq.com/articles/crowdstrike-acquire-zscaler-inc-all-stock-transaction-valued-approximately-439-billion'>Nasdaq (communiqué officiel)</a>, <a href='https://www.wsj.com/business/deals/crowdstrike-to-buy-zscaler-in-43-9-billion-stock-swap-4c926031'>The Wall Street Journal</a>, <a href='https://techcrunch.com/2026/11/23/crowdstrike-to-acquire-zscaler-for-44-billion/'>TechCrunch</a>, <a href='https://www.channelnewsasia.com/business/crowdstrike-snaps-zscaler-in-44-billion-deal-cyber-threats-mount-6574651'>Reuters via Channel News Asia</a>. Photo : Coolcaesar, licence CC BY 4.0, via Wikimedia Commons.</p>",
     ],
   },
   {
@@ -727,6 +775,8 @@ export const ARTICLES: Article[] = [
 ];
 
 export const FIL_INFO: string[] = [
+  "Séries : « The Hunting Wives » saison 2 en ligne ce jeudi sur Netflix — huit épisodes, plus de 20 millions de vues pour la saison 1, saison 3 déjà commandée",
+  "Business : CrowdStrike rachète Zscaler pour 43,9 milliards de dollars, la plus grosse acquisition de l'histoire de la cybersécurité",
   "IA : Anthropic, plus grosse introduction en Bourse de l'histoire (81,3 milliards de dollars), tient son cours une semaine après",
   "Football : le PSG perd son invincibilité face à la Roma (2-2) et le Bayern tombe à Lille — nuit de folie en Ligue des champions",
   "IA : GPT-6 dessine des protéines qui fonctionnent vraiment en laboratoire — 35 designs sur 322 se sont accrochés à leur cible",
@@ -744,6 +794,8 @@ export const FIL_INFO: string[] = [
 
 /** Sélection « Les plus lus » de la page d'accueil, dans l'ordre du design. */
 export const TOP_IDS: string[] = [
+  "the-hunting-wives-saison-2-netflix-thanksgiving",
+  "crowdstrike-rachete-zscaler-439-milliards-record-cybersecurite",
   "vaibhav-sooryavanshi-15-ans-204-runs-53-balles",
   "hunger-games-sunrise-on-the-reaping-225-millions-box-office",
 ];

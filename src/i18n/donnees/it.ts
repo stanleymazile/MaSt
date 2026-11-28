@@ -3,6 +3,8 @@ import type { ContenuLang } from "../contenu";
 
 const donnees: ContenuLang = {
  "filInfo": [
+  "Serie: «The Hunting Wives» stagione 2 online questo giovedì su Netflix — otto episodi, più di 20 milioni di visualizzazioni per la stagione 1, stagione 3 già ordinata",
+  "Business: CrowdStrike acquista Zscaler per 43,9 miliardi di dollari, la più grande acquisizione della storia della cybersicurezza",
   "IA: Anthropic, la più grande quotazione in Borsa della storia (81,3 miliardi di dollari), tiene il suo prezzo una settimana dopo",
   "Calcio: il PSG perde l'imbattibilità contro la Roma (2-2) e il Bayern cade a Lille — notte folle in Champions League",
   "IA: GPT-6 disegna proteine che funzionano davvero in laboratorio — 35 design su 322 si sono legati al loro bersaglio",
@@ -440,6 +442,36 @@ const donnees: ContenuLang = {
    "legende": "Il Parco dei Principi, teatro del pareggio 2-2 tra PSG e Roma. (Foto: Валерий Дед, CC BY 3.0, via Wikimedia Commons)",
    "tag": "Calcio",
    "titre": "Champions League: il PSG perde l'imbattibilità, il Bayern cade a Lille — la notte in cui tremarono i giganti"
+  },
+  "the-hunting-wives-saison-2-netflix-thanksgiving": {
+   "titre": "«The Hunting Wives»: il thriller texano che ha reso Netflix dipendente torna per una stagione 2 — e la stagione 3 è già stata ordinata",
+   "chapo": "Otto nuovi episodi online questo giovedì 26 novembre, giorno del Ringraziamento: Sophie e Margo si immergono di nuovo nei segreti di Maple Brook. Dopo più di 20 milioni di visualizzazioni per la sua prima stagione, la serie di Rebecca Cutter è diventata il piacere colpevole dell'America.",
+   "tag": "Netflix",
+   "legende": "Malin Åkerman, alias Margo Banks in «The Hunting Wives», durante una visita al TODAY Show. (Foto: Anthony Quintano, CC BY 2.0, via Wikimedia Commons)",
+   "corps": [
+    "<p>È l'appuntamento che Netflix ha scelto per il Ringraziamento. Questo giovedì 26 novembre, la piattaforma ha messo online gli otto episodi della stagione 2 di «The Hunting Wives», il suo thriller erotico e criminale ambientato nel Texas orientale. Sophie O'Neil (Brittany Snow), trapiantata da Boston, e Margo Banks (Malin Åkerman), mondana tanto seducente quanto pericolosa, si ritrovano al centro di una nuova tela di segreti, desideri e cadaveri a Maple Brook, la piccola città immaginaria dove le mogli modello cacciano il fine settimana e seppelliscono i loro segreti durante la settimana.</p>",
+    "<h2>Più di 20 milioni di visualizzazioni: il fenomeno nato nell'estate 2025</h2>",
+    "<p>Niente predestinava questo adattamento del romanzo di May Cobb, uscito nel 2021, a diventare un fenomeno. Lanciata nel luglio 2025, la prima stagione ha totalizzato più di 20 milioni di visualizzazioni in cinque settimane nella Top 10 mondiale delle serie in inglese, secondo Netflix Tudum — di cui 5,2 milioni nella sola settimana di lancio — con un punteggio dell'81% su Rotten Tomatoes. La creatrice e showrunner Rebecca Cutter lo aveva però avvertito: il finale della stagione 1 poneva tutte le basi del seguito, con Sophie ritrovata sulla scena di un crimine importante, senza sapere cosa fare.</p>",
+    "<h2>Cacciatrici o cacciate?</h2>",
+    "<p>La sinossi ufficiale di questa stagione 2 si riassume in una tensione: «Sophie e Margo sono ai ferri corti, ma vecchi segreti e nuovi nemici le costringono presto a ritrovarsi. Mentre giocano i loro giochi pericolosi, la domanda si pone: sono loro le cacciatrici o le cacciate?» Jaime Ray Newman, che interpreta Callie, la migliore amica di Margo e moglie dello sceriffo locale, promette un personaggio «più approfondito» in questa stagione. L'anteprima della stagione 2 si è tenuta il 12 novembre a Los Angeles.</p>",
+    "<p>Prova che Netflix crede fermamente nella sua gallina dalle uova d'oro: la stagione 3 è già stata ordinata, annuncio fatto a inizio ottobre, più di un mese prima della diffusione della stagione 2. Per i fan, il programma del Ringraziamento è dunque deciso: otto episodi da divorare, e la certezza che Maple Brook non ha finito di fare morti.</p>",
+    "<p>Fonti: <a href='https://www.usatoday.com/story/entertainment/tv-streaming/2026/11/25/the-hunting-wives-season-2-release-date-time/92921166007/'>USA Today</a>, <a href='https://www.tvguide.com/news/new-netflix-shows-and-movies-november-2026/'>TV Guide</a>, <a href='https://collider.com/the-hunting-wives-season-2-netflix-november-2026/'>Collider</a>, <a href='https://screenrant.com/best-new-netflix-shows-to-watch-week-november-23-2026/'>ScreenRant</a>, <a href='https://people.com/hunting-wives-jaime-ray-newman-reflects-new-career-heights-exclusive-12277288'>People</a>. Foto: Anthony Quintano, licenza CC BY 2.0, via Wikimedia Commons.</p>"
+   ]
+  },
+  "crowdstrike-rachete-zscaler-439-milliards-record-cybersecurite": {
+   "titre": "CrowdStrike ingoia Zscaler per 43,9 miliardi di dollari: la più grande acquisizione della storia della cybersicurezza",
+   "chapo": "Uno scambio di azioni record, un premio del 34% e un futuro gigante con più di 10 miliardi di dollari di ricavi ricorrenti: annunciata lunedì, l'operazione unisce i due campioni americani della sicurezza dei terminali e del cloud, in un momento in cui gli attacchi potenziati dall'IA preoccupano i consigli di amministrazione.",
+   "tag": "Cybersicurezza",
+   "legende": "Il 150 Mathilda Place, a Sunnyvale (California): l'ex sede di CrowdStrike, oggi il suo ufficio nella Silicon Valley. (Foto: Coolcaesar, CC BY 4.0, via Wikimedia Commons)",
+   "corps": [
+    "<p>La cybersicurezza ha appena cambiato scala. Lunedì 23 novembre, CrowdStrike ha annunciato l'acquisizione di Zscaler per circa 43,9 miliardi di dollari, interamente in azioni — la più grande acquisizione mai realizzata nel settore, secondo Reuters. L'accordo di fusione è stato firmato il 22 novembre e approvato all'unanimità dai consigli di amministrazione delle due imprese.</p>",
+    "<h2>1,135 azione CrowdStrike per ogni azione Zscaler</h2>",
+    "<p>Gli azionisti di Zscaler riceveranno 1,135 azione CrowdStrike per ciascuna delle loro azioni, ossia circa 260,41 dollari per azione sulla base del prezzo di chiusura di CrowdStrike il 20 novembre — un premio di circa il 34%. Al termine dell'operazione, gli attuali azionisti di CrowdStrike deterranno circa l'84% del nuovo insieme. L'accordo prevede spese di rottura di 1,4 miliardi di dollari a carico di Zscaler in determinate circostanze, in particolare se accettasse un'offerta rivale.</p>",
+    "<h2>Un gigante nato per l'era degli agenti IA</h2>",
+    "<p>Il matrimonio è strategico: la piattaforma Falcon di CrowdStrike sorveglia i terminali e i server, mentre lo Zero Trust Exchange di Zscaler protegge gli accessi di rete degli utenti, delle applicazioni… e ormai degli agenti IA. Insieme, i due gruppi supereranno i 10 miliardi di dollari di ricavi ricorrenti annuali. Jay Chaudhry, fondatore di Zscaler, continuerà a dirigere l'attività Zscaler ed entrerà nel consiglio di amministrazione di CrowdStrike. La chiusura è attesa nel secondo semestre dell'esercizio 2028 di CrowdStrike — cioè entro l'inizio del 2028 — subordinata al voto degli azionisti di Zscaler e alle autorizzazioni regolamentari.</p>",
+    "<p>Il segnale inviato al mercato è chiaro: mentre gli attacchi diventano più sofisticati grazie all'intelligenza artificiale, la difesa informatica non è più una questione di specialisti, ma di giganti. E il nuovo insieme CrowdStrike-Zscaler intende essere il primo di essi.</p>",
+    "<p>Fonti: <a href='https://www.nasdaq.com/articles/crowdstrike-acquire-zscaler-inc-all-stock-transaction-valued-approximately-439-billion'>Nasdaq (comunicato ufficiale)</a>, <a href='https://www.wsj.com/business/deals/crowdstrike-to-buy-zscaler-in-43-9-billion-stock-swap-4c926031'>The Wall Street Journal</a>, <a href='https://techcrunch.com/2026/11/23/crowdstrike-to-acquire-zscaler-for-44-billion/'>TechCrunch</a>, <a href='https://www.channelnewsasia.com/business/crowdstrike-snaps-zscaler-in-44-billion-deal-cyber-threats-mount-6574651'>Reuters via Channel News Asia</a>. Foto: Coolcaesar, licenza CC BY 4.0, via Wikimedia Commons.</p>"
+   ]
   }
  },
  "telephones": {

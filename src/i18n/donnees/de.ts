@@ -3,6 +3,8 @@ import type { ContenuLang } from "../contenu";
 
 const donnees: ContenuLang = {
  "filInfo": [
+  "Serien: „The Hunting Wives“ Staffel 2 diesen Donnerstag auf Netflix online — acht Folgen, mehr als 20 Millionen Aufrufe für Staffel 1, Staffel 3 bereits bestellt",
+  "Business: CrowdStrike kauft Zscaler für 43,9 Milliarden Dollar, die größte Übernahme in der Geschichte der Cybersicherheit",
   "KI: Anthropic, der größte Börsengang der Geschichte (81,3 Milliarden Dollar), hält seinen Kurs eine Woche später",
   "Fußball: PSG verliert seine Unbesiegbarkeit gegen die Roma (2:2), Bayern fällt in Lille — verrückte Nacht in der Champions League",
   "KI: GPT-6 zeichnet Proteine, die im Labor wirklich funktionieren — 35 von 322 Designs banden sich an ihr Ziel",
@@ -440,6 +442,36 @@ const donnees: ContenuLang = {
    "legende": "Der Parc des Princes, Schauplatz des 2:2 zwischen PSG und Roma. (Foto: Валерий Дед, CC BY 3.0, via Wikimedia Commons)",
    "tag": "Fußball",
    "titre": "Champions League: PSG verliert seine Unbesiegbarkeit, Bayern fällt in Lille — die Nacht, in der die Giganten zitterten"
+  },
+  "the-hunting-wives-saison-2-netflix-thanksgiving": {
+   "titre": "„The Hunting Wives“: Der texanische Thriller, der Netflix süchtig machte, kehrt für eine Staffel 2 zurück — und Staffel 3 ist bereits bestellt",
+   "chapo": "Acht neue Folgen an diesem Donnerstag, 26. November, dem Thanksgiving-Tag, online: Sophie und Margo tauchen wieder in die Geheimnisse von Maple Brook ein. Nach mehr als 20 Millionen Aufrufen für ihre erste Staffel ist die Serie von Rebecca Cutter zu Amerikas heimlichem Vergnügen geworden.",
+   "tag": "Netflix",
+   "legende": "Malin Åkerman, alias Margo Banks in „The Hunting Wives“, bei einem Auftritt in der TODAY Show. (Foto: Anthony Quintano, CC BY 2.0, via Wikimedia Commons)",
+   "corps": [
+    "<p>Es der Termin, den Netflix für Thanksgiving gewählt hat. An diesem Donnerstag, 26. November, stellte die Plattform die acht Folgen der Staffel 2 von „The Hunting Wives“ online, ihres erotischen Krimithrillers im Osten von Texas. Sophie O'Neil (Brittany Snow), zugezogen aus Boston, und Margo Banks (Malin Åkerman), eine ebenso verführerische wie gefährliche Gesellschaftsdame, finden sich erneut im Zentrum eines Netzes aus Geheimnissen, Begierden und Leichen in Maple Brook, der fiktiven Kleinstadt, in der die Vorzeigeehefrauen am Wochenende jagen und unter der Woche ihre Geheimnisse begraben.</p>",
+    "<h2>Mehr als 20 Millionen Aufrufe: das Phänomen aus dem Sommer 2025</h2>",
+    "<p>Nichts prädestinierte diese Adaption des 2021 erschienenen Romans von May Cobb dazu, ein Phänomen zu werden. Die im Juli 2025 gestartete erste Staffel sammelte laut Netflix Tudum in fünf Wochen mehr als 20 Millionen Aufrufe in den weltweiten Top 10 der englischsprachigen Serien — davon 5,2 Millionen allein in der Startwoche — bei einer Wertung von 81 % auf Rotten Tomatoes. Schöpferin und Showrunnerin Rebecca Cutter hatte es angekündigt: Das Ende der Staffel 1 legte alle Grundlagen für die Fortsetzung, mit Sophie, die am Tatort eines großen Verbrechens gefunden wird und nicht weiß, was sie tun soll.</p>",
+    "<h2>Jägerinnen oder Gejagte?</h2>",
+    "<p>Die offizielle Inhaltsangabe dieser Staffel 2 lässt sich auf eine Spannung reduzieren: „Sophie und Margo sind zerstritten, doch alte Geheimnisse und neue Feinde zwingen sie bald wieder zusammen. Während sie ihre gefährlichen Spiele spielen, stellt sich die Frage: Sind sie die Jägerinnen oder die Gejagten?“ Jaime Ray Newman, die Callie spielt, Margos beste Freundin und Ehefrau des örtlichen Sheriffs, verspricht für diese Staffel eine „ausgefeiltere“ Figur. Die Premiere der Staffel 2 fand am 12. November in Los Angeles statt.</p>",
+    "<p>Beweis dafür, dass Netflix fest an seine goldene Gans glaubt: Staffel 3 wurde bereits bestellt, verkündet Anfang Oktober, mehr als einen Monat vor der Ausstrahlung der Staffel 2. Für die Fans steht das Thanksgiving-Programm damit fest: acht Folgen zum Verschlingen, und die Gewissheit, dass Maple Brook noch nicht fertig ist mit den Toten.</p>",
+    "<p>Quellen: <a href='https://www.usatoday.com/story/entertainment/tv-streaming/2026/11/25/the-hunting-wives-season-2-release-date-time/92921166007/'>USA Today</a>, <a href='https://www.tvguide.com/news/new-netflix-shows-and-movies-november-2026/'>TV Guide</a>, <a href='https://collider.com/the-hunting-wives-season-2-netflix-november-2026/'>Collider</a>, <a href='https://screenrant.com/best-new-netflix-shows-to-watch-week-november-23-2026/'>ScreenRant</a>, <a href='https://people.com/hunting-wives-jaime-ray-newman-reflects-new-career-heights-exclusive-12277288'>People</a>. Foto: Anthony Quintano, Lizenz CC BY 2.0, via Wikimedia Commons.</p>"
+   ]
+  },
+  "crowdstrike-rachete-zscaler-439-milliards-record-cybersecurite": {
+   "titre": "CrowdStrike schluckt Zscaler für 43,9 Milliarden Dollar: die größte Übernahme in der Geschichte der Cybersicherheit",
+   "chapo": "Ein Rekord-Aktientausch, eine Prämie von 34 % und ein künftiger Gigant mit mehr als 10 Milliarden Dollar wiederkehrenden Einnahmen: Die am Montag angekündigte Operation vereint die beiden amerikanischen Champions der Endgeräte- und Cloud-Sicherheit, zu einer Zeit, in der KI-gestützte Angriffe die Verwaltungsräte beunruhigen.",
+   "tag": "Cybersicherheit",
+   "legende": "Die 150 Mathilda Place in Sunnyvale (Kalifornien): der ehemalige Hauptsitz von CrowdStrike, heute sein Büro im Silicon Valley. (Foto: Coolcaesar, CC BY 4.0, via Wikimedia Commons)",
+   "corps": [
+    "<p>Die Cybersicherheit hat gerade die Größenordnung gewechselt. Am Montag, 23. November, kündigte CrowdStrike die Übernahme von Zscaler für rund 43,9 Milliarden Dollar an, vollständig in Aktien — die größte Übernahme, die je in der Branche getätigt wurde, so Reuters. Der Fusionsvertrag wurde am 22. November unterzeichnet und von den Verwaltungsräten beider Unternehmen einstimmig genehmigt.</p>",
+    "<h2>1,135 CrowdStrike-Aktien für jede Zscaler-Aktie</h2>",
+    "<p>Die Aktionäre von Zscaler erhalten 1,135 CrowdStrike-Aktien für jede ihrer Aktien, also rund 260,41 Dollar pro Aktie auf Basis des Schlusskurses von CrowdStrike am 20. November — eine Prämie von rund 34 %. Nach Abschluss der Operation werden die derzeitigen CrowdStrike-Aktionäre rund 84 % des neuen Gebildes halten. Der Vertrag sieht eine Auflösungsgebühr von 1,4 Milliarden Dollar zulasten von Zscaler unter bestimmten Umständen vor, insbesondere falls es ein Konkurrenzangebot annähme.</p>",
+    "<h2>Ein Gigant, geboren für die Ära der KI-Agenten</h2>",
+    "<p>Die Verbindung ist strategisch: Die Falcon-Plattform von CrowdStrike überwacht Endgeräte und Server, während der Zero Trust Exchange von Zscaler die Netzwerkzugänge der Nutzer, der Anwendungen… und nun auch der KI-Agenten sichert. Zusammen werden die beiden Gruppen mehr als 10 Milliarden Dollar jährliche wiederkehrende Einnahmen überschreiten. Jay Chaudhry, Gründer von Zscaler, wird die Zscaler-Aktivität weiter leiten und in den Verwaltungsrat von CrowdStrike einziehen. Der Abschluss wird für die zweite Hälfte des Geschäftsjahres 2028 von CrowdStrike erwartet — also bis Anfang 2028 —, vorbehaltlich der Abstimmung der Zscaler-Aktionäre und der behördlichen Genehmigungen.</p>",
+    "<p>Das an den Markt gesendete Signal ist klar: Während die Angriffe dank künstlicher Intelligenz immer ausgefeilter werden, ist die IT-Verteidigung keine Sache von Spezialisten mehr, sondern von Giganten. Und das neue Gebilde CrowdStrike-Zscaler will der erste von ihnen sein.</p>",
+    "<p>Quellen: <a href='https://www.nasdaq.com/articles/crowdstrike-acquire-zscaler-inc-all-stock-transaction-valued-approximately-439-billion'>Nasdaq (offizielle Mitteilung)</a>, <a href='https://www.wsj.com/business/deals/crowdstrike-to-buy-zscaler-in-43-9-billion-stock-swap-4c926031'>The Wall Street Journal</a>, <a href='https://techcrunch.com/2026/11/23/crowdstrike-to-acquire-zscaler-for-44-billion/'>TechCrunch</a>, <a href='https://www.channelnewsasia.com/business/crowdstrike-snaps-zscaler-in-44-billion-deal-cyber-threats-mount-6574651'>Reuters via Channel News Asia</a>. Foto: Coolcaesar, Lizenz CC BY 4.0, via Wikimedia Commons.</p>"
+   ]
   }
  },
  "telephones": {
