@@ -96,7 +96,7 @@ export const NAV_RUBRIQUES: { id: string; label: string }[] = [
 export const ARTICLES: Article[] = [
   {
     id: "hunger-games-sunrise-on-the-reaping-225-millions-box-office",
-    imageUrl: "https://upload.wikimedia.org/wikipedia/commons/b/ba/Elle_Fanning_at_the_2025_Cannes_Film_Festival.jpg",
+    imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Elle_Fanning_at_the_2025_Cannes_Film_Festival.jpg/1280px-Elle_Fanning_at_the_2025_Cannes_Film_Festival.jpg",
     rubrique: "cine",
     branche: "box-office",
     tag: "Cinéma",
@@ -134,7 +134,7 @@ export const ARTICLES: Article[] = [
   },
   {
     id: "the-hunting-wives-saison-2-netflix-thanksgiving",
-    imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Actress_Malin_Akerman_Visits_TODAY_Show_%2850025994896%29.jpg/1920px-Actress_Malin_Akerman_Visits_TODAY_Show_%2850025994896%29.jpg",
+    imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Actress_Malin_Akerman_Visits_TODAY_Show_%2850025994896%29.jpg/1280px-Actress_Malin_Akerman_Visits_TODAY_Show_%2850025994896%29.jpg",
     rubrique: "series",
     branche: "netflix",
     tag: "Netflix",
@@ -158,7 +158,7 @@ export const ARTICLES: Article[] = [
   },
   {
     id: "crowdstrike-rachete-zscaler-439-milliards-record-cybersecurite",
-    imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/150_Mathilda_Place.jpg/1920px-150_Mathilda_Place.jpg",
+    imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/150_Mathilda_Place.jpg/1280px-150_Mathilda_Place.jpg",
     rubrique: "business",
     branche: "eco-bourse",
     tag: "Cybersécurité",
@@ -182,7 +182,7 @@ export const ARTICLES: Article[] = [
   },
   {
     id: "anthropic-ipo-record-813-milliards-une-semaine-apres",
-    imageUrl: "https://upload.wikimedia.org/wikipedia/commons/9/9e/Dario_Amodei_in_2023.jpg",
+    imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Dario_Amodei_in_2023.jpg/1280px-Dario_Amodei_in_2023.jpg",
     rubrique: "ia",
     branche: "entreprises-ia",
     tag: "IPO record",
@@ -206,7 +206,7 @@ export const ARTICLES: Article[] = [
   },
   {
     id: "ligue-des-champions-psg-roma-bayern-lille-nuit-geants",
-    imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Paris_Parc_des_Princes_1.jpg/1920px-Paris_Parc_des_Princes_1.jpg",
+    imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Paris_Parc_des_Princes_1.jpg/1280px-Paris_Parc_des_Princes_1.jpg",
     rubrique: "sport",
     tag: "Football",
     titre: "Ligue des champions : le PSG perd son invincibilité, le Bayern tombe à Lille — la nuit où les géants ont tremblé",
@@ -236,7 +236,7 @@ export const ARTICLES: Article[] = [
     titre: "GPT-6 dessine des protéines… et elles fonctionnent vraiment en laboratoire",
     chapo: "Pour la première fois, un modèle de langage généraliste a conçu seul des protéines inédites dont certaines se sont réellement accrochées à leur cible en laboratoire. Une prouesse jusqu'ici réservée aux IA spécialisées comme AlphaFold — et un pas vers des médicaments dessinés en langage naturel.",
     image: articleGpt6Proteines,
-    imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/TriosePhosphateIsomerase_Ribbon_pastel_photo_mat.png/1920px-TriosePhosphateIsomerase_Ribbon_pastel_photo_mat.png",
+    imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/TriosePhosphateIsomerase_Ribbon_pastel_photo_mat.png/1280px-TriosePhosphateIsomerase_Ribbon_pastel_photo_mat.png",
     legende: "Schéma en ruban de la triose-phosphate isomérase, dessiné à la main par Jane Richardson en 1981 — une image d'archive, pas un design de GPT-6. (Photo : Jane Richardson, CC BY 3.0, via Wikimedia Commons)",
     auteur: "Stanley Mazile",
     date: "25 novembre 2026",
@@ -260,7 +260,7 @@ export const ARTICLES: Article[] = [
     titre: "Sanofi frappe un grand coup : 41 milliards de dollars pour s'offrir Insmed, le plus gros rachat pharma de l'année",
     chapo: "175 dollars par action, une prime de 46 % et le plus gros rachat biotech depuis près de trois ans : le géant français met la main sur le traitement star des maladies respiratoires rares et prépare l'après-Dupixent.",
     image: articleSanofiInsmed,
-    imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Si%C3%A8ge_Sanofi_%C3%A0_Gentilly.jpg/1920px-Si%C3%A8ge_Sanofi_%C3%A0_Gentilly.jpg",
+    imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Si%C3%A8ge_Sanofi_%C3%A0_Gentilly.jpg/1280px-Si%C3%A8ge_Sanofi_%C3%A0_Gentilly.jpg",
     legende: "Le site Sanofi de Gentilly, avenue Raspail. (Photo : LPLT, CC BY-SA 4.0, via Wikimedia Commons)",
     auteur: "Stanley Mazile",
     date: "25 novembre 2026",
@@ -358,7 +358,7 @@ export const ARTICLES: Article[] = [
     titre: "Six mois de blessures, quatre secondes de l'exploit : le retour bouleversant de Yann Schrub",
     chapo: "Opéré d'une pubalgie, puis victime d'une fracture du sacrum, le champion d'Europe de cross a terminé deuxième à Allonnes pour sa première course depuis plus de six mois — et sa première réaction a ému tout le monde.",
     image: articleSchrub,
-    imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/2022-08-21_European_Championships_2022_%E2%80%93_Men%27s_10%2C000_Metres_by_Sandro_Halank%E2%80%93124.jpg/1920px-2022-08-21_European_Championships_2022_%E2%80%93_Men%27s_10%2C000_Metres_by_Sandro_Halank%E2%80%93124.jpg",
+    imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/2022-08-21_European_Championships_2022_%E2%80%93_Men%27s_10%2C000_Metres_by_Sandro_Halank%E2%80%93124.jpg/1280px-2022-08-21_European_Championships_2022_%E2%80%93_Men%27s_10%2C000_Metres_by_Sandro_Halank%E2%80%93124.jpg",
     legende: "Yann Schrub lors de la finale du 10 000 m des championnats d'Europe de Munich, en août 2022. (Photo : Sandro Halank, CC BY-SA 4.0, via Wikimedia Commons)",
     auteur: "Stanley Mazile",
     date: "24 novembre 2026",
@@ -432,7 +432,7 @@ export const ARTICLES: Article[] = [
     titre: "Six ans après avoir dû vendre Honor, Huawei fait naître OSTA, sa marque « lumière d'étoile »",
     chapo: "Le 20 novembre 2026 en Chine, Huawei a lancé sa première nouvelle marque de téléphones depuis 2020. Son premier modèle, l'O1 Pro, mise sur un écran large façon passeport, 200 mégapixels et 7 000 mAh — la version 16 Go s'est écoulée en une seule journée.",
     image: articleOsta,
-    imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Huawei_Store%2C_Guangdong%2C_Dongguan_%28March_21%2C_2025%29_%282%29.jpg/1920px-Huawei_Store%2C_Guangdong%2C_Dongguan_%28March_21%2C_2025%29_%282%29.jpg",
+    imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Huawei_Store%2C_Guangdong%2C_Dongguan_%28March_21%2C_2025%29_%282%29.jpg/1280px-Huawei_Store%2C_Guangdong%2C_Dongguan_%28March_21%2C_2025%29_%282%29.jpg",
     legende: "Un Huawei Pura X présenté dans une boutique Huawei de Dongguan, en Chine : c'est ce format large, presque carré, que reprend l'OSTA O1 Pro. (Photo : 茅野ふたば, CC BY-SA 4.0, via Wikimedia Commons)",
     auteur: "Stanley Mazile",
     date: "24 novembre 2026",
@@ -450,7 +450,7 @@ export const ARTICLES: Article[] = [
   },
   {
     id: "hypothese-riemann-resolue-ia-claude",
-    imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/C.F_Bernhard_Riemann.jpg/1920px-C.F_Bernhard_Riemann.jpg",
+    imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/C.F_Bernhard_Riemann.jpg/1280px-C.F_Bernhard_Riemann.jpg",
     rubrique: "ia",
     branche: "recherche-ia",
     tag: "IA",
@@ -476,7 +476,7 @@ export const ARTICLES: Article[] = [
   },
   {
     id: "motorola-signature-27-smartphone-exces",
-    imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Motorola_Edge_70_back.jpg/1920px-Motorola_Edge_70_back.jpg",
+    imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Motorola_Edge_70_back.jpg/1280px-Motorola_Edge_70_back.jpg",
     rubrique: "tech",
     branche: "smartphones",
     tag: "Tech",
@@ -519,7 +519,7 @@ export const ARTICLES: Article[] = [
   },
   {
     id: "lupin-partie-4-quatre-saisons-top-10-netflix",
-    imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Omar_Sy-3775.jpg/1920px-Omar_Sy-3775.jpg",
+    imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Omar_Sy-3775.jpg/1280px-Omar_Sy-3775.jpg",
     rubrique: "series",
     branche: "netflix",
     tag: "Séries",
@@ -545,7 +545,7 @@ export const ARTICLES: Article[] = [
   },
   {
     id: "route-du-rhum-2026-tom-laperche-record",
-    imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Tom_Laperche_Ark%C3%A9a_Ultim_Challenge.jpg/1920px-Tom_Laperche_Ark%C3%A9a_Ultim_Challenge.jpg",
+    imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Tom_Laperche_Ark%C3%A9a_Ultim_Challenge.jpg/1280px-Tom_Laperche_Ark%C3%A9a_Ultim_Challenge.jpg",
     rubrique: "sport",
     branche: "voile",
     tag: "Sport",
@@ -570,7 +570,7 @@ export const ARTICLES: Article[] = [
   },
   {
     id: "echecs-roman-shogdzhiev-11-ans-record-grand-maitre",
-    imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Roman_Shogdzhiev_WTRBCC2026_R9.jpg/1920px-Roman_Shogdzhiev_WTRBCC2026_R9.jpg",
+    imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Roman_Shogdzhiev_WTRBCC2026_R9.jpg/1280px-Roman_Shogdzhiev_WTRBCC2026_R9.jpg",
     rubrique: "jeux",
     branche: "jeu-societe",
     tag: "Jeux",
@@ -595,7 +595,7 @@ export const ARTICLES: Article[] = [
   },
   {
     id: "nvidia-retour-jensen-huang-record-wall-street",
-    imageUrl: "https://upload.wikimedia.org/wikipedia/commons/a/a1/Jensen_huang_stanford_2026-04-30_005.jpg",
+    imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Jensen_huang_stanford_2026-04-30_005.jpg/1280px-Jensen_huang_stanford_2026-04-30_005.jpg",
     rubrique: "business",
     branche: "eco-bourse",
     tag: "Business",
@@ -621,7 +621,7 @@ export const ARTICLES: Article[] = [
   },
   {
     id: "fed-choc-or-bitcoin-devissent",
-    imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Eccles_Building_%2826088200676%29.jpg/1920px-Eccles_Building_%2826088200676%29.jpg",
+    imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Eccles_Building_%2826088200676%29.jpg/1280px-Eccles_Building_%2826088200676%29.jpg",
     rubrique: "business",
     branche: "eco-bourse",
     tag: "Business",
@@ -647,7 +647,7 @@ export const ARTICLES: Article[] = [
   },
   {
     id: "jensen-huang-retour-nvidia",
-    imageUrl: "https://upload.wikimedia.org/wikipedia/commons/a/a1/Jensen_huang_stanford_2026-04-30_005.jpg",
+    imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Jensen_huang_stanford_2026-04-30_005.jpg/1280px-Jensen_huang_stanford_2026-04-30_005.jpg",
     rubrique: "ia",
     branche: "entreprises-ia",
     tag: "IA",
@@ -674,7 +674,7 @@ export const ARTICLES: Article[] = [
   },
   {
     id: "robert-pattinson-nouveau-james-bond",
-    imageUrl: "https://upload.wikimedia.org/wikipedia/commons/a/a4/Robert_Pattinson_Venice_Film_Festival_%283x4_cropped%29.jpg",
+    imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Robert_Pattinson_Venice_Film_Festival_%283x4_cropped%29.jpg/1280px-Robert_Pattinson_Venice_Film_Festival_%283x4_cropped%29.jpg",
     rubrique: "cine",
     branche: "coulisses",
     tag: "Cinéma",
@@ -702,7 +702,7 @@ export const ARTICLES: Article[] = [
   },
   {
     id: "iphone-duo-crackgate-ecran-fissure",
-    imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/IPhone_Duo_07.jpg/1920px-IPhone_Duo_07.jpg",
+    imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/IPhone_Duo_07.jpg/1280px-IPhone_Duo_07.jpg",
     rubrique: "tech",
     branche: "smartphones",
     tag: "Tech",

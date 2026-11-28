@@ -50,7 +50,7 @@ export function appliquerDonneesTelephone(tel: {
     script.type = "application/ld+json";
     document.head.appendChild(script);
   }
-  const url = SITE_URL + cheminTelephone(tel.id);
+  const url = SITE_URL + cheminTelephone(tel.id) + "/";
   const prix = extrairePrix(tel.prix);
   script.textContent = JSON.stringify({
     "@context": "https://schema.org",
@@ -117,7 +117,7 @@ export function appliquerDonneesArticle(article: {
     script.type = "application/ld+json";
     document.head.appendChild(script);
   }
-  const url = SITE_URL + cheminArticle(article.id);
+  const url = SITE_URL + cheminArticle(article.id) + "/";
   script.textContent = JSON.stringify({
     "@context": "https://schema.org",
     "@type": "NewsArticle",
@@ -129,7 +129,7 @@ export function appliquerDonneesArticle(article: {
     articleSection: article.tag,
     mainEntityOfPage: { "@type": "WebPage", "@id": url },
     image: [article.imageUrl ?? IMAGE_PARTAGE],
-    author: { "@type": "Person", name: "Stanley Mazile", jobTitle: "Fondateur et rédacteur en chef", url: SITE_URL + "/auteur/stanley-mazile" },
+    author: { "@type": "Person", name: "Stanley Mazile", jobTitle: "Fondateur et rédacteur en chef", url: SITE_URL + "/auteur/stanley-mazile/" },
     publisher: {
       "@type": "Organization",
       name: NOM_SITE,
@@ -145,7 +145,8 @@ export function retirerDonneesArticle() {
 
 /** Met à jour le titre, la description, l'URL canonique et les balises de partage pour la vue courante. */
 export function appliquerSeo(opts: { titre: string; description: string; chemin: string; type?: string; image?: string; noindex?: boolean }) {
-  const url = SITE_URL + opts.chemin;
+  // URL canonique = URL finale servie, avec slash terminal (le serveur redirige en 301 vers elle).
+  const url = SITE_URL + (opts.chemin.endsWith("/") ? opts.chemin : opts.chemin + "/");
   const image = opts.image ?? IMAGE_PARTAGE;
   document.title = opts.titre;
   fixerMetaParNom(
