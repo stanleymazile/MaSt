@@ -146,7 +146,11 @@ export function retirerDonneesArticle() {
 /** Met à jour le titre, la description, l'URL canonique et les balises de partage pour la vue courante. */
 export function appliquerSeo(opts: { titre: string; description: string; chemin: string; type?: string; image?: string; noindex?: boolean }) {
   // URL canonique = URL finale servie, avec slash terminal (le serveur redirige en 301 vers elle).
-  const url = SITE_URL + (opts.chemin.endsWith("/") ? opts.chemin : opts.chemin + "/");
+  // Sur une URL préfixée par la langue (/en/…, /ht/…), le canonical reste celui de la variante affichée.
+  const mLang = window.location.pathname.match(/^\/(en|es|pt|de|it|ht)(\/|$)/);
+  const prefixe = mLang ? `/${mLang[1]}` : "";
+  const chemin = opts.chemin.replace(/^\/(en|es|pt|de|it|ht)(?=\/)/, "");
+  const url = SITE_URL + prefixe + (chemin.endsWith("/") ? chemin : chemin + "/");
   const image = opts.image ?? IMAGE_PARTAGE;
   document.title = opts.titre;
   fixerMetaParNom(
@@ -169,4 +173,16 @@ export function appliquerSeo(opts: { titre: string; description: string; chemin:
     document.head.appendChild(canonique);
   }
   canonique.setAttribute("href", url);
+  // Balises hreflang : chaque page existe en 7 langues (français à la racine,
+  // autres langues préfixées), x-default pointe sur le français.
+  const fin = chemin.endsWith("/") ? chemin : chemin + "/";
+  const urlLang = (l: string) => SITE_URL + (l === "fr" ? "" : `/${l}`) + fin;
+  document.querySelectorAll('link[rel="alternate"][hreflang]').forEach((el) => el.remove());
+  for (const l of ["fr", "en", "es", "pt", "de", "it", "ht", "x-default"]) {
+    const lien = document.createElement("link");
+    lien.setAttribute("rel", "alternate");
+    lien.setAttribute("hreflang", l);
+    lien.setAttribute("href", urlLang(l === "x-default" ? "fr" : l));
+    document.head.appendChild(lien);
+  }
 }

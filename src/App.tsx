@@ -51,7 +51,10 @@ function lireRoute(): {
   page: string | null;
   introuvable: boolean;
 } {
-  const p = window.location.pathname;
+  let p = window.location.pathname;
+  // Préfixe de langue éventuel (/en/article/…, /ht/…) : la route se lit sans lui.
+  const mLang = p.match(/^\/(en|es|pt|de|it|ht)(\/.*)?$/);
+  if (mLang) p = mLang[2] ?? "/";
   const base = { rubrique: "toutes", sousRubrique: null, articleId: null, telephoneId: null, page: null, introuvable: false };
   if (/^\/auteur\/stanley-mazile\/?$/.test(p)) {
     return { ...base, page: "auteur" };

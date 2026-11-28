@@ -36,6 +36,9 @@ const Ctx = createContext<ContexteLang | null>(null);
 
 function langueInitiale(): Lang {
   try {
+    // Une URL préfixée par la langue (/en/…, /es/…, /ht/…) impose la langue de la page.
+    const m = window.location.pathname.match(/^\/(en|es|pt|de|it|ht)(\/|$)/);
+    if (m) return m[1] as Lang;
     const s = window.localStorage.getItem("mast-lang");
     if (s && LANGS.some((l) => l.code === s)) return s as Lang;
   } catch {
