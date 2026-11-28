@@ -3,6 +3,9 @@ import type { ContenuLang } from "../contenu";
 
 const donnees: ContenuLang = {
  "filInfo": [
+  "AI: Google changes the brain of its search engine — Gemini 4 Hydrogen rolled out to every user, worldwide",
+  "Tech: Meta launches Direct, Instagram's standalone messaging app — usable even without an Instagram account",
+  "AI: Claude Fable 5.2 sends the counters wild — 1,000 AI agents build an operating system in eight days, Fermat formalized in 30 hours",
   "Series: “The Hunting Wives” season 2 online this Thursday, November 26, 2026 on Netflix — eight episodes, more than 20 million views for season 1, season 3 already ordered",
   "Business: CrowdStrike buys Zscaler for $43.9 billion, the biggest acquisition in cybersecurity history",
   "AI: Anthropic, the biggest IPO in history ($81.3 billion), is holding its price one week on",
@@ -15,9 +18,7 @@ const donnees: ContenuLang = {
   "Sport: six months after his operation and a fractured sacrum, Yann Schrub makes a moving comeback in Allonnes, 2nd, four seconds behind the winner",
   "Video games: Sylvie Vartan's “Danse ta vie” surges by 2,500% on Spotify thanks to GTA VI — “a total surprise” for the 82-year-old singer",
   "AI & health: Meta opens its models to researchers to track down the invisible source of epileptic seizures",
-  "Tech: Huawei launches OSTA, its first brand since Honor — the O1 Pro (200 Mpx, 7,000 mAh) sold out on day one in its 16 GB version",
-  "Hunger Games: $225 million in three days, the prequel smashes the global box office",
-  "Riemann hypothesis: the 167-year-old million-dollar problem may have been solved with the help of the AI Claude"
+  "Tech: Huawei launches OSTA, its first brand since Honor — the O1 Pro (200 Mpx, 7,000 mAh) sold out on day one in its 16 GB version"
  ],
  "articles": {
   "hunger-games-sunrise-on-the-reaping-225-millions-box-office": {
@@ -471,6 +472,48 @@ const donnees: ContenuLang = {
     "<p>The marriage is strategic: CrowdStrike's Falcon platform watches over endpoints and servers, while Zscaler's Zero Trust Exchange secures network access for users, applications… and now AI agents. Together, the two groups will exceed $10 billion in annual recurring revenue. Jay Chaudhry, Zscaler's founder, will continue to lead the Zscaler business and join CrowdStrike's board. The closing is expected in the second half of CrowdStrike's fiscal 2028 — that is, by early 2028 — subject to a vote by Zscaler shareholders and regulatory approvals.</p>",
     "<p>The signal sent to the market is clear: as attacks grow more sophisticated thanks to artificial intelligence, IT defense is no longer a matter for specialists, but for giants. And the new CrowdStrike-Zscaler combination intends to be the first of them.</p>",
     "<p>Sources: <a href='https://www.nasdaq.com/articles/crowdstrike-acquire-zscaler-inc-all-stock-transaction-valued-approximately-439-billion'>Nasdaq (official release)</a>, <a href='https://www.wsj.com/business/deals/crowdstrike-to-buy-zscaler-in-43-9-billion-stock-swap-4c926031'>The Wall Street Journal</a>, <a href='https://techcrunch.com/2026/11/23/crowdstrike-to-acquire-zscaler-for-44-billion/'>TechCrunch</a>, <a href='https://www.channelnewsasia.com/business/crowdstrike-snaps-zscaler-in-44-billion-deal-cyber-threats-mount-6574651'>Reuters via Channel News Asia</a>. Photo: Coolcaesar, CC BY 4.0 license, via Wikimedia Commons.</p>"
+   ]
+  },
+  "google-search-gemini-4-hydrogen-planete": {
+   "titre": "Google changes the brain of its search engine: Gemini 4 Hydrogen lands for the whole planet",
+   "chapo": "It is the biggest update in Google Search history. Since November 12, 2026, Gemini 4 Hydrogen has been answering searches for every user, everywhere in the world: multi-part questions, typos, ultra-specific requests — the engine finally understands what you actually mean.",
+   "tag": "AI",
+   "legende": "Sundar Pichai, CEO of Google, the search engine's parent company. (Photo: Lukasz Kobus / European Commission, CC BY 4.0, via Wikimedia Commons)",
+   "corps": [
+    "<p>The button has been pressed, and it concerns billions of people. On November 12, 2026, Google rolled out Gemini 4 Hydrogen in its search engine, for every user and all over the world. “The biggest model upgrade to Search yet,” announced Robby Stein, Vice President of Product for Google Search, in the official Google blog post. The most used service on the planet has, in one stroke, changed its brain.</p>",
+    "<h2>It finally understands complicated questions</h2>",
+    "<p>No more chopping queries into keywords. Hydrogen understands nuanced, complicated questions asked in a natural flow of thought: multi-part requests, hard-to-decipher typos, highly specific queries. With deeper instruction following and more precise tool calling, the engine follows exactly what the user wants and addresses each part of the question.</p>",
+    "<h2>Answers you can see, and more links to discover</h2>",
+    "<p>The second revolution is plain to see: responses become highly visual and easy to scan — more images, structured responses, comparison tables and custom-built tools, at the usual speed of Search. And behind the scenes, Hydrogen's advanced reasoning supercharges the “query fan-out” technique: Search runs simultaneous queries across all the subtopics tied to your question, connecting you to a broader range of helpful links than before — including sites you might never have discovered. All with richer language understanding across every language supported by AI Mode. The new Search is available today: just type a question to meet it.</p>",
+    "<p><strong>Sources:</strong> <a href='https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/'>Google — “Google Search gets a major upgrade with Gemini 4 Hydrogen”, official post of November 12, 2026</a>. Photo: Lukasz Kobus / European Commission, CC BY 4.0 license, via Wikimedia Commons.</p>"
+   ]
+  },
+  "meta-direct-messagerie-instagram-sans-compte": {
+   "titre": "Instagram takes its messages out of the app: Direct, the messaging app that doesn't even require an Instagram account",
+   "chapo": "Meta has launched Direct, a standalone messaging app brought to you by Instagram, in testing since November 17, 2026 in Türkiye and Thailand. The surprise: you can sign up with a simple email or phone number, with no Instagram account at all.",
+   "tag": "Tech",
+   "legende": "The headquarters of Meta Platforms, Instagram's parent company, in Menlo Park, California. (Photo: LPS.1, CC0, via Wikimedia Commons)",
+   "corps": [
+    "<p>Instagram is taking its conversations out of the main app. Meta has introduced Direct, a brand-new messaging app brought to you by Instagram, built for chatting one-on-one or in groups with friends and family. It has been testing since November 17, 2026 in Türkiye and Thailand, on Android and iOS. “We built Direct to provide a dedicated space for these close connections,” Meta explains in its official post.</p>",
+    "<h2>Doodling in your chats, changing the voice of your replies</h2>",
+    "<p>Direct packs the creative toolkit that built Instagram's messaging culture: Draw, to doodle and sketch right inside chat threads; Notes, the quick status updates at the top of the inbox; custom stickers you create yourself; Voice Effects, fun audio effects — crowd laughter, underwater sounds — to add to your replies; and visual themes to personalize the background of every conversation.</p>",
+    "<h2>The real earthquake: getting in without an Instagram account</h2>",
+    "<p>That is the detail that changes everything: Direct works with or without an Instagram account. You sign up with an email address or a phone number, period. People who already have an Instagram account can log in with their usual credentials — and their existing chats sync across both apps. Without an Instagram account, only your contacts can message you or add you to a group, by entering your exact username or scanning your QR code. Meta also built protections in from the start: only contacts and people you are already connected to can start a chat, parents get supervision tools — seeing who their teen is messaging, adjusting safety settings, setting daily time limits — and the minimum age is 13, with technology that proactively detects under-13 accounts, which are deleted if their age is not verified. One question remains: after Türkiye and Thailand, will Direct set out to conquer the world?</p>",
+    "<p><strong>Sources:</strong> <a href='https://about.fb.com/news/2026/11/introducing-direct-an-app-just-for-messaging/'>Meta — “Introducing Direct: An App Just for Messaging”, official post of November 17, 2026</a>. Photo: LPS.1, CC0 license, via Wikimedia Commons.</p>"
+   ]
+  },
+  "claude-fable-5-2-mythos-anthropic-records": {
+   "titre": "1,000 AI agents built an operating system in eight days: Claude Fable 5.2, the model sending every counter wild",
+   "chapo": "Anthropic unveiled Claude Fable 5.2 and Claude Mythos 5.2 on November 9, 2026, its most capable models yet: outputs up to 30% faster, lower prices, and feats never seen before — a working operating system designed in eight days by a swarm of more than 1,000 agents, and the complete formalization of Fermat's Last Theorem in just 30 hours.",
+   "tag": "AI",
+   "legende": "Dario Amodei, co-founder and CEO of Anthropic. (Photo: TechCrunch, CC BY 2.0, via Wikimedia Commons)",
+   "corps": [
+    "<p>The AI race has just changed scale. On November 9, 2026, Anthropic introduced Claude Fable 5.2 and Claude Mythos 5.2, designed to tackle the most daunting technical challenges. The two names designate the same underlying model: Fable, with strong cybersecurity and biology safeguards, is available to all users; Mythos, its most powerful version, is reserved for verified organizations through Anthropic's Life Sciences and Cyber programs. On the menu: outputs up to 30% faster than the 5.1 generation, a lower price — $8 per million input tokens, $40 per million output tokens — and an optional fast mode that speeds up generation by up to 2.5 times.</p>",
+    "<h2>An operating system born in eight days</h2>",
+    "<p>The wildest experiment in the official post fits in one sentence: an Anthropic engineer gave Fable 5.2 the task of designing a prototype operating system. Starting from an empty folder, the model coordinated more than 1,000 subagents, working around the clock for eight days writing, testing and reviewing code. The result: a working system that boots on a laptop, with its own kernel, disk, keyboard and network drivers, permanent storage, windows, a login screen, an installer — and built-in Claude functionality. The same model migrated a critical Anthropic production service from Python to Rust: the service now starts about 26 times faster. And Anthropic admits it: more than 90% of the changes merged into its core codebase are now written by Claude.</p>",
+    "<h2>Fermat wrapped up in 30 hours, black holes elucidated</h2>",
+    "<p>On the science side, the counters are spinning too. A first formalization of Fermat's Last Theorem — its complete translation into computer-checkable language — had taken 11 days for a research version of Claude. A team of 1,000 Fable 5.2 agents redid it, entirely, in 30 hours, with one-third as many action tokens and a proof seven times shorter. Fable 5.2 also solved two open problems in the physics of black holes, including a calculation sketched in 2003 and never completed, and designed from scratch three working electronic devices — four-layer boards routed, enclosures modeled, software programmed — all operational with no electrical modifications needed. On the benchmarks published by Anthropic, Fable 5.2 notably scores 49.1% on FrontierCode 2.0, the highest score of any released model tested at maximum effort, and 89.3% on OSWorld 2.1. And in cybersecurity, Mythos 5.2 hunts flaws like no other: according to a security company cited by Anthropic, one in six confirmed bugs found by Mythos had been missed by every other frontier model tested; the model reaches 89.6% on the internal CVE Rediscovery evaluation. The bar has, once again, been raised.</p>",
+    "<p><strong>Sources:</strong> <a href='https://www.anthropic.com/claude-fable-and-mythos-5-2'>Anthropic — “Introducing Claude Fable 5.2 and Claude Mythos 5.2”, official post of November 9, 2026 (anthropic.com Newsroom)</a>. Photo: TechCrunch, CC BY 2.0 license, via Wikimedia Commons.</p>"
    ]
   }
  },

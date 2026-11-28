@@ -3,6 +3,9 @@ import type { ContenuLang } from "../contenu";
 
 const donnees: ContenuLang = {
  "filInfo": [
+  "KI: Google tauscht das Gehirn seiner Suchmaschine aus — Gemini 4 Hydrogen für alle Nutzer weltweit ausgerollt",
+  "Tech: Meta startet Direct, die eigenständige Instagram-Messenger-App — sogar ohne Instagram-Konto nutzbar",
+  "KI: Claude Fable 5.2 lässt die Zähler heißlaufen — 1.000 KI-Agenten erschaffen in acht Tagen ein Betriebssystem, Fermat in 30 Stunden formalisiert",
   "Serien: „The Hunting Wives“ Staffel 2 diesen Donnerstag, dem 26. November 2026, auf Netflix online — acht Folgen, mehr als 20 Millionen Aufrufe für Staffel 1, Staffel 3 bereits bestellt",
   "Business: CrowdStrike kauft Zscaler für 43,9 Milliarden Dollar, die größte Übernahme in der Geschichte der Cybersicherheit",
   "KI: Anthropic, der größte Börsengang der Geschichte (81,3 Milliarden Dollar), hält seinen Kurs eine Woche später",
@@ -15,9 +18,7 @@ const donnees: ContenuLang = {
   "Sport: Sechs Monate nach seiner Operation und einem Kreuzbeinbruch gelingt Yann Schrub in Allonnes ein bewegendes Comeback — Zweiter, nur vier Sekunden hinter dem Sieger",
   "Videospiele: Sylvie Vartans „Danse ta vie“ explodiert dank GTA VI um 2 500 % auf Spotify — „eine totale Überraschung“ für die 82-jährige Sängerin",
   "KI & Gesundheit: Meta öffnet seine Modelle für Forscher, um den unsichtbaren Herd von Epilepsie-Anfällen aufzuspüren",
-  "Tech: Huawei startet OSTA, seine erste neue Marke seit Honor — das O1 Pro (200 Mpx, 7 000 mAh) ist in der 16-GB-Version schon am ersten Tag ausverkauft",
-  "Hunger Games: 225 Millionen Dollar in drei Tagen — das Prequel sprengt die weltweiten Kinocharts",
-  "Riemannsche Vermutung: Das 167 Jahre alte Millionen-Dollar-Problem soll mit Hilfe der KI Claude gelöst sein"
+  "Tech: Huawei startet OSTA, seine erste neue Marke seit Honor — das O1 Pro (200 Mpx, 7 000 mAh) ist in der 16-GB-Version schon am ersten Tag ausverkauft"
  ],
  "articles": {
   "echecs-roman-shogdzhiev-11-ans-record-grand-maitre": {
@@ -471,6 +472,48 @@ const donnees: ContenuLang = {
     "<p>Die Verbindung ist strategisch: Die Falcon-Plattform von CrowdStrike überwacht Endgeräte und Server, während der Zero Trust Exchange von Zscaler die Netzwerkzugänge der Nutzer, der Anwendungen… und nun auch der KI-Agenten sichert. Zusammen werden die beiden Gruppen mehr als 10 Milliarden Dollar jährliche wiederkehrende Einnahmen überschreiten. Jay Chaudhry, Gründer von Zscaler, wird die Zscaler-Aktivität weiter leiten und in den Verwaltungsrat von CrowdStrike einziehen. Der Abschluss wird für die zweite Hälfte des Geschäftsjahres 2028 von CrowdStrike erwartet — also bis Anfang 2028 —, vorbehaltlich der Abstimmung der Zscaler-Aktionäre und der behördlichen Genehmigungen.</p>",
     "<p>Das an den Markt gesendete Signal ist klar: Während die Angriffe dank künstlicher Intelligenz immer ausgefeilter werden, ist die IT-Verteidigung keine Sache von Spezialisten mehr, sondern von Giganten. Und das neue Gebilde CrowdStrike-Zscaler will der erste von ihnen sein.</p>",
     "<p>Quellen: <a href='https://www.nasdaq.com/articles/crowdstrike-acquire-zscaler-inc-all-stock-transaction-valued-approximately-439-billion'>Nasdaq (offizielle Mitteilung)</a>, <a href='https://www.wsj.com/business/deals/crowdstrike-to-buy-zscaler-in-43-9-billion-stock-swap-4c926031'>The Wall Street Journal</a>, <a href='https://techcrunch.com/2026/11/23/crowdstrike-to-acquire-zscaler-for-44-billion/'>TechCrunch</a>, <a href='https://www.channelnewsasia.com/business/crowdstrike-snaps-zscaler-in-44-billion-deal-cyber-threats-mount-6574651'>Reuters via Channel News Asia</a>. Foto: Coolcaesar, Lizenz CC BY 4.0, via Wikimedia Commons.</p>"
+   ]
+  },
+  "google-search-gemini-4-hydrogen-planete": {
+   "titre": "Google tauscht das Gehirn seiner Suchmaschine aus: Gemini 4 Hydrogen startet für den ganzen Planeten",
+   "chapo": "Es ist das größte Update in der Geschichte von Google Search. Seit dem 12. November 2026 beantwortet Gemini 4 Hydrogen die Suchanfragen aller Nutzer, überall auf der Welt: mehrteilige Fragen, Tippfehler, ultrapräzise Anliegen — die Maschine versteht endlich, was Sie wirklich meinen.",
+   "tag": "KI",
+   "legende": "Sundar Pichai, CEO von Google, der Muttergesellschaft der Suchmaschine. (Foto: Lukasz Kobus / Europäische Kommission, CC BY 4.0, via Wikimedia Commons)",
+   "corps": [
+    "<p>Der Knopf wurde gedrückt, und er betrifft Milliarden Menschen. Am 12. November 2026 hat Google Gemini 4 Hydrogen in seiner Suchmaschine ausgerollt, für alle Nutzer und weltweit. „Das bisher größte Modell-Upgrade für Search“, verkündet Robby Stein, Vice President of Product für Google Search, im offiziellen Beitrag des Google-Blogs. Der meistgenutzte Dienst des Planeten hat auf einen Schlag sein Gehirn gewechselt.</p>",
+    "<h2>Endlich versteht sie komplizierte Fragen</h2>",
+    "<p>Schluss mit zerstückelten Stichwörtern. Hydrogen versteht nuancierte, komplizierte Fragen, gestellt im natürlichen Gedankenfluss: mehrteilige Anliegen, schwer zu entziffernde Tippfehler, sehr spezifische Anfragen. Mit vertiefter Anweisungsbefolgung und präziseren Tool-Aufrufen folgt die Maschine genau dem, was der Nutzer will, und beantwortet jeden Teil der Frage.</p>",
+    "<h2>Antworten, die man sieht — und mehr Links zum Entdecken</h2>",
+    "<p>Die zweite Revolution ist deutlich sichtbar: Die Antworten werden stark visuell und leicht zu überfliegen — mehr Bilder, strukturierte Antworten, Vergleichstabellen und maßgeschneiderte Werkzeuge, in der gewohnten Geschwindigkeit von Search. Und hinter den Kulissen beschleunigt Hydrogens fortgeschrittenes Schlussfolgern die Technik des „Query Fan-out“: Die Suche startet gleichzeitige Anfragen zu allen Unterthemen der Frage und verbindet den Nutzer so mit einer breiteren Auswahl an Links als zuvor — darunter Seiten, die er nie entdeckt hätte. Dazu ein reicheres Sprachverständnis in allen vom KI-Modus unterstützten Sprachen. Die neue Suche ist ab heute verfügbar: einfach eine Frage eintippen.</p>",
+    "<p><strong>Sources :</strong> <a href='https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/'>Google — „Google Search gets a major upgrade with Gemini 4 Hydrogen“, offizieller Beitrag vom 12. November 2026</a>. Foto: Lukasz Kobus / Europäische Kommission, Lizenz CC BY 4.0, via Wikimedia Commons.</p>"
+   ]
+  },
+  "meta-direct-messagerie-instagram-sans-compte": {
+   "titre": "Instagram holt seine Nachrichten aus der App: Direct, der Messenger, der nicht einmal ein Instagram-Konto verlangt",
+   "chapo": "Meta hat Direct gestartet, eine eigenständige Messenger-App von Instagram, seit dem 17. November 2026 in der Türkei und in Thailand im Test. Die Überraschung: Man kann sich mit einer einfachen E-Mail-Adresse oder Telefonnummer anmelden, ganz ohne Instagram-Konto.",
+   "tag": "Tech",
+   "legende": "Der Hauptsitz von Meta Platforms, der Muttergesellschaft von Instagram, in Menlo Park (Kalifornien). (Foto: LPS.1, CC0, via Wikimedia Commons)",
+   "corps": [
+    "<p>Instagram holt seine Unterhaltungen aus der Haupt-App. Meta hat Direct vorgestellt, eine brandneue Messenger-App von Instagram, gedacht für Gespräche zu zweit oder in Gruppen mit Freunden und Familie. Sie wird seit dem 17. November 2026 in der Türkei und in Thailand getestet, auf Android und iOS. „Wir haben Direct gebaut, um einen eigenen Raum für diese engen Verbindungen zu bieten“, erklärt Meta in seinem offiziellen Beitrag.</p>",
+    "<h2>Im Chat zeichnen, die Stimme der Antworten verändern</h2>",
+    "<p>Direct bringt die kreative Werkzeugkiste mit, die Instagrams Nachrichten-Kultur geprägt hat: Draw, um direkt in den Chatverläufen zu zeichnen und zu kritzeln; Notes, die kleinen Statusmeldungen oben im Posteingang; selbst erstellte personalisierte Sticker; Voice Effects, lustige Audioeffekte — Publikumslachen, Unterwasserstimme — für die eigenen Antworten; und visuelle Themen, um den Hintergrund jeder Unterhaltung zu personalisieren.</p>",
+    "<h2>Das wahre Beben: Einstieg ohne Instagram-Konto</h2>",
+    "<p>Genau dieses Detail ändert alles: Direct funktioniert mit oder ohne Instagram-Konto. Man meldet sich mit einer E-Mail-Adresse oder einer Telefonnummer an, Punkt. Wer schon ein Instagram-Konto hat, kann sich mit seinen gewohnten Zugangsdaten anmelden — und seine bestehenden Chats synchronisieren sich zwischen beiden Apps. Ohne Instagram-Konto können nur Ihre Kontakte Ihnen schreiben oder Sie zu einer Gruppe hinzufügen, indem sie Ihren exakten Benutzernamen eingeben oder Ihren QR-Code scannen. Meta hat die Schutzfunktionen auch von Anfang an verstärkt: Nur Kontakte und bereits verbundene Personen können ein Gespräch beginnen, Eltern erhalten Aufsichtswerkzeuge — sehen, mit wem ihr Teenager schreibt, Sicherheitseinstellungen anpassen, tägliche Zeitlimits festlegen —, und das Mindestalter beträgt 13 Jahre, mit einer Technologie, die Konten von unter 13-Jährigen proaktiv erkennt; diese werden gelöscht, wenn ihr Alter nicht verifiziert wird. Eine Frage bleibt: Wird Direct nach der Türkei und Thailand die Welt erobern?</p>",
+    "<p><strong>Sources :</strong> <a href='https://about.fb.com/news/2026/11/introducing-direct-an-app-just-for-messaging/'>Meta — „Introducing Direct: An App Just for Messaging“, offizieller Beitrag vom 17. November 2026</a>. Foto: LPS.1, Lizenz CC0, via Wikimedia Commons.</p>"
+   ]
+  },
+  "claude-fable-5-2-mythos-anthropic-records": {
+   "titre": "1.000 KI-Agenten erschufen in acht Tagen ein Betriebssystem: Claude Fable 5.2, das Modell, das alle Zähler heißlaufen lässt",
+   "chapo": "Anthropic hat am 9. November 2026 Claude Fable 5.2 und Claude Mythos 5.2 vorgestellt, seine leistungsstärksten Modelle: bis zu 30 % schnellere Antworten, sinkende Preise und nie gesehene Leistungen — ein funktionsfähiges Betriebssystem, in acht Tagen von einem Schwarm aus mehr als 1.000 Agenten entworfen, und die vollständige Formalisierung von Fermats letztem Satz in nur 30 Stunden.",
+   "tag": "KI",
+   "legende": "Dario Amodei, Mitgründer und CEO von Anthropic. (Foto: TechCrunch, CC BY 2.0, via Wikimedia Commons)",
+   "corps": [
+    "<p>Das KI-Rennen hat gerade die Maßstäbe gewechselt. Am 9. November 2026 stellte Anthropic Claude Fable 5.2 und Claude Mythos 5.2 vor, entwickelt für die anspruchsvollsten technischen Herausforderungen. Die beiden Namen bezeichnen dasselbe zugrunde liegende Modell: Fable, mit verstärkten Schutzvorkehrungen in Cybersicherheit und Biologie, steht allen Nutzern offen; Mythos, seine leistungsstärkste Version, ist verifizierten Organisationen vorbehalten, über Anthropics Programme Life Sciences und Cyber. Auf dem Menü: bis zu 30 % schnellere Antworten als die Generation 5.1, ein gesenkter Preis — 8 Dollar pro Million Eingabe-Tokens, 40 Dollar pro Million Ausgabe-Tokens — und ein optionaler Schnellmodus, der die Generierungsgeschwindigkeit um das 2,5-Fache steigert.</p>",
+    "<h2>Ein Betriebssystem, geboren in acht Tagen</h2>",
+    "<p>Das verrückteste Experiment des offiziellen Beitrags passt in einen Satz: Ein Anthropic-Ingenieur beauftragte Fable 5.2 mit dem Entwurf eines Prototyp-Betriebssystems. Ausgehend von einem leeren Ordner koordinierte das Modell mehr als 1.000 Subagenten, die acht Tage lang rund um die Uhr Code schrieben, testeten und prüften. Ergebnis: ein funktionsfähiges System, das auf einem Laptop startet, mit eigenem Kernel, Festplatten-, Tastatur- und Netzwerktreibern, dauerhaftem Speicher, Fenstern, Anmeldebildschirm, Installationsprogramm — und integrierten Claude-Funktionen. Dasselbe Modell migrierte einen kritischen Produktionsdienst von Anthropic von Python nach Rust: Der Dienst startet nun etwa 26-mal schneller. Und Anthropic gibt es zu: Mehr als 90 % der Änderungen, die in seine zentrale Codebasis übernommen werden, schreibt inzwischen Claude.</p>",
+    "<h2>Fermat in 30 Stunden erledigt, Schwarze Löcher aufgeklärt</h2>",
+    "<p>Auch in der Wissenschaft laufen die Zähler heiß. Eine erste Formalisierung von Fermats letztem Satz — seine vollständige Übersetzung in eine computerprüfbare Sprache — hatte eine Forschungsversion von Claude 11 Tage gekostet. Ein Team aus 1.000 Fable-5.2-Agenten hat sie vollständig neu erstellt, in 30 Stunden, mit einem Drittel der Aktions-Tokens und einem siebenmal kürzeren Beweis. Fable 5.2 löste außerdem zwei offene Probleme der Physik Schwarzer Löcher, darunter eine 2003 skizzierte und nie vollendete Berechnung, und entwarf von Grund auf drei funktionsfähige elektronische Geräte — vierschichtige Leiterplatten geroutet, Gehäuse modelliert, Software programmiert —, alle ohne elektrische Nachbesserung betriebsbereit. In den von Anthropic veröffentlichten Benchmarks erzielt Fable 5.2 insbesondere 49,1 % auf FrontierCode 2.0, den höchsten Wert aller veröffentlichten, bei maximalem Aufwand getesteten Modelle, und 89,3 % auf OSWorld 2.1. Und in der Cybersicherheit jagt Mythos 5.2 Schwachstellen wie kein anderes: Laut einem von Anthropic zitierten Sicherheitsunternehmen war einer von sechs bestätigten, von Mythos gefundenen Fehlern allen anderen getesteten Frontier-Modellen entgangen; das Modell erreicht 89,6 % in der internen Auswertung CVE Rediscovery. Die Messlatte ist, einmal mehr, gestiegen.</p>",
+    "<p><strong>Sources :</strong> <a href='https://www.anthropic.com/claude-fable-and-mythos-5-2'>Anthropic — „Introducing Claude Fable 5.2 and Claude Mythos 5.2“, offizieller Beitrag vom 9. November 2026 (Newsroom auf anthropic.com)</a>. Foto: TechCrunch, Lizenz CC BY 2.0, via Wikimedia Commons.</p>"
    ]
   }
  },

@@ -3,6 +3,9 @@ import type { ContenuLang } from "../contenu";
 
 const donnees: ContenuLang = {
  "filInfo": [
+  "IA: Google cambia il cervello del suo motore di ricerca — Gemini 4 Hydrogen distribuito a tutti gli utenti, in tutto il mondo",
+  "Tech: Meta lancia Direct, l'app di messaggistica autonoma di Instagram — utilizzabile anche senza account Instagram",
+  "IA: Claude Fable 5.2 fa impazzire i contatori — 1.000 agenti IA creano un sistema operativo in otto giorni, Fermat formalizzato in 30 ore",
   "Serie: «The Hunting Wives» stagione 2 online questo giovedì 26 novembre 2026 su Netflix — otto episodi, più di 20 milioni di visualizzazioni per la stagione 1, stagione 3 già ordinata",
   "Business: CrowdStrike acquista Zscaler per 43,9 miliardi di dollari, la più grande acquisizione della storia della cybersicurezza",
   "IA: Anthropic, la più grande quotazione in Borsa della storia (81,3 miliardi di dollari), tiene il suo prezzo una settimana dopo",
@@ -15,9 +18,7 @@ const donnees: ContenuLang = {
   "Sport: sei mesi dopo l'operazione e una frattura del sacro, Yann Schrub firma un ritorno commovente ad Allonnes, 2° a quattro secondi dalla vittoria",
   "Videogiochi: «Danse ta vie» di Sylvie Vartan esplode del 2 500% su Spotify grazie a GTA VI — «una sorpresa totale» per la cantante di 82 anni",
   "IA & salute: Meta apre i suoi modelli ai ricercatori per rintracciare il focolaio invisibile delle crisi epilettiche",
-  "Tech: Huawei lancia OSTA, il suo primo marchio da Honor — l'O1 Pro (200 Mpx, 7 000 mAh) esaurito fin dal primo giorno nella versione 16 GB",
-  "Hunger Games: 225 milioni di dollari in tre giorni, il prequel fa esplodere il box-office mondiale",
-  "Ipotesi di Riemann: il problema da un milione di dollari vecchio di 167 anni sarebbe stato risolto con l'aiuto dell'IA Claude"
+  "Tech: Huawei lancia OSTA, il suo primo marchio da Honor — l'O1 Pro (200 Mpx, 7 000 mAh) esaurito fin dal primo giorno nella versione 16 GB"
  ],
  "articles": {
   "echecs-roman-shogdzhiev-11-ans-record-grand-maitre": {
@@ -471,6 +472,48 @@ const donnees: ContenuLang = {
     "<p>Il matrimonio è strategico: la piattaforma Falcon di CrowdStrike sorveglia i terminali e i server, mentre lo Zero Trust Exchange di Zscaler protegge gli accessi di rete degli utenti, delle applicazioni… e ormai degli agenti IA. Insieme, i due gruppi supereranno i 10 miliardi di dollari di ricavi ricorrenti annuali. Jay Chaudhry, fondatore di Zscaler, continuerà a dirigere l'attività Zscaler ed entrerà nel consiglio di amministrazione di CrowdStrike. La chiusura è attesa nel secondo semestre dell'esercizio 2028 di CrowdStrike — cioè entro l'inizio del 2028 — subordinata al voto degli azionisti di Zscaler e alle autorizzazioni regolamentari.</p>",
     "<p>Il segnale inviato al mercato è chiaro: mentre gli attacchi diventano più sofisticati grazie all'intelligenza artificiale, la difesa informatica non è più una questione di specialisti, ma di giganti. E il nuovo insieme CrowdStrike-Zscaler intende essere il primo di essi.</p>",
     "<p>Fonti: <a href='https://www.nasdaq.com/articles/crowdstrike-acquire-zscaler-inc-all-stock-transaction-valued-approximately-439-billion'>Nasdaq (comunicato ufficiale)</a>, <a href='https://www.wsj.com/business/deals/crowdstrike-to-buy-zscaler-in-43-9-billion-stock-swap-4c926031'>The Wall Street Journal</a>, <a href='https://techcrunch.com/2026/11/23/crowdstrike-to-acquire-zscaler-for-44-billion/'>TechCrunch</a>, <a href='https://www.channelnewsasia.com/business/crowdstrike-snaps-zscaler-in-44-billion-deal-cyber-threats-mount-6574651'>Reuters via Channel News Asia</a>. Foto: Coolcaesar, licenza CC BY 4.0, via Wikimedia Commons.</p>"
+   ]
+  },
+  "google-search-gemini-4-hydrogen-planete": {
+   "titre": "Google cambia il cervello del suo motore di ricerca: Gemini 4 Hydrogen arriva per tutto il pianeta",
+   "chapo": "È il più grande aggiornamento della storia di Google Search. Dal 12 novembre 2026, Gemini 4 Hydrogen risponde alle ricerche di tutti gli utenti, in tutto il mondo: domande in più parti, errori di battitura, richieste ultraprecise — il motore capisce finalmente ciò che vuoi davvero dire.",
+   "tag": "IA",
+   "legende": "Sundar Pichai, amministratore delegato di Google, casa madre del motore di ricerca. (Foto: Lukasz Kobus / Commissione europea, CC BY 4.0, via Wikimedia Commons)",
+   "corps": [
+    "<p>Il pulsante è stato premuto, e riguarda miliardi di persone. Il 12 novembre 2026, Google ha distribuito Gemini 4 Hydrogen nel suo motore di ricerca, per tutti gli utenti e in tutto il mondo. «Il più grande aggiornamento di modello della storia di Search», annuncia Robby Stein, vicepresidente di prodotto di Google Search, nell'articolo ufficiale del blog di Google. Il servizio più utilizzato del pianeta ha, in un colpo solo, cambiato cervello.</p>",
+    "<h2>Capisce finalmente le domande complicate</h2>",
+    "<p>Basta parole chiave tagliate a pezzi. Hydrogen capisce le domande sfumate e complicate, poste nel flusso naturale del pensiero: richieste in più parti, errori di battitura difficili da decifrare, interrogazioni molto specifiche. Con un seguito delle istruzioni rafforzato e chiamate agli strumenti più precise, il motore segue esattamente ciò che l'utente chiede e risponde a ogni parte della domanda.</p>",
+    "<h2>Risposte che si vedono, e più link da scoprire</h2>",
+    "<p>Seconda rivoluzione, ben visibile: le risposte diventano altamente visive e facili da scorrere — più immagini, risposte strutturate, tabelle comparative e strumenti creati su misura, alla solita velocità di Search. E dietro le quinte, il ragionamento avanzato di Hydrogen potenzia la tecnica del «query fan-out»: la ricerca lancia interrogazioni simultanee su tutti i sottoargomenti legati alla domanda, collegando l'utente a una gamma di link più ampia di prima — compresi siti che non avrebbe mai scoperto. Il tutto con una comprensione delle lingue arricchita in tutte le lingue supportate dalla Modalità IA. La nuova Search è disponibile da oggi: basta digitare una domanda per incontrarla.</p>",
+    "<p><strong>Sources :</strong> <a href='https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/'>Google — «Google Search gets a major upgrade with Gemini 4 Hydrogen», articolo ufficiale del 12 novembre 2026</a>. Foto: Lukasz Kobus / Commissione europea, licenza CC BY 4.0, via Wikimedia Commons.</p>"
+   ]
+  },
+  "meta-direct-messagerie-instagram-sans-compte": {
+   "titre": "Instagram tira fuori i suoi messaggi dall'app: Direct, la messaggistica che non chiede nemmeno un account Instagram",
+   "chapo": "Meta ha lanciato Direct, un'applicazione di messaggistica autonoma firmata Instagram, in test dal 17 novembre 2026 in Turchia e in Thailandia. La sorpresa: ci si può iscrivere con una semplice e-mail o un numero di telefono, senza alcun account Instagram.",
+   "tag": "Tech",
+   "legende": "La sede di Meta Platforms, casa madre di Instagram, a Menlo Park (California). (Foto: LPS.1, CC0, via Wikimedia Commons)",
+   "corps": [
+    "<p>Instagram tira fuori le sue conversazioni dall'applicazione principale. Meta ha presentato Direct, un'applicazione di messaggistica completamente nuova proposta da Instagram, pensata per chiacchierare in privato o in gruppo con amici e famiglia. È in test dal 17 novembre 2026 in Turchia e in Thailandia, su Android e iOS. «Abbiamo costruito Direct per offrire uno spazio dedicato a questi legami stretti», spiega Meta nel suo articolo ufficiale.</p>",
+    "<h2>Disegnare nei messaggi, cambiare la voce delle risposte</h2>",
+    "<p>Direct imbarca la cassetta degli attrezzi creativa che ha creato la cultura dei messaggi di Instagram: Draw, per disegnare e scarabocchiare direttamente nei fili di conversazione; Notes, i piccoli stati visualizzati in cima alla casella di posta; adesivi personalizzati da creare da sé; Voice Effects, effetti audio divertenti — risate di folla, voce sott'acqua — da applicare alle risposte; e temi visivi per personalizzare lo sfondo di ogni conversazione.</p>",
+    "<h2>Il vero terremoto: entrare senza account Instagram</h2>",
+    "<p>È il dettaglio che cambia tutto: Direct funziona con o senza account Instagram. Ci si iscrive con un indirizzo e-mail o un numero di telefono, punto. Chi ha già un account Instagram può accedere con le proprie credenziali abituali — e le sue conversazioni esistenti si sincronizzano tra le due applicazioni. Senza account Instagram, solo i tuoi contatti possono scriverti o aggiungerti a un gruppo, inserendo il tuo nome utente esatto o scansionando il tuo codice QR. Meta ha anche blindato le protezioni fin dall'inizio: solo i contatti e le persone già connesse possono avviare una conversazione, i genitori dispongono di strumenti di supervisione — vedere con chi il loro adolescente si scrive, regolare le impostazioni di sicurezza, fissare limiti di tempo quotidiani —, e l'età minima è di 13 anni, con una tecnologia di rilevamento proattivo degli account di minori di 13 anni, eliminati se la loro età non viene verificata. Resta una domanda: dopo Turchia e Thailandia, Direct partirà alla conquista del mondo?</p>",
+    "<p><strong>Sources :</strong> <a href='https://about.fb.com/news/2026/11/introducing-direct-an-app-just-for-messaging/'>Meta — «Introducing Direct: An App Just for Messaging», articolo ufficiale del 17 novembre 2026</a>. Foto: LPS.1, licenza CC0, via Wikimedia Commons.</p>"
+   ]
+  },
+  "claude-fable-5-2-mythos-anthropic-records": {
+   "titre": "1.000 agenti IA hanno creato un sistema operativo in otto giorni: Claude Fable 5.2, il modello che fa impazzire i contatori",
+   "chapo": "Anthropic ha presentato il 9 novembre 2026 Claude Fable 5.2 e Claude Mythos 5.2, i suoi modelli più potenti: risposte fino al 30% più rapide, prezzi in calo e imprese mai viste — un sistema operativo funzionante progettato in otto giorni da uno sciame di oltre 1.000 agenti, e la formalizzazione completa dell'ultimo teorema di Fermat in sole 30 ore.",
+   "tag": "IA",
+   "legende": "Dario Amodei, cofondatore e amministratore delegato di Anthropic. (Foto: TechCrunch, CC BY 2.0, via Wikimedia Commons)",
+   "corps": [
+    "<p>La corsa all'IA ha appena cambiato scala. Il 9 novembre 2026, Anthropic ha presentato Claude Fable 5.2 e Claude Mythos 5.2, progettati per affrontare le sfide tecniche più temibili. I due nomi designano lo stesso modello sottostante: Fable, con barriere rafforzate in cybersicurezza e biologia, è aperto a tutti gli utenti; Mythos, la sua versione più potente, è riservato alle organizzazioni verificate, tramite i programmi Life Sciences e Cyber di Anthropic. Nel menu: risposte fino al 30% più rapide rispetto alla generazione 5.1, un prezzo in calo — 8 dollari per milione di token in ingresso, 40 dollari in uscita — e una modalità rapida opzionale che moltiplica la velocità di generazione per 2,5.</p>",
+    "<h2>Un sistema operativo nato in otto giorni</h2>",
+    "<p>L'esperimento più folle dell'articolo ufficiale sta in una frase: un ingegnere di Anthropic ha affidato a Fable 5.2 la progettazione di un sistema operativo prototipo. Partendo da una cartella vuota, il modello ha coordinato più di 1.000 sotto-agenti, al lavoro giorno e notte per otto giorni a scrivere, testare e rileggere codice. Risultato: un sistema funzionante che si avvia su un portatile, con il suo kernel, i suoi driver di disco, tastiera e rete, memoria permanente, finestre, una schermata di accesso, un programma di installazione — e funzioni Claude integrate. Lo stesso modello ha migrato un servizio di produzione critico di Anthropic da Python a Rust: il servizio ora si avvia circa 26 volte più velocemente. E Anthropic lo ammette: più del 90% delle modifiche fuse nella sua base di codice centrale è oggi scritto da Claude.</p>",
+    "<h2>Fermat chiuso in 30 ore, buchi neri chiariti</h2>",
+    "<p>Sul fronte scientifico, anche qui i contatori impazziscono. Una prima formalizzazione dell'ultimo teorema di Fermat — la sua traduzione completa in un linguaggio verificabile dal computer — aveva richiesto 11 giorni a una versione di ricerca di Claude. Una squadra di 1.000 agenti Fable 5.2 l'ha rifatta, interamente, in 30 ore, con tre volte meno token di azione e una dimostrazione sette volte più breve. Fable 5.2 ha inoltre risolto due problemi aperti della fisica dei buchi neri, tra cui un calcolo abbozzato nel 2003 e mai completato, e progettato da zero tre dispositivi elettronici funzionanti — schede a quattro strati instradate, involucri modellati, software programmati —, tutti operativi senza alcuna modifica elettrica. Nei test pubblicati da Anthropic, Fable 5.2 firma in particolare il 49,1% su FrontierCode 2.0, il miglior punteggio dei modelli pubblicati testati al massimo sforzo, e l'89,3% su OSWorld 2.1. E in cybersicurezza, Mythos 5.2 dà la caccia alle falle come nessun altro: secondo un'azienda di sicurezza citata da Anthropic, un bug confermato su sei trovato da Mythos era sfuggito a tutti gli altri modelli di frontiera testati; il modello raggiunge l'89,6% nella valutazione interna CVE Rediscovery. L'asticella, ancora una volta, si è appena alzata.</p>",
+    "<p><strong>Sources :</strong> <a href='https://www.anthropic.com/claude-fable-and-mythos-5-2'>Anthropic — «Introducing Claude Fable 5.2 and Claude Mythos 5.2», articolo ufficiale del 9 novembre 2026 (sezione Newsroom di anthropic.com)</a>. Foto: TechCrunch, licenza CC BY 2.0, via Wikimedia Commons.</p>"
    ]
   }
  },

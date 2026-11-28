@@ -96,3 +96,6 @@ export const articleLigueChampions = "https://thumb.wikimedia.org/wikipedia/comm
 export const articleHuntingWives = "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Actress_Malin_Akerman_Visits_TODAY_Show_%2850025994896%29.jpg/1280px-Actress_Malin_Akerman_Visits_TODAY_Show_%2850025994896%29.jpg";
 
 export const articleCrowdStrikeZscaler = "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/150_Mathilda_Place.jpg/1280px-150_Mathilda_Place.jpg";
+export const articleHydrogen = "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Sundar_Pichai_%282023%29.jpg/1280px-Sundar_Pichai_%282023%29.jpg";
+export const articleDirect = "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Meta_Platforms_Headquarters_Menlo_Park_California.jpg/1280px-Meta_Platforms_Headquarters_Menlo_Park_California.jpg";
+export const articleFable = "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Dario_Amodei_at_TechCrunch_Disrupt_2023_03.jpg/1280px-Dario_Amodei_at_TechCrunch_Disrupt_2023_03.jpg";

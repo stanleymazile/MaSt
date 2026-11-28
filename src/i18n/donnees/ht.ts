@@ -3,6 +3,9 @@ import type { ContenuLang } from "../contenu";
 
 const donnees: ContenuLang = {
  "filInfo": [
+  "IA : Google chanje sèvo motè rechèch li a — Gemini 4 Hydrogen deplwaye pou tout itilizatè, nan lemonn antye",
+  "Teknoloji : Meta lanse Direct, aplikasyon mesajri Instagram la ki endepandan — ou ka itilize l menm san kont Instagram",
+  "IA : Claude Fable 5.2 fè kontè yo vole — 1 000 ajan IA kreye yon sistèm operasyon nan uit jou, Fermat fòmalize nan 30 èdtan",
   "Seri : « The Hunting Wives » sezon 2 sou entènèt jedi sa a, 26 novanm 2026, sou Netflix — uit epizòd, plis pase 20 milyon vizyonaj pou sezon 1, sezon 3 deja kòmande",
   "Biznis : CrowdStrike achte Zscaler pou 43,9 milya dola, pi gwo akizisyon nan istwa sekirite enfòmatik la",
   "IA : Anthropic, pi gwo antre nan Bous nan istwa (81,3 milya dola), kenbe pri li yon semèn apre",
@@ -15,9 +18,7 @@ const donnees: ContenuLang = {
   "Espò : sis mwa apre operasyon li ak yon frakti sakrom, Yann Schrub siyen yon retou ki boulvèse moun nan Allonnes, 2yèm a kat segonn de viktwa a",
   "Jwèt videyo : « Danse ta vie » Sylvie Vartan eksploze de 2 500 % sou Spotify gras a GTA VI — « yon sipriz total » pou chantèz 82 lane a",
   "IA & sante : Meta louvri modèl li yo bay chèchè yo pou yo kouri dèyè fwaye envizib kriz epilepsi yo",
-  "Tek : Huawei lanse OSTA, premye mak li depi Honor — O1 Pro a (200 Mpx, 7 000 mAh) fini nan stok depi premye jou a nan vèsyon 16 Go a",
-  "Hunger Games : 225 milyon dola nan twa jou, prequel la eksploze box-office mondyal la",
-  "Ipotèz Riemann : pwoblèm yon milyon dola ki gen 167 lane a ta rezoud ak èd IA Claude"
+  "Tek : Huawei lanse OSTA, premye mak li depi Honor — O1 Pro a (200 Mpx, 7 000 mAh) fini nan stok depi premye jou a nan vèsyon 16 Go a"
  ],
  "articles": {
   "hunger-games-sunrise-on-the-reaping-225-millions-box-office": {
@@ -471,6 +472,48 @@ const donnees: ContenuLang = {
     "<p>Maryaj la estratejik : platfòm Falcon CrowdStrike la veye tèminal ak sèvè yo, pandan Zero Trust Exchange Zscaler a pwoteje aksè rezo itilizatè yo, aplikasyon yo… epi kounye a ajan IA yo. Ansam, de gwoup yo pral depase 10 milya dola revni rekòman chak ane. Jay Chaudhry, fondatè Zscaler, pral kontinye dirije aktivite Zscaler a epi l pral antre nan konsèy administrasyon CrowdStrike. Yo prevwa fèmen an nan dezyèm semès egzèsis 2028 CrowdStrike la — sa vle di rive nan kòmansman 2028 — si aksyonè Zscaler yo vote epi otorite regilasyon yo bay otorizasyon.</p>",
     "<p>Siyal yo voye bay mache a klè : pandan atak yo ap vin pi sofistike gras a entèlijans atifisyèl, defans enfòmatik la pa zafè espesyalis ankò, men zafè jeyan. Epi nouvo ansanm CrowdStrike-Zscaler a gen entansyon premye ladan yo.</p>",
     "<p>Sous : <a href='https://www.nasdaq.com/articles/crowdstrike-acquire-zscaler-inc-all-stock-transaction-valued-approximately-439-billion'>Nasdaq (kominike ofisyèl)</a>, <a href='https://www.wsj.com/business/deals/crowdstrike-to-buy-zscaler-in-43-9-billion-stock-swap-4c926031'>The Wall Street Journal</a>, <a href='https://techcrunch.com/2026/11/23/crowdstrike-to-acquire-zscaler-for-44-billion/'>TechCrunch</a>, <a href='https://www.channelnewsasia.com/business/crowdstrike-snaps-zscaler-in-44-billion-deal-cyber-threats-mount-6574651'>Reuters via Channel News Asia</a>. Foto : Coolcaesar, lisans CC BY 4.0, via Wikimedia Commons.</p>"
+   ]
+  },
+  "google-search-gemini-4-hydrogen-planete": {
+   "titre": "Google chanje sèvo motè rechèch li a : Gemini 4 Hydrogen debake pou tout planèt la",
+   "chapo": "Se pi gwo mizajou nan istwa Google Search. Depi 12 novanm 2026, Gemini 4 Hydrogen reponn rechèch tout itilizatè, toupatou nan lemonn : kesyon ki gen plizyè pati, fot nan tape, demann ki trè presi — motè a finalman konprann sa w vrèman vle di.",
+   "tag": "IA",
+   "legende": "Sundar Pichai, direktè jeneral Google, konpayi paran motè rechèch la. (Foto : Lukasz Kobus / Komisyon Ewopeyèn, CC BY 4.0, via Wikimedia Commons)",
+   "corps": [
+    "<p>Yo peze bouton an, e sa konsène milya moun. 12 novanm 2026, Google deplwaye Gemini 4 Hydrogen nan motè rechèch li a, pou tout itilizatè epi nan lemonn antye. « Pi gwo mizajou modèl nan istwa Search », Robby Stein, vis-prezidan pwodui Google Search, anonse nan atik ofisyèl blog Google la. Sèvis yo plis itilize sou planèt la fenk chanje sèvo, yon sèl kou.</p>",
+    "<h2>Li finalman konprann kesyon konplike yo</h2>",
+    "<p>Fini ak mo kle koupe an moso. Hydrogen konprann kesyon ki gen nyans epi ki konplike, yo poze nan kouran natirèl panse a : demann ki gen plizyè pati, fot nan tape ki difisil pou dechifre, rechèch ki trè espesifik. Gras ak yon swivi enstriksyon ki ranfòse epi apèl zouti ki pi presi, motè a swiv egzakteman sa itilizatè a mande epi li reponn chak pati nan kesyon an.</p>",
+    "<h2>Repons ou ka wè, epi plis lyen pou dekouvri</h2>",
+    "<p>Dezyèm revolisyon an, li byen vizib : repons yo vin trè vizyèl epi fasil pou pase ladan yo — plis imaj, repons estriktire, tablo konparatif epi zouti yo kreye sou mezi, nan vitès abityèl Search la. Epi dèyè sèn nan, rezonman avanse Hydrogen an bay teknik « query fan-out » la plis fòs : rechèch la lanse demann an menm tan sou tout sou-sijè ki lye ak kesyon an, sa ki konekte itilizatè a ak yon seri lyen ki pi laj pase anvan — menm sit li pa t ap janm dekouvri. Tout sa ak yon konpreyansyon lang ki pi rich nan tout lang Mode IA a sipòte. Nouvo Search la disponib depi jodi a : ou jis bezwen tape yon kesyon pou w rankontre l.</p>",
+    "<p><strong>Sources :</strong> <a href='https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/'>Google — « Google Search gets a major upgrade with Gemini 4 Hydrogen », atik ofisyèl 12 novanm 2026</a>. Foto : Lukasz Kobus / Komisyon Ewopeyèn, lisans CC BY 4.0, via Wikimedia Commons.</p>"
+   ]
+  },
+  "meta-direct-messagerie-instagram-sans-compte": {
+   "titre": "Instagram retire mesaj li yo nan aplikasyon an : Direct, mesajri ki pa menm mande yon kont Instagram",
+   "chapo": "Meta lanse Direct, yon aplikasyon mesajri endepandan Instagram siyen, nan tès depi 17 novanm 2026 nan Tiki ak nan Tayland. Sipriz la : ou ka enskri ak yon senp imèl oswa yon nimewo telefòn, san okenn kont Instagram.",
+   "tag": "Tech",
+   "legende": "Syèj Meta Platforms, konpayi paran Instagram, nan Menlo Park (Kalifòni). (Foto : LPS.1, CC0, via Wikimedia Commons)",
+   "corps": [
+    "<p>Instagram retire konvèsasyon li yo nan aplikasyon prensipal la. Meta prezante Direct, yon tout nouvo aplikasyon mesajri Instagram pwopoze, yo panse pou diskite youn a youn oswa an gwoup ak zanmi w ak fanmi w. Li nan tès depi 17 novanm 2026 nan Tiki ak nan Tayland, sou Android ak iOS. « Nou bati Direct pou n ofri yon espas ki dedye ak lyen pwòch sa yo », Meta eksplike nan atik ofisyèl li a.</p>",
+    "<h2>Desine nan mesaj ou yo, chanje vwa repons ou yo</h2>",
+    "<p>Direct pote bwat zouti kreyatif ki te kreye kilti mesaj Instagram yo : Draw, pou desine ak grifone dirèkteman nan fil diskisyon yo ; Notes, ti estati ki parèt anlè bwat resepsyon an ; otokolan pèsonalize ou kreye ou menm ; Voice Effects, efè odyo ki amizan — ri foul moun, vwa anba dlo — pou mete sou repons ou yo ; epi tèm vizyèl pou pèsonalize fon chak konvèsasyon.</p>",
+    "<h2>Vre tranbleman an : antre san kont Instagram</h2>",
+    "<p>Se detay sa a ki chanje tout bagay : Direct mache avèk oswa san kont Instagram. Ou enskri ak yon adrès imèl oswa yon nimewo telefòn, pwen. Moun ki deja gen yon kont Instagram ka konekte ak idantifyan abityèl yo — epi diskisyon yo deja genyen yo senkwonize ant de aplikasyon yo. San kont Instagram, se sèlman kontak ou yo ki ka ekri w oswa ajoute w nan yon gwoup, lè yo antre idantifyan egzak ou a oswa yo eskane kòd QR ou a. Meta ranfòse pwoteksyon yo depi nan kòmansman an tou : se sèlman kontak ak moun ki deja konekte ki ka kòmanse yon konvèsasyon, paran yo gen zouti siveyans — wè ak kimoun adolesan yo ap pale, regle paramèt sekirite yo, fikse limit tan chak jou —, epi laj minimòm nan se 13 an, ak yon teknoloji ki detekte kont timoun ki poko gen 13 an davans ; yo efase yo si laj yo pa verifye. Yon kesyon rete : apre Tiki ak Tayland, èske Direct ap pati pou konkeri lemonn ?</p>",
+    "<p><strong>Sources :</strong> <a href='https://about.fb.com/news/2026/11/introducing-direct-an-app-just-for-messaging/'>Meta — « Introducing Direct: An App Just for Messaging », atik ofisyèl 17 novanm 2026</a>. Foto : LPS.1, lisans CC0, via Wikimedia Commons.</p>"
+   ]
+  },
+  "claude-fable-5-2-mythos-anthropic-records": {
+   "titre": "1 000 ajan IA kreye yon sistèm operasyon nan uit jou : Claude Fable 5.2, modèl ki fè kontè yo vole",
+   "chapo": "Anthropic devwale 9 novanm 2026 Claude Fable 5.2 ak Claude Mythos 5.2, modèl li yo ki pi pwisan : repons ki jiska 30 % pi rapid, pri ki bese, ak eksplwa yo pa t janm wè — yon sistèm operasyon ki fonksyone, yo konsevwa nan uit jou ak yon bann plis pase 1 000 ajan, epi fòmalizasyon konplè dènye teyorèm Fermat a nan sèlman 30 èdtan.",
+   "tag": "IA",
+   "legende": "Dario Amodei, ko-fondatè ak direktè jeneral Anthropic. (Foto : TechCrunch, CC BY 2.0, via Wikimedia Commons)",
+   "corps": [
+    "<p>Kous IA a fenk chanje echèl. 9 novanm 2026, Anthropic prezante Claude Fable 5.2 ak Claude Mythos 5.2, yo konsevwa pou leve defi teknik ki pi redoutab yo. De non yo deziyen menm modèl ki anba a : Fable, ak pwoteksyon ranfòse nan sibèsekirite ak nan biyoloji, li ouvè pou tout itilizatè ; Mythos, vèsyon li ki pi pwisan an, li rezève pou òganizasyon verifye, atravè pwogram Life Sciences ak Cyber Anthropic yo. Nan meni an : repons ki jiska 30 % pi rapid pase jenerasyon 5.1 la, yon pri ki bese — 8 dola pou chak milyon jeton nan antre, 40 dola nan sòti — epi yon mòd rapid opsyonèl ki miltipliye vitès jenerasyon an pa 2,5.</p>",
+    "<h2>Yon sistèm operasyon ki fèt nan uit jou</h2>",
+    "<p>Eksperyans ki pi fou nan atik ofisyèl la chita nan yon fraz : yon enjenyè Anthropic konfye Fable 5.2 konsepsyon yon sistèm operasyon pwototip. Li pati nan yon dosye vid, modèl la kowòdone plis pase 1 000 sou-ajan, ki travay lajounen kou lannwit pandan uit jou ap ekri, teste ak reli kòd. Rezilta : yon sistèm ki fonksyone, ki demare sou yon pòtab, ak nwayo li, pilòt disk, klavye ak rezo li yo, yon estokaj pèmanan, fenèt, yon ekran koneksyon, yon enstalatè — epi fonksyon Claude ki entegre. Menm modèl la migre yon sèvis pwodiksyon kritik Anthropic soti nan Python ale nan Rust : sèvis la demare kounye a anviwon 26 fwa pi rapid. Epi Anthropic rekonèt li : plis pase 90 % modifikasyon yo fizyone nan kòd santral li a, se Claude ki ekri yo jodi a.</p>",
+    "<h2>Fermat boukle nan 30 èdtan, twou nwa yo eliside</h2>",
+    "<p>Bò syans, kontè yo vole tou. Yon premye fòmalizasyon dènye teyorèm Fermat a — tradiksyon konplè li nan yon lang òdinatè ka verifye — te mande 11 jou pou yon vèsyon rechèch Claude. Yon ekip 1 000 ajan Fable 5.2 refè l, antyèman, nan 30 èdtan, ak twa fwa mwens jeton aksyon epi yon demonstrasyon sèt fwa pi kout. Fable 5.2 rezoud tou de pwoblèm ouvè nan fizik twou nwa yo, pami yo yon kalkil yo te eskiye an 2003 epi yo pa t janm fini, epi li konsevwa depi zewo twa aparèy elektwonik ki fonksyone — kat kat kouch yo woute, bwatye yo modelize, lojisyèl yo pwograme —, tout operasyonèl san okenn modifikasyon elektrik. Sou ban tès Anthropic pibliye yo, Fable 5.2 siyen sitou 49,1 % sou FrontierCode 2.0, pi bon eskò pami modèl yo pibliye yo teste ak efò maksimòm, epi 89,3 % sou OSWorld 2.1. Epi nan sibèsekirite, Mythos 5.2 chase fay tankou okenn lòt : dapre yon konpayi sekirite Anthropic site, yon bog konfime sou sis Mythos te jwenn te chape anba tout lòt modèl fwontyè yo te teste ; modèl la rive 89,6 % sou evalyasyon entèn CVE Rediscovery a. Ba a fenk monte, yon lòt fwa ankò.</p>",
+    "<p><strong>Sources :</strong> <a href='https://www.anthropic.com/claude-fable-and-mythos-5-2'>Anthropic — « Introducing Claude Fable 5.2 and Claude Mythos 5.2 », atik ofisyèl 9 novanm 2026 (seksyon Newsroom anthropic.com)</a>. Foto : TechCrunch, lisans CC BY 2.0, via Wikimedia Commons.</p>"
    ]
   }
  },
