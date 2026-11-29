@@ -5,6 +5,7 @@ import { articleAnthropicIpo, articleMileyMariage, articlePittJolie, articleBond
   articleHumanityFirstExam,
   articleCincinnati,
   articleBlackFriday,
+  articleCapacocha,
 } from "./images";
 
 export interface Fiche {
@@ -49,6 +50,7 @@ export const RUBRIQUES: Record<string, string> = {
   jeux: "Jeux",
   telephones: "Téléphones",
   business: "Business",
+  histoire: "Histoire",
 };
 
 export const SOUS_RUBRIQUES: Record<string, string> = {
@@ -98,6 +100,7 @@ export const NAV_RUBRIQUES: { id: string; label: string }[] = [
   { id: "jeux", label: "Jeux" },
   { id: "business", label: "Business" },
   { id: "streaming", label: "Streaming" },
+  { id: "histoire", label: "Histoire" },
 ];
 
 export const ARTICLES: Article[] = [
@@ -212,6 +215,32 @@ export const ARTICLES: Article[] = [
       "<h2>Et maintenant, Charlotte</h2>",
       "<p>Cincinnati ne compte pas s'arrêter là : l'équipe se déplace dès ce dimanche au Bank of America Stadium pour affronter Charlotte FC en demi-finale de Conférence Est. Charlotte a validé sa qualification le même samedi en battant Chicago Fire 2-1, pour une victoire 2-0 dans sa série. Et la folie des play-offs ne s'arrête pas à Cincinnati : la veille, vendredi, Lionel Messi et l'Inter Miami avaient eux aussi été éliminés, par le Columbus Crew. Les favoris tombent les uns après les autres — et c'est le neuvième du classement qui mène la danse.</p>",
       "<p><strong>Sources :</strong> <a href='https://www.mlssoccer.com/playoffs/2026/news/fc-cincinnati-topple-nashville-sc-in-all-time-playoff-upset'>MLSsoccer.com</a> ; <a href='https://www.mlssoccer.com/playoffs/2026/news/nashville-sc-s-storybook-season-comes-to-abrupt-end'>MLSsoccer.com</a> ; <a href='https://beta.thescore.com/news/3669689/cincinnati-eliminates-supporters-shield-winners-nashville'>theScore</a>. Photo : Hayden Schiff, licence CC BY 4.0, via Wikimedia Commons.</p>",
+    ],
+  },
+  {
+    id: "capacocha-enfants-llullaillaco-argentine",
+    imageUrl: "https://upload.wikimedia.org/wikipedia/commons/9/9f/Llullaillaco_mummies_in_Salta_city%2C_Argentina.jpg",
+    rubrique: "histoire",
+    tag: "Histoire",
+    titre: "En Argentine : les Incas pratiquaient des cérémonies au cours desquelles des enfants étaient sacrifiés en offrande aux divinités",
+    chapo: "Le 16 mars 1999, près du sommet du volcan Llullaillaco, à 6 739 mètres d'altitude, des archéologues ont découvert trois enfants incas intacts dans la glace, sacrifiés cinq siècles plus tôt lors du rite de la capacocha — et l'analyse de leurs cheveux a raconté leur dernière année.",
+    image: articleCapacocha,
+    legende: "La Doncella, l'aînée des trois enfants du Llullaillaco, conservée au Musée d'archéologie de haute montagne de Salta, en Argentine. (Photo : grooverpedro, CC BY 2.0, via Wikimedia Commons)",
+    auteur: "Stanley Mazile",
+    date: "29 novembre 2026",
+    dateIso: "2026-11-29",
+    lecture: "5 min de lecture",
+    corps: [
+      "<p>C'était le plus grand rite sacrificiel de l'Empire inca : la capacocha, ou qhapaq hucha. Pour honorer les divinités, les Incas choisissaient des enfants réputés pour leur beauté et leur perfection, issus de familles de l'élite, et les offraient aux apus, les montagnes sacrées, au sommet des plus hauts sommets des Andes. Ces enfants devenaient des messagers entre les humains et les dieux, chargés de porter les prières de leurs communautés dans l'au-delà.</p>",
+      "<h2>Trois enfants retrouvés à 6 700 mètres d'altitude</h2>",
+      "<p>Le 16 mars 1999, les archéologues Johan Reinhard et María Constanza Ceruti découvrent trois corps gelés près du sommet du volcan Llullaillaco, un géant de 6 739 mètres à la frontière entre l'Argentine et le Chili. Il y a là une fille d'environ 13 ans, surnommée « La Doncella », un garçon et une fillette de 4 à 5 ans — la fillette sera surnommée « l'enfant foudroyé », car la foudre a frappé sa tombe après son inhumation. Morts entre 1462 et 1507, selon la datation au radiocarbone, ils reposaient à environ 6 700 mètres d'altitude, dans l'un des sites archéologiques les plus hauts du monde.</p>",
+      "<p>Le froid glacial et l'air sec du sommet les ont conservés de façon exceptionnelle : tissus, organes internes, cheveux et vêtements sont restés intacts pendant cinq siècles. Les enfants du Llullaillaco comptent parmi les momies les mieux préservées jamais découvertes dans le monde.</p>",
+      "<h2>Leurs cheveux racontent leur dernière année</h2>",
+      "<p>Une étude de référence, menée par Andrew S. Wilson et ses collègues et publiée en ligne le 29 juillet 2013 dans la revue PNAS (vol. 110, n° 33, p. 13322-13327), a analysé leurs cheveux centimètre par centimètre — les cheveux poussent d'environ un centimètre par mois, ce qui en fait une véritable archive de la dernière année de leur vie. Résultat : La Doncella avait été sélectionnée environ un an avant sa mort. Son alimentation était devenue celle de l'élite, riche en maïs et en protéines animales. Sa consommation de coca a fortement augmenté douze mois, puis six mois avant sa mort, et celle d'alcool — la chicha, une bière de maïs — a grimpé en flèche dans les six à huit dernières semaines, probablement pour la maintenir docile et la sédater. Ses cheveux contenaient la plus forte concentration de coca jamais mesurée dans des restes humains des Andes.</p>",
+      "<p>Aucun des trois corps ne porte de signe de violence. Tout indique que La Doncella est morte dans son sommeil, sous l'effet de la sédation, exposée au froid du sommet — une fin que les chercheurs décrivent comme l'aboutissement d'une année entière de préparation rituelle.</p>",
+      "<h2>Un héritage qui fait encore débat</h2>",
+      "<p>Déclarés biens historiques nationaux par l'Argentine le 20 juin 2001, les trois enfants sont conservés depuis 2007 au Musée d'archéologie de haute montagne de Salta, dans le nord de l'Argentine, dans des vitrines maintenues à −20 °C. Mais leur exposition fait débat : des dirigeants indigènes demandent que les enfants soient rendus au Llullaillaco, la montagne sacrée où ils avaient été inhumés, tandis que les scientifiques défendent la conservation de témoignages uniques sur le monde inca.</p>",
+      "<p><strong>Sources :</strong> <a href='https://www.pnas.org/doi/full/10.1073/pnas.1305117110'>PNAS</a> (Wilson et al., 29 juillet 2013, DOI : 10.1073/pnas.1305117110) ; <a href='https://www.nationalgeographic.com/culture/article/130729-inca-mummy-maiden-sacrifice-coca-alcohol-drug-mountain-andes-children'>National Geographic</a> (29 juillet 2013) ; Musée d'archéologie de haute montagne de Salta. Photo : grooverpedro, licence CC BY 2.0, via Wikimedia Commons.</p>",
     ],
   },
   {

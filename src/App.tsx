@@ -40,6 +40,7 @@ const RUBRIQUES_CARTES: { id: string; nom: string; desc: string }[] = [
   { id: "jeux", nom: "Jeux", desc: "GTA, consoles et les sorties qui comptent" },
   { id: "telephones", nom: "Téléphones", desc: "Les fiches caractéristiques des modèles récents, points forts et points faibles" },
   { id: "business", nom: "Business", desc: "Économie, bourse et les nouveaux produits qui innovent" },
+  { id: "histoire", nom: "Histoire", desc: "Civilisations, grandes découvertes et récits qui éclairent le présent" },
 ];
 
 /** Lit la route courante (/ , /rubrique/:id , /rubrique/:id/:sous , /article/:id , /telephone/:id , pages d'info) pour ouvrir directement la bonne vue. */
