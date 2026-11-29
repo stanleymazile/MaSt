@@ -3,6 +3,10 @@ import type { ContenuLang } from "../contenu";
 
 const donnees: ContenuLang = {
  "filInfo": [
+  "Celebrità: Mike Love, cofondatore dei Beach Boys, è morto sabato 28 novembre 2026 a 85 anni, circondato dalla famiglia",
+  "IA: i modelli più potenti falliscono nei compiti più semplici — Google DeepMind lancia «Humanity's First Exam»",
+  "Calcio: impresa storica in MLS — Cincinnati, nona, elimina Nashville, primatista di punti, 1-0 due volte",
+  "Business: Black Friday da record negli Stati Uniti — 13,1 miliardi di dollari spesi online, +11,1 %",
   "People: Brad Pitt e Angelina Jolie chiudono la guerra per Château Miraval — accordo annunciato mercoledì 25 novembre 2026, dieci anni dopo la separazione",
   "People: Miley Cyrus ha sposato Maxx Morando sabato 21 novembre 2026 a Palm Springs — le foto ufficiali fanno il giro del mondo",
   "IA: Google cambia il cervello del suo motore di ricerca — Gemini 4 Hydrogen distribuito a tutti gli utenti, in tutto il mondo",
@@ -14,11 +18,7 @@ const donnees: ContenuLang = {
   "Calcio: il PSG perde l'imbattibilità contro la Roma (2-2) e il Bayern cade a Lille — notte folle in Champions League",
   "IA: GPT-6 disegna proteine che funzionano davvero in laboratorio — 35 design su 322 si sono legati al loro bersaglio",
   "Business: Sanofi acquista Insmed per 41 miliardi di dollari, la più grande acquisizione farmaceutica dell'anno",
-  "Cricket: a 15 anni, Vaibhav Sooryavanshi colpisce 204 run in 53 palle e polverizza quattro record mondiali",
-  "Cinema: «Villeneuve» supera 1,9 M$ al box-office del Québec in 12 giorni — il trailer ha fatto piangere Jacques, il figlio di Gilles",
-  "Serie: «The Body» raddoppia il suo pubblico nella 2ª settimana (9,5 M di visualizzazioni, +86%) e conquista la vetta di Netflix",
-  "Sport: sei mesi dopo l'operazione e una frattura del sacro, Yann Schrub firma un ritorno commovente ad Allonnes, 2° a quattro secondi dalla vittoria",
-  "Videogiochi: «Danse ta vie» di Sylvie Vartan esplode del 2 500% su Spotify grazie a GTA VI — «una sorpresa totale» per la cantante di 82 anni"
+  "Cricket: a 15 anni, Vaibhav Sooryavanshi colpisce 204 run in 53 palle e polverizza quattro record mondiali"
  ],
  "articles": {
   "echecs-roman-shogdzhiev-11-ans-record-grand-maitre": {
@@ -546,6 +546,69 @@ const donnees: ContenuLang = {
     "<h2>Cinque anni d'amore e una proposta in Giappone</h2>",
     "<p>Miley Cyrus e Maxx Morando stanno insieme da circa cinque anni. Il loro fidanzamento era stato confermato nel dicembre 2025: il batterista aveva chiesto la mano della cantante a Kyoto, in Giappone, «all'ultimissimo momento dell'ultimissimo giorno» di un viaggio compiuto l'anno precedente, come ha raccontato alla rivista Wonderland nel luglio 2026. Il matrimonio arriva appena due mesi dopo l'uscita della sua canzone «Let's Get Married» — «Sposiamoci» —: i fan vi vedono oggi un indizio che lei aveva lasciato loro in piena luce.</p>",
     "<p><strong>Fonti:</strong> <a href='https://people.com/miley-cyrus-marries-maxx-morando-11877139'>People</a>; <a href='https://ew.com/miley-cyrus-marries-maxx-morando-after-5-years-of-dating-12267542'>Entertainment Weekly</a>; <a href='https://people.com/who-is-maxx-morando-miley-cyrus-husband-12274368'>People (ritratto di Maxx Morando)</a>. Foto: Santi Miramon, licenza CC BY 3.0, via Wikimedia Commons.</p>"
+   ]
+  },
+  "mike-love-beach-boys-mort-85-ans": {
+   "titre": "La voce dell'estate eterna si è spenta: Mike Love, cofondatore dei Beach Boys, è morto a 85 anni",
+   "chapo": "Sabato 28 novembre 2026, Mike Love si è spento a 85 anni, circondato dalla famiglia, ha annunciato la sua portavoce. Cofondatore dei Beach Boys nel 1961 e voce di «Surfin' USA», «California Girls» e «Good Vibrations», era l'ultimo pilastro di un gruppo che ha inventato il sogno californiano in musica.",
+   "tag": "Celebrità",
+   "legende": "Mike Love, cantante e cofondatore dei Beach Boys. (Foto: Brian Peters, CC BY 2.0, via Wikimedia Commons)",
+   "corps": [
+    "<p>La musica ha appena perso una delle sue voci più riconoscibili. Mike Love, cofondatore e cantante dei Beach Boys, è morto sabato 28 novembre 2026, all'età di 85 anni. La sua portavoce, Katie Altman, ha annunciato la notizia in un comunicato: si è spento quella stessa sera, circondato dalla famiglia. Nessuna causa ufficiale del decesso è stata comunicata nell'immediato.</p>",
+    "<h2>Sessantacinque anni di carriera, una sola voce</h2>",
+    "<p>Nato Michael Edward Love il 15 marzo 1941 a Los Angeles, fondò i Beach Boys nel 1961 con i cugini Brian, Dennis e Carl Wilson e il loro amico Al Jardine. Unico membro costante del gruppo per sessantacinque anni, ne divenne il leader sul palco e la voce solista delle canzoni che hanno definito la California in musica: «Surfin' USA», «California Girls», «I Get Around», «Good Vibrations» e «Kokomo», di cui co-scrisse il testo. La sua voce nasale, immediatamente riconoscibile, cantava il sole, le spiagge e la spensieratezza — e ha attraversato le generazioni.</p>",
+    "<blockquote>«Con grande rispetto, condivido che Mike Love è morto questa sera, circondato dalla famiglia. Icona culturale americana, sarà ricordato per il suo talento unico e per l'ispirazione che ha dato a generazioni di musicisti». — Katie Altman, portavoce di Mike Love, in un comunicato ripreso da CNN e People</blockquote>",
+    "<h2>Una salute fragile da mesi</h2>",
+    "<p>La sua salute si era deteriorata negli ultimi mesi: il gruppo aveva annullato numerosi concerti nel 2026, e il pubblico aveva notato, a settembre e ottobre, un cantante indebolito, a volte seduto durante lo spettacolo. Nel giugno 2026, aveva raccontato su Instagram di attraversare un momento difficile dopo la morte della sorella Maureen, oltre a una bronchite e al Covid. Secondo People, che ha ottenuto le registrazioni dei soccorsi, i pompieri sono stati chiamati a casa sua a Malibù sabato intorno alle 17:16, con una rianimazione in corso; il sito parla di arresto cardiaco. Il suo amico intimo, il musicista John Stamos, aveva confidato che stava affrontando «gravi problemi di salute».</p>",
+    "<h2>Brian Wilson se n'è andato nel giugno 2025, Al Jardine ultimo sopravvissuto</h2>",
+    "<p>La scomparsa di Mike Love arriva poco più di un anno dopo quella di Brian Wilson, il genio melodico del gruppo, morto nel giugno 2025. Al Jardine è ora l'ultimo membro fondatore dei Beach Boys ancora in vita. Gli omaggi si susseguono da sabato sera in tutto il mondo: per milioni di fan, i Beach Boys non erano solo un gruppo, erano la colonna sonora dell'estate — e quella colonna sonora ha appena perso la sua voce.</p>",
+    "<p><strong>Fonti:</strong> <a href='https://www.cnn.com/2026/11/29/entertainment/mike-love-beach-boys-dies-hnk?cid=external-feeds_iluminar_meta'>CNN</a> ; <a href='https://people.com/mike-love-dead-beach-boys-8681911'>People</a> ; <a href='https://www.reuters.com/business/media-telecom/mike-love-beach-boys-vocalist-classic-hits-endless-summer-dies-85-2026-11-29/'>Reuters</a> ; <a href='https://www.usatoday.com/story/entertainment/music/2026/11/28/mike-love-beach-boys-cofounder-dies-at-85/92339985007/'>USA Today</a> ; <a href='https://en.wikipedia.org/wiki/Mike_Love'>Wikipedia</a>. Foto: Brian Peters, licenza CC BY 2.0, via Wikimedia Commons.</p>"
+   ]
+  },
+  "google-deepmind-humanitys-first-exam-ia-taches-simples": {
+   "titre": "L'IA risolve le equazioni più folli… ma non sa contare le tazze di caffè",
+   "chapo": "Google DeepMind ha lanciato martedì 24 novembre 2026 un test inedito, «Humanity's First Exam»: 544 domande elementari che qualsiasi essere umano supera a occhi chiusi. Verdetto: i modelli più potenti del mondo, capaci di dimostrare teoremi, sbagliano non appena si pone la stessa domanda in un altro modo.",
+   "tag": "IA",
+   "legende": "La sede di Google DeepMind a Londra, 6 Pancras Square. (Foto: Gciriani, CC BY-SA 4.0, via Wikimedia Commons)",
+   "corps": [
+    "<p>Può dimostrare teoremi vecchi di 167 anni, scrivere codice per giorni, disegnare proteine che funzionano in laboratorio. Ma chiedile di contare le tazze in una foto, e poi riponi la domanda con un'immagine leggermente diversa, e sbaglia. È la lezione bruciante di «Humanity's First Exam», il nuovo test lanciato da Google DeepMind martedì 24 novembre 2026 sulla piattaforma Kaggle: 544 domande di testo e immagine, raggruppate in 136 famiglie di quattro varianti, che coprono 20 capacità fondamentali — contare oggetti, leggere un cartello, seguire un'istruzione di formattazione.</p>",
+    "<h2>Dal 96 al 98 % una volta, 85 % sempre</h2>",
+    "<p>La regola è brutale: un modello ottiene un punto solo se risponde correttamente a tutte e quattro le varianti della stessa domanda, sei volte di seguito. Risultato, secondo il rapporto tecnico di Google DeepMind: i cinque migliori modelli rispondono correttamente al 96-98 % delle domande in un solo tentativo, ma la loro affidabilità crolla non appena devono azzeccare sempre. GPT-6.2 Astra, il migliore della classe, scende al 92,4 %, davanti a GPT-6.2 Sol (86,9 %) e Gemini 4 Neon (85,8 %). Claude Fable 5.2 crolla al 73,7 %. Nella classifica pubblica di Kaggle, Astra culmina al 90,7 %, davanti a Sol (87,5 %) e Gemini 4 Neon (85,6 %). Il divario tra «azzeccare una volta» e «azzeccare sempre» arriva fino a 36 punti per alcuni modelli.</p>",
+    "<blockquote>«Invece di chiedersi se un modello può risolvere un compito una volta, questo esame misura se può risolverlo sempre, anche con lievi variazioni». — Google DeepMind, su Humanity's First Exam</blockquote>",
+    "<h2>L'immagine, il tallone d'Achille dell'IA</h2>",
+    "<p>L'esame ha anche individuato il punto debole numero uno dei modelli: l'interpretazione delle immagini, responsabile di circa il 73 % degli errori. Un esempio citato da Google DeepMind: una foto di quattro tazze di caffè da cui non sale vapore da nessuna — una domanda ovvia per un umano, insidiosa per una macchina. Un altro rompicapo: leggere il colore della terza lettera di ogni parola su un'insegna al neon — verde, giallo, bianco, blu, blu — nell'ordine giusto. Eppure ogni domanda selezionata era stata risposta correttamente da almeno tre valutatori umani su quattro: l'esame non misura l'impossibile, misura l'affidabilità.</p>",
+    "<h2>Un hackathon a caccia di falle</h2>",
+    "<p>Google DeepMind non si ferma qui: un hackathon è aperto su Kaggle fino al 15 dicembre 2026, con 50.000 dollari di premi, perché chiunque possa proporre domande quotidiane che i modelli sbagliano ancora. 112 domande sono pubbliche, con licenza CC-BY-4.0, e 432 restano segrete per evitare che i produttori allenino i loro modelli sulle risposte. Il nome dell'esame è un'allusione deliberata a «Humanity's Last Exam», il test con 2.500 domande da esperti: dopo aver misurato ciò che l'IA fa di più difficile, Google misura ora ciò che sbaglia di più facile. E la lezione è chiara: la potenza non vale nulla senza costanza.</p>",
+    "<p><strong>Fonti:</strong> <a href='https://www.techrepublic.com/article/news-google-humanitys-first-exam-ai-benchmark/'>TechRepublic</a> ; <a href='https://af.net/realtime/deepmind-humanitys-first-exam-cuts-frontier-ai-reliability-to-85-6/'>AF.net</a> ; <a href='https://www.neuralminute.com/news/were-launching-humanitys-first-exam-and-a-kaggle-hackathon/'>Neural Minute</a> ; <a href='https://tickline.news/digest/2026-11-28-ai.html'>Tickline News (AI digest of November 28, 2026)</a>. Foto: Gciriani, licenza CC BY-SA 4.0, via Wikimedia Commons.</p>"
+   ]
+  },
+  "fc-cincinnati-exploit-historique-nashville-mls": {
+   "titre": "31 punti di distacco, 77 punti contro 46… e la nona elimina la prima: la più grande impresa della storia della MLS",
+   "chapo": "Sabato 28 novembre 2026, l'FC Cincinnati ha realizzato la più grande impresa della storia dei play-off della MLS: battuto due volte 1-0, Nashville, vincitore del Supporters' Shield con il record di 77 punti nella stagione regolare, è eliminato al primo turno dall'ultima squadra qualificata.",
+   "tag": "Sport",
+   "legende": "Il TQL Stadium di Cincinnati, teatro dell'impresa. (Foto: Hayden Schiff, CC BY 4.0, via Wikimedia Commons)",
+   "corps": [
+    "<p>All'88º minuto, un primo tocco di palla, e la storia cambia. Entrato in campo all'87º minuto, il centrocampista di 22 anni Samuel Gidi ha segnato il gol della vittoria dell'FC Cincinnati contro Nashville sabato 28 novembre 2026 al TQL Stadium (1-0), su un passaggio luminoso del brasiliano Evander. Cincinnati, che aveva già vinto 1-0 a Nashville nella prima partita, spazza via la serie 2-0 — e diventa la prima squadra classificata nona a eliminare una testa di serie numero 1 dall'introduzione del formato in tre partite nel 2023. La stessa MLS si pone la domanda: è la più grande impresa della storia dei suoi play-off?</p>",
+    "<h2>Nashville, il miglior attacco della storia, zittito due volte</h2>",
+    "<p>La portata dello shock si misura in cifre. Nashville aveva appena chiuso la migliore stagione regolare della storia della MLS: 77 punti, record assoluto, e 71 gol segnati, il terzo miglior attacco del campionato. In 180 minuti di play-off, gli uomini di Nashville non hanno segnato nemmeno un gol. Quattro dei loro gol sono stati annullati per fuorigioco nel corso della serie, i pali hanno tremato più volte, e il portiere di Cincinnati, Roman Celentano, ha effettuato 11 parate e mantenuto la porta inviolata due volte di seguito. Il paradosso è totale: Cincinnati aveva subito 75 gol nella stagione regolare, a tre dal record di gol subiti della lega, e chiudeva 31 punti dietro Nashville nella classifica della Eastern Conference.</p>",
+    "<blockquote>«La stagione di Nashville resterà una delle migliori di tutti i tempi». — Ben Wright, giornalista MLS, su X, il 29 novembre 2026</blockquote>",
+    "<h2>E ora, Charlotte</h2>",
+    "<p>Cincinnati non intende fermarsi qui: la squadra viaggia già questa domenica al Bank of America Stadium per affrontare il Charlotte FC nella semifinale della Eastern Conference. Charlotte ha conquistato la qualificazione lo stesso sabato battendo il Chicago Fire 2-1, per una vittoria 2-0 nella sua serie. E la follia dei play-off non si ferma a Cincinnati: il giorno prima, venerdì, anche Lionel Messi e l'Inter Miami erano stati eliminati, dal Columbus Crew. Le favorite cadono una dopo l'altra — ed è la nona in classifica a dettare il ritmo.</p>",
+    "<p><strong>Fonti:</strong> <a href='https://www.mlssoccer.com/playoffs/2026/news/fc-cincinnati-topple-nashville-sc-in-all-time-playoff-upset'>MLSsoccer.com</a> ; <a href='https://www.mlssoccer.com/playoffs/2026/news/nashville-sc-s-storybook-season-comes-to-abrupt-end'>MLSsoccer.com</a> ; <a href='https://beta.thescore.com/news/3669689/cincinnati-eliminates-supporters-shield-winners-nashville'>theScore</a>. Foto: Hayden Schiff, licenza CC BY 4.0, via Wikimedia Commons.</p>"
+   ]
+  },
+  "black-friday-2026-131-milliards-record-en-ligne": {
+   "titre": "13,1 miliardi di dollari in un giorno: il Black Friday polverizza il suo record, e l'IA ha fatto la spesa",
+   "chapo": "Venerdì 27 novembre 2026, gli americani hanno speso 13,1 miliardi di dollari online per il Black Friday, un record assoluto, in aumento dell'11,1 % su base annua, secondo Adobe Analytics. Tra le 10 e le 14, 14 milioni di dollari partivano ogni minuto — e una parte crescente degli acquisti è stata guidata dall'intelligenza artificiale.",
+   "tag": "Business",
+   "legende": "La folla dei cacciatori di affari del Black Friday. (Foto: Eric.Ray, CC BY-SA 2.0, via Wikimedia Commons)",
+   "corps": [
+    "<p>Gli americani non hanno mai speso così tanto online per un Black Friday. Venerdì 27 novembre 2026, gli acquisti online hanno raggiunto 13,1 miliardi di dollari negli Stati Uniti, l'11,1 % in più rispetto allo scorso anno, secondo i dati di Adobe Analytics riportati da Reuters. Il totale supera persino la previsione di Adobe, che si aspettava circa 12,9 miliardi di dollari. Elettronica e videogiochi hanno dominato le vendite, davanti a giocattoli e prodotti essenziali. La frenesia ha raggiunto il culmine tra le 10 e le 14, ora della costa orientale, con 14 milioni di dollari spesi online ogni minuto. Il giorno prima, il Giorno del Ringraziamento, gli americani avevano già speso 7,1 miliardi di dollari online, il 63,2 % da telefono cellulare.</p>",
+    "<h2>L'IA, nuova capa delle vendite</h2>",
+    "<p>La grande novità di questo Black Friday 2026 è chi ha fatto la spesa: sempre più acquirenti passano da strumenti e agenti di intelligenza artificiale per confrontare i prezzi e trovare le migliori offerte. Il traffico proveniente dall'IA verso i siti commerciali è raddoppiato in un anno, e queste visite si trasformano in acquisti con un'efficacia superiore del 68 % rispetto a un anno fa, secondo Adobe. Gli sconti hanno fatto il resto: fino al 29 % sull'elettronica, 28 % sui giocattoli, 24 % su abbigliamento e televisori. Anche il pagamento a rate esplode: 800 milioni di dollari spesi solo venerdì in «compra ora, paga dopo», in aumento del 7 %.</p>",
+    "<h2>Il Cyber Monday promette di essere ancora più grande</h2>",
+    "<p>E non è finita: Adobe prevede 15,1 miliardi di dollari di spesa online per il Cyber Monday, questo lunedì 30 novembre 2026 — sarebbe il primo giorno della storia a superare i 15 miliardi di dollari online, in aumento del 6,2 % su base annua, di cui 1,09 miliardi in pagamenti differiti. Nell'intera settimana, dal giovedì del Ringraziamento al Cyber Monday, la spesa online dovrebbe raggiungere 47,5 miliardi di dollari, in aumento del 7,4 %. La Federazione nazionale del commercio al dettaglio prevede invece 1.010 miliardi di dollari di vendite per le feste di fine anno, in aumento del 4,2 %. Nonostante l'inflazione e la pressione sui bilanci familiari, gli americani spendono — e spendono online, guidati dall'IA.</p>",
+    "<p><strong>Fonti:</strong> <a href='https://www.reuters.com/business/retail-consumer/black-friday-online-shopping-rises-131-billion-us-adobe-analytics-data-shows-2026-11-28/'>Reuters</a> ; <a href='http://business.adobe.com/resources/holiday-shopping-report.html?ref=easyship.ghost.io'>Adobe</a> ; <a href='https://nypost.com/2026/11/28/us-news/black-friday-sees-13-1-billion-in-online-sales-driven-by-ai-traffic-report/'>New York Post</a> ; <a href='https://foxbusiness.com/retail/black-friday-online-shopping-sales-beat-expectations'>Fox Business</a>. Foto: Eric.Ray, licenza CC BY-SA 2.0, via Wikimedia Commons.</p>"
    ]
   }
  },

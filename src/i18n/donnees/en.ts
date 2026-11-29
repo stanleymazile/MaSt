@@ -3,6 +3,10 @@ import type { ContenuLang } from "../contenu";
 
 const donnees: ContenuLang = {
  "filInfo": [
+  "Celebrities: Mike Love, Beach Boys co-founder, died on Saturday, November 28, 2026, at 85, surrounded by his family",
+  "AI: the most powerful models fail at the simplest tasks — Google DeepMind launches “Humanity's First Exam”",
+  "Soccer: historic MLS upset — Cincinnati, 9th seed, eliminates record points holders Nashville, 1-0 twice",
+  "Business: record Black Friday in the US — $13.1 billion spent online, up 11.1%",
   "People: Brad Pitt and Angelina Jolie settle their war over Château Miraval — settlement announced on Wednesday, November 25, 2026, ten years after their split",
   "People: Miley Cyrus married Maxx Morando on Saturday, November 21, 2026 in Palm Springs — the official photos are going around the world",
   "AI: Google changes the brain of its search engine — Gemini 4 Hydrogen rolled out to every user, worldwide",
@@ -14,11 +18,7 @@ const donnees: ContenuLang = {
   "Football: PSG lose their invincibility against Roma (2-2) and Bayern fall at Lille — a wild night in the Champions League",
   "AI: GPT-6 designs proteins that actually work in the lab — 35 designs out of 322 latched onto their target",
   "Business: Sanofi buys Insmed for $41 billion, the biggest pharma deal of the year",
-  "Cricket: at 15, Vaibhav Sooryavanshi smashes 204 runs off 53 balls and shatters four world records",
-  "Cinema: “Villeneuve” tops $1.9 million at the Quebec box office in 12 days — the trailer brought Jacques, Gilles's son, to tears",
-  "Series: “The Body” doubles its audience in its 2nd week (9.5 million views, +86%) and takes the lead on Netflix",
-  "Sport: six months after his operation and a fractured sacrum, Yann Schrub makes a moving comeback in Allonnes, 2nd, four seconds behind the winner",
-  "Video games: Sylvie Vartan's “Danse ta vie” surges by 2,500% on Spotify thanks to GTA VI — “a total surprise” for the 82-year-old singer"
+  "Cricket: at 15, Vaibhav Sooryavanshi smashes 204 runs off 53 balls and shatters four world records"
  ],
  "articles": {
   "hunger-games-sunrise-on-the-reaping-225-millions-box-office": {
@@ -546,6 +546,69 @@ const donnees: ContenuLang = {
     "<h2>Five years of love and a proposal in Japan</h2>",
     "<p>Miley Cyrus and Maxx Morando have been together for about five years. Their engagement was confirmed in December 2025: the drummer had proposed in Kyoto, Japan, “at the very last moment of the very last day” of a trip taken the previous year, as he told Wonderland magazine in July 2026. The wedding comes just two months after the release of her song “Let's Get Married” — a hint, fans now believe, that she had hidden in plain sight.</p>",
     "<p><strong>Sources:</strong> <a href='https://people.com/miley-cyrus-marries-maxx-morando-11877139'>People</a>; <a href='https://ew.com/miley-cyrus-marries-maxx-morando-after-5-years-of-dating-12267542'>Entertainment Weekly</a>; <a href='https://people.com/who-is-maxx-morando-miley-cyrus-husband-12274368'>People (profile of Maxx Morando)</a>. Photo: Santi Miramon, licence CC BY 3.0, via Wikimedia Commons.</p>"
+   ]
+  },
+  "mike-love-beach-boys-mort-85-ans": {
+   "titre": "The voice of the eternal summer has fallen silent: Mike Love, Beach Boys co-founder, dies at 85",
+   "chapo": "On Saturday, November 28, 2026, Mike Love died at 85, surrounded by his family, his spokeswoman announced. A Beach Boys co-founder in 1961 and the voice of “Surfin’ USA,” “California Girls” and “Good Vibrations,” he was the last pillar of a band that invented the Californian dream in music.",
+   "tag": "Celebrities",
+   "legende": "Mike Love, singer and co-founder of the Beach Boys. (Photo: Brian Peters, CC BY 2.0, via Wikimedia Commons)",
+   "corps": [
+    "<p>Music has just lost one of its most recognizable voices. Mike Love, co-founder and singer of the Beach Boys, died on Saturday, November 28, 2026, at the age of 85. His spokeswoman, Katie Altman, announced the news in a statement: he died that evening, surrounded by his family. No official cause of death was given immediately.</p>",
+    "<h2>Sixty-five years of career, one voice</h2>",
+    "<p>Born Michael Edward Love on March 15, 1941, in Los Angeles, he founded the Beach Boys in 1961 with his cousins Brian, Dennis and Carl Wilson and their friend Al Jardine. The band's only constant member for sixty-five years, he became its frontman on stage and the lead voice of the songs that defined California in music: “Surfin’ USA,” “California Girls,” “I Get Around,” “Good Vibrations” and “Kokomo,” whose lyrics he co-wrote. His nasal voice, instantly recognizable, sang of sun, beaches and carefree days — and it crossed generations.</p>",
+    "<blockquote>“With great respect, I share that Mike Love died this evening, surrounded by family. An American cultural icon, he will be remembered for his singular talent and inspiration to generations of musicians.” — Katie Altman, Mike Love's spokeswoman, in a statement reported by CNN and People</blockquote>",
+    "<h2>Fragile health for months</h2>",
+    "<p>His health had deteriorated in recent months: the band had cancelled many concerts in 2026, and audiences had noticed, in September and October, a weakened singer, sometimes seated during the show. In June 2026, he wrote on Instagram about going through a difficult time after the death of his sister Maureen, on top of bronchitis and Covid. According to People, which obtained the emergency dispatch audio, paramedics were called to his Malibu home on Saturday at around 5:16 p.m., with CPR in progress; the outlet mentions a cardiac arrest. His close friend, musician John Stamos, had said he was facing “serious health challenges.”</p>",
+    "<h2>Brian Wilson gone in June 2025, Al Jardine the last survivor</h2>",
+    "<p>Mike Love's death comes just over a year after that of Brian Wilson, the band's melodic genius, who died in June 2025. Al Jardine is now the last surviving founding member of the Beach Boys. Tributes have been pouring in from around the world since Saturday evening: for millions of fans, the Beach Boys were not just a band, they were the soundtrack of summer — and that soundtrack has just lost its voice.</p>",
+    "<p><strong>Sources:</strong> <a href='https://www.cnn.com/2026/11/29/entertainment/mike-love-beach-boys-dies-hnk?cid=external-feeds_iluminar_meta'>CNN</a> ; <a href='https://people.com/mike-love-dead-beach-boys-8681911'>People</a> ; <a href='https://www.reuters.com/business/media-telecom/mike-love-beach-boys-vocalist-classic-hits-endless-summer-dies-85-2026-11-29/'>Reuters</a> ; <a href='https://www.usatoday.com/story/entertainment/music/2026/11/28/mike-love-beach-boys-cofounder-dies-at-85/92339985007/'>USA Today</a> ; <a href='https://en.wikipedia.org/wiki/Mike_Love'>Wikipedia</a>. Photo: Brian Peters, CC BY 2.0 license, via Wikimedia Commons.</p>"
+   ]
+  },
+  "google-deepmind-humanitys-first-exam-ia-taches-simples": {
+   "titre": "AI can solve the wildest equations… but it fails at counting coffee mugs",
+   "chapo": "Google DeepMind launched an unprecedented test on Tuesday, November 24, 2026, “Humanity's First Exam”: 544 elementary questions that any human passes with their eyes closed. The verdict: the world's most powerful models, capable of proving theorems, get it wrong as soon as the same question is asked differently.",
+   "tag": "AI",
+   "legende": "Google DeepMind's headquarters in London, 6 Pancras Square. (Photo: Gciriani, CC BY-SA 4.0, via Wikimedia Commons)",
+   "corps": [
+    "<p>It can prove 167-year-old theorems, write code for days, design proteins that work in the lab. But ask it to count mugs in a photo, then ask the same question with a slightly different image, and it gets it wrong. That is the stinging lesson of “Humanity's First Exam,” the new test launched by Google DeepMind on Tuesday, November 24, 2026, on the Kaggle platform: 544 text and image questions, grouped into 136 families of four variants, covering 20 foundational capabilities — counting objects, reading a sign, following a formatting instruction.</p>",
+    "<h2>96 to 98% once, 85% every time</h2>",
+    "<p>The rule is brutal: a model only scores a point if it answers all four variants of the same question correctly, six times in a row. The result, according to Google DeepMind's technical report: the five best models answer 96 to 98% of questions correctly on a single attempt, but their reliability drops as soon as they have to succeed every time. GPT-6.2 Astra, the top student, falls to 92.4%, ahead of GPT-6.2 Sol (86.9%) and Gemini 4 Neon (85.8%). Claude Fable 5.2 collapses to 73.7%. On Kaggle's public leaderboard, Astra tops out at 90.7%, ahead of Sol (87.5%) and Gemini 4 Neon (85.6%). The gap between “succeeding once” and “succeeding always” reaches up to 36 points for some models.</p>",
+    "<blockquote>“Instead of focusing on whether a model is capable of solving a task once, HFE measures whether models can consistently solve tasks (and slight variations) every single time.” — Google DeepMind, on Humanity's First Exam</blockquote>",
+    "<h2>Images, the Achilles' heel of AI</h2>",
+    "<p>The exam also identified the models' number-one weakness: interpreting images, responsible for about 73% of errors. One example cited by Google DeepMind: a photo of four coffee mugs, none of them steaming — an obvious question for a human, a tricky one for a machine. Another brain-teaser: reading the color of the third letter of each word on a neon sign — green, yellow, white, blue, blue — in the right order. Yet every question kept in the test had been answered correctly by at least three out of four human raters: the exam does not measure the impossible, it measures reliability.</p>",
+    "<h2>A hackathon to hunt down the flaws</h2>",
+    "<p>Google DeepMind is not stopping there: a hackathon is open on Kaggle until December 15, 2026, with $50,000 in prizes, for anyone to submit everyday questions that models still get wrong. 112 questions are public, under the CC-BY-4.0 license, and 432 stay secret so manufacturers cannot train their models on the answers. The exam's name is a deliberate nod to “Humanity's Last Exam,” the test with 2,500 expert questions: after measuring what AI does hardest, Google now measures what it gets wrong easiest. And the lesson is clear: power is worth nothing without consistency.</p>",
+    "<p><strong>Sources:</strong> <a href='https://www.techrepublic.com/article/news-google-humanitys-first-exam-ai-benchmark/'>TechRepublic</a> ; <a href='https://af.net/realtime/deepmind-humanitys-first-exam-cuts-frontier-ai-reliability-to-85-6/'>AF.net</a> ; <a href='https://www.neuralminute.com/news/were-launching-humanitys-first-exam-and-a-kaggle-hackathon/'>Neural Minute</a> ; <a href='https://tickline.news/digest/2026-11-28-ai.html'>Tickline News (AI digest of November 28, 2026)</a>. Photo: Gciriani, CC BY-SA 4.0 license, via Wikimedia Commons.</p>"
+   ]
+  },
+  "fc-cincinnati-exploit-historique-nashville-mls": {
+   "titre": "A 31-point gap, 77 points against 46… and the 9th seed eliminates the 1st: the greatest upset in MLS history",
+   "chapo": "On Saturday, November 28, 2026, FC Cincinnati pulled off the greatest upset in MLS playoff history: beaten twice 1-0, Nashville, winners of the Supporters' Shield with a record 77 points in the regular season, were eliminated in the first round by the last team to qualify.",
+   "tag": "Sport",
+   "legende": "Cincinnati's TQL Stadium, the scene of the upset. (Photo: Hayden Schiff, CC BY 4.0, via Wikimedia Commons)",
+   "corps": [
+    "<p>The 88th minute, a first touch of the ball, and history turns. Brought on in the 87th minute, 22-year-old midfielder Samuel Gidi scored FC Cincinnati's winning goal against Nashville on Saturday, November 28, 2026, at TQL Stadium (1-0), from a brilliant pass by Brazilian Evander. Cincinnati, who had already won 1-0 in Nashville in the first match, sweeps the series 2-0 — and becomes the first 9th-seeded team to eliminate a No. 1 seed since the best-of-three format was introduced in 2023. MLS itself asks the question: is this the biggest upset in its playoff history?</p>",
+    "<h2>Nashville, the best attack in history, silenced twice</h2>",
+    "<p>The scale of the shock is measured in numbers. Nashville had just completed the best regular season in MLS history: 77 points, an all-time record, and 71 goals scored, the third-best attack in the league. In 180 minutes of playoffs, Nashville's men did not score a single goal. Four of their goals were disallowed for offside across the series, the woodwork shook several times, and Cincinnati goalkeeper Roman Celentano made 11 saves and kept two clean sheets in a row. The paradox is total: Cincinnati had conceded 75 goals in the regular season, three short of the league record for goals allowed, and finished 31 points behind Nashville in the Eastern Conference standings.</p>",
+    "<blockquote>“Nashville's season will go down as one of the best ever.” — Ben Wright, MLS journalist, on X, November 29, 2026</blockquote>",
+    "<h2>And now, Charlotte</h2>",
+    "<p>Cincinnati has no intention of stopping there: the team travels this Sunday to Bank of America Stadium to face Charlotte FC in the Eastern Conference semifinal. Charlotte secured its qualification the same Saturday by beating Chicago Fire 2-1, for a 2-0 series win. And the playoff madness does not stop with Cincinnati: the day before, on Friday, Lionel Messi and Inter Miami were also eliminated, by the Columbus Crew. The favorites are falling one after another — and it is the ninth in the standings leading the dance.</p>",
+    "<p><strong>Sources:</strong> <a href='https://www.mlssoccer.com/playoffs/2026/news/fc-cincinnati-topple-nashville-sc-in-all-time-playoff-upset'>MLSsoccer.com</a> ; <a href='https://www.mlssoccer.com/playoffs/2026/news/nashville-sc-s-storybook-season-comes-to-abrupt-end'>MLSsoccer.com</a> ; <a href='https://beta.thescore.com/news/3669689/cincinnati-eliminates-supporters-shield-winners-nashville'>theScore</a>. Photo: Hayden Schiff, CC BY 4.0 license, via Wikimedia Commons.</p>"
+   ]
+  },
+  "black-friday-2026-131-milliards-record-en-ligne": {
+   "titre": "$13.1 billion in a single day: Black Friday smashes its record, and AI did the shopping",
+   "chapo": "On Friday, November 27, 2026, Americans spent $13.1 billion online for Black Friday, an all-time record, up 11.1% year on year, according to Adobe Analytics. Between 10 a.m. and 2 p.m., $14 million was spent every minute — and a growing share of purchases was guided by artificial intelligence.",
+   "tag": "Business",
+   "legende": "The crowd of bargain hunters for Black Friday. (Photo: Eric.Ray, CC BY-SA 2.0, via Wikimedia Commons)",
+   "corps": [
+    "<p>Americans have never spent so much online for a Black Friday. On Friday, November 27, 2026, online purchases reached $13.1 billion in the United States, 11.1% more than last year, according to Adobe Analytics data reported by Reuters. The total even beat Adobe's forecast, which expected around $12.9 billion. Electronics and video games led sales, ahead of toys and everyday essentials. The frenzy peaked between 10 a.m. and 2 p.m. Eastern time, with $14 million spent online every minute. The day before, on Thanksgiving Day, Americans had already spent $7.1 billion online, 63.2% of it from a mobile phone.</p>",
+    "<h2>AI, the new head of sales</h2>",
+    "<p>The big new thing about this Black Friday 2026 is who did the shopping: more and more buyers are going through AI-powered tools and agents to compare prices and find the best deals. Traffic from AI to retail sites doubled in a year, and those visits convert into purchases 68% more effectively than a year ago, according to Adobe. Discounts did the rest: up to 29% off electronics, 28% off toys, 24% off clothing and televisions. Buy now, pay later is booming too: $800 million spent on Friday alone, up 7%.</p>",
+    "<h2>Cyber Monday promises to be even bigger</h2>",
+    "<p>And it is not over: Adobe expects $15.1 billion in online spending for Cyber Monday, this Monday, November 30, 2026 — it would be the first day in history to pass $15 billion online, up 6.2% year on year, including $1.09 billion in deferred payments. Across the whole week, from Thanksgiving Thursday to Cyber Monday, online spending should reach $47.5 billion, up 7.4%. The National Retail Federation, for its part, forecasts $1.01 trillion in sales for the year-end holidays, up 4.2%. Despite inflation and pressure on household budgets, Americans are spending — and they are spending online, guided by AI.</p>",
+    "<p><strong>Sources:</strong> <a href='https://www.reuters.com/business/retail-consumer/black-friday-online-shopping-rises-131-billion-us-adobe-analytics-data-shows-2026-11-28/'>Reuters</a> ; <a href='http://business.adobe.com/resources/holiday-shopping-report.html?ref=easyship.ghost.io'>Adobe</a> ; <a href='https://nypost.com/2026/11/28/us-news/black-friday-sees-13-1-billion-in-online-sales-driven-by-ai-traffic-report/'>New York Post</a> ; <a href='https://foxbusiness.com/retail/black-friday-online-shopping-sales-beat-expectations'>Fox Business</a>. Photo: Eric.Ray, CC BY-SA 2.0 license, via Wikimedia Commons.</p>"
    ]
   }
  },

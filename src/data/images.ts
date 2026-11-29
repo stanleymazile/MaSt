@@ -101,3 +101,8 @@ export const articleDirect = "https://thumb.wikimedia.org/wikipedia/commons/thum
 export const articleFable = "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Dario_Amodei_at_TechCrunch_Disrupt_2023_03.jpg/1280px-Dario_Amodei_at_TechCrunch_Disrupt_2023_03.jpg";
 export const articlePittJolie = "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Esztergom_-_Angelina_Jolie_-_Brad_Pitt.JPG/1280px-Esztergom_-_Angelina_Jolie_-_Brad_Pitt.JPG";
 export const articleMileyMariage = "https://upload.wikimedia.org/wikipedia/commons/1/14/Miley_Cyrus_Lollapalooza_Argentina_2022.jpg";
+
+export const articleMikeLove = "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Mike_Love.jpg/1280px-Mike_Love.jpg";
+export const articleHumanityFirstExam = "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Google-Deep_Mind_headquarters_in_London%2C_6_Pancras_Square.jpg/1280px-Google-Deep_Mind_headquarters_in_London%2C_6_Pancras_Square.jpg";
+export const articleCincinnati = "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/TQL_Stadium_%28PXL_20230306_154655503%29_%28cropped%29.jpg/1280px-TQL_Stadium_%28PXL_20230306_154655503%29_%28cropped%29.jpg";
+export const articleBlackFriday = "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Black_Friday_Shopping.jpg/1280px-Black_Friday_Shopping.jpg";

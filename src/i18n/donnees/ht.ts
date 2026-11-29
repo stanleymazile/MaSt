@@ -3,6 +3,10 @@ import type { ContenuLang } from "../contenu";
 
 const donnees: ContenuLang = {
  "filInfo": [
+  "Selèb: Mike Love, youn nan fondatè Beach Boys yo, mouri samdi 28 novanm 2026 a 85 an, antoure ak fanmi li",
+  "IA: modèl ki pi pwisan yo echwe nan travay ki pi senp yo — Google DeepMind lanse «Humanity's First Exam»",
+  "Foutbòl: eksplwa istorik nan MLS — Cincinnati, 9yèm, elimine Nashville, ki te gen rekò pwen, 1-0 de fwa",
+  "Biznis: Black Friday rekò Ozetazini — 13,1 milya dola depanse sou entènèt, +11,1 %",
   "People : Brad Pitt ak Angelina Jolie regle lagè yo pou Château Miraval — akò a anonse mèkredi 25 novanm 2026, dis an apre separasyon yo",
   "People : Miley Cyrus marye ak Maxx Morando samdi 21 novanm 2026 nan Palm Springs — foto ofisyèl yo ap fè tou latè",
   "IA : Google chanje sèvo motè rechèch li a — Gemini 4 Hydrogen deplwaye pou tout itilizatè, nan lemonn antye",
@@ -14,11 +18,7 @@ const donnees: ContenuLang = {
   "Foutbòl : PSG pèdi envensibilite li devan Roma (2-2) epi Bayern tonbe nan Lille — nwit foli nan Lig chanpyon",
   "IA : GPT-6 desine pwoteyin ki mache tout bon nan laboratwa — 35 design sou 322 mare sou sib yo",
   "Biznis : Sanofi achte Insmed pou 41 milya dola, pi gwo racha pharma ane a",
-  "Krikèt : a 15 an, Vaibhav Sooryavanshi frape 204 runs nan 53 bal epi li kraze kat rekò mondyal",
-  "Sinema : « Villeneuve » depase 1,9 M$ nan box-office kebekwa a nan 12 jou — bann-annons la te fè Jacques, pitit gason Gilles la, kriye",
-  "Seri : « The Body » double odyans li nan 2yèm semèn (9,5 M vi, +86 %) epi li pran tèt Netflix",
-  "Espò : sis mwa apre operasyon li ak yon frakti sakrom, Yann Schrub siyen yon retou ki boulvèse moun nan Allonnes, 2yèm a kat segonn de viktwa a",
-  "Jwèt videyo : « Danse ta vie » Sylvie Vartan eksploze de 2 500 % sou Spotify gras a GTA VI — « yon sipriz total » pou chantèz 82 lane a"
+  "Krikèt : a 15 an, Vaibhav Sooryavanshi frape 204 runs nan 53 bal epi li kraze kat rekò mondyal"
  ],
  "articles": {
   "hunger-games-sunrise-on-the-reaping-225-millions-box-office": {
@@ -546,6 +546,69 @@ const donnees: ContenuLang = {
     "<h2>Senkan lanmou ak yon demann maryaj nan Japon</h2>",
     "<p>Miley Cyrus ak Maxx Morando ansanm depi anviwon senkan. Fiyansay yo te konfime an desanm 2025 : batè a te mande chantèz la maryaj nan Kyoto, nan Japon, « nan dènye moman dènye jou a » nan yon vwayaj li te fè ane anvan an, jan l te rakonte l bay magazin Wonderland an jiyè 2026. Maryaj la rive sèlman de mwa apre soti chante l « Let's Get Married » — « Ann marye » — : fanatik yo wè ladan l jodi a yon endis li te kite pou yo an plen limyè.</p>",
     "<p><strong>Sous :</strong> <a href='https://people.com/miley-cyrus-marries-maxx-morando-11877139'>People</a> ; <a href='https://ew.com/miley-cyrus-marries-maxx-morando-after-5-years-of-dating-12267542'>Entertainment Weekly</a> ; <a href='https://people.com/who-is-maxx-morando-miley-cyrus-husband-12274368'>People (pòtrè Maxx Morando)</a>. Foto : Santi Miramon, lisans CC BY 3.0, sou Wikimedia Commons.</p>"
+   ]
+  },
+  "mike-love-beach-boys-mort-85-ans": {
+   "titre": "Vwa ete etènèl la peze silans: Mike Love, youn nan fondatè Beach Boys yo, mouri a 85 an",
+   "chapo": "Samdi 28 novanm 2026, Mike Love mouri a 85 an, antoure ak fanmi li, pòtpawòl li te anonse. Youn nan fondatè Beach Boys yo an 1961, vwa «Surfin' USA», «California Girls» ak «Good Vibrations», li te dènye poto yon gwoup ki te envante rèv kalifònyen an nan mizik.",
+   "tag": "Selèb",
+   "legende": "Mike Love, chantè ak youn nan fondatè Beach Boys yo. (Foto: Brian Peters, CC BY 2.0, via Wikimedia Commons)",
+   "corps": [
+    "<p>Mizik la sot pèdi youn nan vwa li yo ki pi rekonèt. Mike Love, youn nan fondatè ak chantè Beach Boys yo, mouri samdi 28 novanm 2026, a 85 an. Pòtpawòl li, Katie Altman, te anonse nouvèl la nan yon kominike: li te mouri aswè menm, antoure ak fanmi li. Okenn kòz ofisyèl lanmò a pa t ko kominike touswit.</p>",
+    "<h2>Swasannsenk ane karyè, yon sèl vwa</h2>",
+    "<p>Li te fèt Michael Edward Love 15 mas 1941 nan Los Angeles, li te fonde Beach Boys yo an 1961 ak kouzen li yo Brian, Dennis ak Carl Wilson ak zanmi yo Al Jardine. Sèl manm ki te rete nan gwoup la pandan swasannsenk ane, li te vin lidè li sou sèn ak vwa prensipal chante ki te defini Kalifòni nan mizik: «Surfin' USA», «California Girls», «I Get Around», «Good Vibrations» ak «Kokomo», li te ekri pawòl yo. Vwa nazal li, yo rekonèt touswit, te chante solèy, plaj ak san-souci — epi li te travèse jenerasyon yo.</p>",
+    "<blockquote>«Ak yon gran respè, mwen pataje Mike Love mouri aswè a, antoure ak fanmi li. Ikon kiltirèl ameriken, y ap sonje talan inik li ak enspirasyon li te bay jenerasyon mizisyen yo.» — Katie Altman, pòtpawòl Mike Love, nan yon kominike CNN ak People te rapòte</blockquote>",
+    "<h2>Yon sante frajil depi plizyè mwa</h2>",
+    "<p>Sante li te vin pi mal nan dènye mwa yo: gwoup la te anile anpil konsè an 2026, epi piblik la te remake, nan mwa septanm ak oktòb, yon chantè ki te febli, pafwa li te chita pandan spektak la. Nan mwa jen 2026, li te ekri sou Instagram li t ap pase yon moman difisil apre lanmò sè li Maureen, anplis yon bwonchit ak Covid. Dapre People, ki te jwenn anrejistreman sekou yo, ponpye yo te rele nan kay li nan Malibu samdi vè 5è16 nan aswè, pandan yo t ap fè reanimasyon; medya a pale de yon arè kadyak. Zanmi pwòch li, mizisyen John Stamos, te di li t ap fè fas ak «gwo pwoblèm sante».</p>",
+    "<h2>Brian Wilson te mouri nan mwa jen 2025, Al Jardine dènye sivivan</h2>",
+    "<p>Lanmò Mike Love vini yon ti kras plis pase yon ane apre lanmò Brian Wilson, jeni melodik gwoup la, ki te mouri nan mwa jen 2025. Al Jardine se kounye a dènye manm fondatè Beach Boys yo ki toujou vivan. Omaj yo ap vini depi samdi aswè nan tout mond lan: pou plizyè milyon fanatik, Beach Boys yo pa t sèlman yon gwoup, yo te mizik ete a — epi mizik sa a sot pèdi vwa li.</p>",
+    "<p><strong>Sous:</strong> <a href='https://www.cnn.com/2026/11/29/entertainment/mike-love-beach-boys-dies-hnk?cid=external-feeds_iluminar_meta'>CNN</a> ; <a href='https://people.com/mike-love-dead-beach-boys-8681911'>People</a> ; <a href='https://www.reuters.com/business/media-telecom/mike-love-beach-boys-vocalist-classic-hits-endless-summer-dies-85-2026-11-29/'>Reuters</a> ; <a href='https://www.usatoday.com/story/entertainment/music/2026/11/28/mike-love-beach-boys-cofounder-dies-at-85/92339985007/'>USA Today</a> ; <a href='https://en.wikipedia.org/wiki/Mike_Love'>Wikipedia</a>. Foto: Brian Peters, lisans CC BY 2.0, via Wikimedia Commons.</p>"
+   ]
+  },
+  "google-deepmind-humanitys-first-exam-ia-taches-simples": {
+   "titre": "IA a ka rezoud ekwasyon ki pi fou yo… men li pa ka konte tas kafe",
+   "chapo": "Google DeepMind te lanse madi 24 novanm 2026 yon tès nouvo, «Humanity's First Exam»: 544 kesyon elemantè nenpòt moun reyisi ak je fèmen. Vèdik: modèl ki pi pwisan nan mond lan, ki ka pwouve teyorèm, fè erè depi yo poze menm kesyon an yon lòt fason.",
+   "tag": "IA",
+   "legende": "Syèj Google DeepMind nan Lond, 6 Pancras Square. (Foto: Gciriani, CC BY-SA 4.0, via Wikimedia Commons)",
+   "corps": [
+    "<p>Li ka pwouve teyorèm ki gen 167 ane, ekri kòd pandan plizyè jou, desine pwoteyin ki mache nan laboratwa. Men mande li konte tas nan yon foto, apre repoze kesyon an ak yon imaj yon ti kras diferan, epi li fè erè. Se leson ki frape nan «Humanity's First Exam», nouvo tès Google DeepMind te lanse madi 24 novanm 2026 sou platfòm Kaggle: 544 kesyon tèks ak imaj, ki gwoupe nan 136 fanmi kat varyan, ki kouvri 20 kapasite fondamantal — konte objè, li yon pano, swiv yon konsiy fòma.</p>",
+    "<h2>96 a 98 % yon fwa, 85 % tout tan</h2>",
+    "<p>Règ la brital: yon modèl make yon pwen sèlman si li reponn byen kat varyan menm kesyon an, sis fwa youn apre lòt. Rezilta, dapre rapò teknik Google DeepMind: senk pi bon modèl yo reponn byen 96 a 98 % kesyon yo nan yon sèl tantativ, men fyab yo tonbe depi yo dwe reyisi tout tan. GPT-6.2 Astra, pi bon elèv la, tonbe a 92,4 %, devan GPT-6.2 Sol (86,9 %) ak Gemini 4 Neon (85,8 %). Claude Fable 5.2 tonbe a 73,7 %. Nan klasman piblik Kaggle la, Astra rive a 90,7 %, devan Sol (87,5 %) ak Gemini 4 Neon (85,6 %). Diferans ant «reyisi yon fwa» ak «reyisi tout tan» rive jiska 36 pwen pou kèk modèl.</p>",
+    "<blockquote>«Olye yo mande si yon modèl ka rezoud yon travay yon fwa, egzamen sa a mezire si li ka rezoud li tout tan, menm ak ti varyasyon.» — Google DeepMind, sou Humanity's First Exam</blockquote>",
+    "<h2>Imaj la, talon Achille IA yo</h2>",
+    "<p>Egzamen an te idantifye tou pwen fèb nimewo en modèl yo: entèpretasyon imaj yo, ki responsab anviwon 73 % erè yo. Yon egzanp Google DeepMind te site: yon foto kat tas kafe, okenn ladan yo pa lage vapè — yon kesyon evidan pou yon moun, yon pyèj pou yon machin. Yon lòt kase tèt: li koulè twazyèm lèt chak mo sou yon ansèy neyon — vèt, jòn, blan, ble, ble — nan bon lòd la. Epi chak kesyon yo te kenbe te gen omwen twa evalyatè imen sou kat ki te reponn li byen: egzamen an pa mezire enposib la, li mezire fyab la.</p>",
+    "<h2>Yon hackathon pou chase fay yo</h2>",
+    "<p>Google DeepMind pa rete la: yon hackathon ouvri sou Kaggle jiska 15 desanm 2026, ak 50.000 dola pri, pou nenpòt moun soumèt kesyon chak jou modèl yo toujou rate. 112 kesyon piblik, anba lisans CC-BY-4.0, epi 432 rete sekrè pou manifaktirè yo pa antrene modèl yo sou repons yo. Non egzamen an se yon ti kout je volontè a «Humanity's Last Exam», tès ak 2.500 kesyon ekspè yo: apre li te mezire sa IA a fè ki pi difisil, Google mezire kounye a sa li rate ki pi fasil. Epi leson an klè: puisans pa vo anyen san konstan.</p>",
+    "<p><strong>Sous:</strong> <a href='https://www.techrepublic.com/article/news-google-humanitys-first-exam-ai-benchmark/'>TechRepublic</a> ; <a href='https://af.net/realtime/deepmind-humanitys-first-exam-cuts-frontier-ai-reliability-to-85-6/'>AF.net</a> ; <a href='https://www.neuralminute.com/news/were-launching-humanitys-first-exam-and-a-kaggle-hackathon/'>Neural Minute</a> ; <a href='https://tickline.news/digest/2026-11-28-ai.html'>Tickline News (AI digest of November 28, 2026)</a>. Foto: Gciriani, lisans CC BY-SA 4.0, via Wikimedia Commons.</p>"
+   ]
+  },
+  "fc-cincinnati-exploit-historique-nashville-mls": {
+   "titre": "31 pwen diferans, 77 pwen kont 46… epi 9yèm elimine 1ye a: pi gwo eksplwa nan istwa MLS la",
+   "chapo": "Samdi 28 novanm 2026, FC Cincinnati te reyalize pi gwo eksplwa nan istwa play-off MLS yo: yo te bat Nashville de fwa 1-0, Nashville ki te genyen Supporters' Shield la ak rekò 77 pwen nan sezon regilye a, elimine depi premye tou pa dènye ekip ki te kalifye a.",
+   "tag": "Espò",
+   "legende": "TQL Stadium nan Cincinnati, kote eksplwa a te fèt. (Foto: Hayden Schiff, CC BY 4.0, via Wikimedia Commons)",
+   "corps": [
+    "<p>88yèm minit, yon premye touche balon, epi istwa a chanje. Li te antre nan jwèt la nan 87yèm minit, mitan teren 22 an Samuel Gidi te make gòl viktwa FC Cincinnati kont Nashville samdi 28 novanm 2026 nan TQL Stadium (1-0), sou yon pas bèl Brezilyen Evander a. Cincinnati, ki te deja genyen 1-0 nan Nashville nan premye match la, bale seri a 2-0 — epi li vin premye ekip ki klase 9yèm ki elimine yon tèt seri nimewo 1 depi fòma twa match yo te mete an 2023. MLS li menm poze kesyon an: èske se pi gwo eksplwa nan istwa play-off li yo?</p>",
+    "<h2>Nashville, pi bon atak nan istwa a, fèmen bouch de fwa</h2>",
+    "<p>Ou mezire gwosè chòk la nan chif yo. Nashville te sot fini pi bon sezon regilye nan istwa MLS la: 77 pwen, rekò absoli, ak 71 gòl yo te make, twazyèm pi bon atak chanpyona a. Nan 180 minit play-off, mesye Nashville yo pa t make yon sèl gòl. Kat nan gòl yo te anile pou òjè nan tout seri a, poto yo te tranble plizyè fwa, epi gadyen Cincinnati a, Roman Celentano, te fè 11 arè epi li pa t pran gòl de fwa youn apre lòt. Paradoks la total: Cincinnati te pran 75 gòl nan sezon regilye a, a twa nan rekò gòl yo te pran nan lig la, epi li te fini 31 pwen dèyè Nashville nan klasman Konferans Lès la.</p>",
+    "<blockquote>«Sezon Nashville la ap rete youn nan pi bon nan tout tan.» — Ben Wright, jounalis MLS, sou X, 29 novanm 2026</blockquote>",
+    "<h2>Epi kounye a, Charlotte</h2>",
+    "<p>Cincinnati pa gen entansyon rete la: ekip la vwayaje dimanch sa a nan Bank of America Stadium pou li jwe Charlotte FC nan demi-final Konferans Lès la. Charlotte te valide kalifikasyon li samdi menm lè li te bat Chicago Fire 2-1, pou yon viktwa 2-0 nan seri li. Epi foli play-off yo pa rete nan Cincinnati: lavèy la, vandredi, Lionel Messi ak Inter Miami te elimine tou, pa Columbus Crew. Favori yo ap tonbe youn apre lòt — epi se nevyèm nan klasman an ki ap mennen dans lan.</p>",
+    "<p><strong>Sous:</strong> <a href='https://www.mlssoccer.com/playoffs/2026/news/fc-cincinnati-topple-nashville-sc-in-all-time-playoff-upset'>MLSsoccer.com</a> ; <a href='https://www.mlssoccer.com/playoffs/2026/news/nashville-sc-s-storybook-season-comes-to-abrupt-end'>MLSsoccer.com</a> ; <a href='https://beta.thescore.com/news/3669689/cincinnati-eliminates-supporters-shield-winners-nashville'>theScore</a>. Foto: Hayden Schiff, lisans CC BY 4.0, via Wikimedia Commons.</p>"
+   ]
+  },
+  "black-friday-2026-131-milliards-record-en-ligne": {
+   "titre": "13,1 milya dola nan yon jou: Black Friday a kraze rekò li, epi IA a te fè makèt yo",
+   "chapo": "Vandredi 27 novanm 2026, Ameriken yo te depanse 13,1 milya dola sou entènèt pou Black Friday a, yon rekò absoli, an ogmantasyon 11,1 % sou yon ane, dapre Adobe Analytics. Ant 10è ak 2è, 14 milyon dola t ap pati chak minit — epi yon pati k ap grandi nan acha yo te gide pa entèlijans atifisyèl.",
+   "tag": "Biznis",
+   "legende": "Foul moun k ap chèche bon afè pou Black Friday a. (Foto: Eric.Ray, CC BY-SA 2.0, via Wikimedia Commons)",
+   "corps": [
+    "<p>Ameriken yo pa t janm depanse otan sou entènèt pou yon Black Friday. Vandredi 27 novanm 2026, acha sou entènèt yo te rive 13,1 milya dola Ozetazini, 11,1 % plis pase ane pase a, dapre done Adobe Analytics Reuters te rapòte. Total la depase menm previzyon Adobe a, ki te atann anviwon 12,9 milya dola. Elektwonik ak jwèt videyo te domine vant yo, devan jwèt ak pwodui esansyèl yo. Frenèzi a te rive nan pi wo li ant 10è ak 2è, lè Lès, ak 14 milyon dola yo te depanse sou entènèt chak minit. Lavèy la, jou Thanksgiving, Ameriken yo te deja depanse 7,1 milya dola sou entènèt, 63,2 % ladan yo depi yon telefòn pòtab.</p>",
+    "<h2>IA a, nouvo chèf vant yo</h2>",
+    "<p>Gwo nouvote Black Friday 2026 sa a, se ki moun ki te fè makèt yo: de plis an plis achtè pase pa zouti ak ajan entèlijans atifisyèl pou konpare pri yo epi jwenn pi bon òf yo. Trafik ki soti nan IA a nan sit komès yo te double nan yon ane, epi vizit sa yo vin acha 68 % pi efikasman pase yon ane anvan, dapre Adobe. Rabè yo te fè rès la: jiska 29 % sou elektwonik, 28 % sou jwèt, 24 % sou rad ak televizyon. Peyman an plizyè fwa ap eksploze tou: 800 milyon dola yo te depanse vandredi sèlman nan «achte kounye a, peye pita», an ogmantasyon 7 %.</p>",
+    "<h2>Cyber Monday a pwomèt pi gwo toujou</h2>",
+    "<p>Epi li pa fini: Adobe atann 15,1 milya dola depans sou entènèt pou Cyber Monday a, lendi 30 novanm 2026 sa a — se ta premye jou nan istwa ki depase 15 milya dola sou entènèt, an ogmantasyon 6,2 % sou yon ane, ladan l 1,09 milya nan peyman difere. Nan tout semèn nan, depi jedi Thanksgiving rive Cyber Monday, depans sou entènèt yo ta dwe rive 47,5 milya dola, an ogmantasyon 7,4 %. Federasyon nasyonal komès an detay prevwa, li menm, 1.010 milya dola vant pou fèt fen ane yo, an ogmantasyon 4,2 %. Malgre enflasyon ak presyon sou bidjè yo, Ameriken yo ap depanse — epi yo ap depanse sou entènèt, gide pa IA a.</p>",
+    "<p><strong>Sous:</strong> <a href='https://www.reuters.com/business/retail-consumer/black-friday-online-shopping-rises-131-billion-us-adobe-analytics-data-shows-2026-11-28/'>Reuters</a> ; <a href='http://business.adobe.com/resources/holiday-shopping-report.html?ref=easyship.ghost.io'>Adobe</a> ; <a href='https://nypost.com/2026/11/28/us-news/black-friday-sees-13-1-billion-in-online-sales-driven-by-ai-traffic-report/'>New York Post</a> ; <a href='https://foxbusiness.com/retail/black-friday-online-shopping-sales-beat-expectations'>Fox Business</a>. Foto: Eric.Ray, lisans CC BY-SA 2.0, via Wikimedia Commons.</p>"
    ]
   }
  },
