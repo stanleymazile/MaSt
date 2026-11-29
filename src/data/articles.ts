@@ -51,6 +51,7 @@ export const RUBRIQUES: Record<string, string> = {
   telephones: "Téléphones",
   business: "Business",
   histoire: "Histoire",
+  insolite: "Insolite",
 };
 
 export const SOUS_RUBRIQUES: Record<string, string> = {
@@ -101,6 +102,7 @@ export const NAV_RUBRIQUES: { id: string; label: string }[] = [
   { id: "business", label: "Business" },
   { id: "streaming", label: "Streaming" },
   { id: "histoire", label: "Histoire" },
+  { id: "insolite", label: "Insolite" },
 ];
 
 export const ARTICLES: Article[] = [
@@ -140,6 +142,33 @@ export const ARTICLES: Article[] = [
       "<h2>La presse divisée, le public conquis</h2>",
       "<p>Les critiques, elles, sont partagées : le film affiche environ 68 % d'avis positifs sur Rotten Tomatoes et 56 sur 100 sur Metacritic. Le public, en revanche, a tranché : 94 % d'avis favorables sur Rotten Tomatoes et un CinemaScore de A-, supérieur au B+ du précédent préquel. Avec un budget de production estimé à 200 millions de dollars selon Collider, le film est déjà bien engagé sur la voie de la rentabilité. Prochain test dès cette semaine : le week-end de Thanksgiving, où il affrontera le nouveau film d'animation Disney, « Hexed ».</p>",
       "<p><strong>Sources :</strong> <a href='https://www.boxofficepro.com/weekend-box-office-hunger-games-sunrise-on-the-reaping-sweeps-the-competition-with-120m-debut/'>Boxoffice Pro</a> ; <a href='https://www.thewrap.com/creative-content/movies/hunger-games-sunrise-on-the-reaping-deadlifts-box-office-225-million-opening/'>TheWrap</a> ; <a href='https://ew.com/the-hunger-games-declares-victory-225-million-global-box-office-12273412'>Entertainment Weekly</a> ; <a href='https://collider.com/hunger-games-sunrise-on-the-reaping-box-office-250-million/'>Collider</a>. Photo : Gabriel Hutchinson / WikiPortraits, licence CC BY-SA 4.0, via Wikimedia Commons.</p>",
+    ],
+  },
+  {
+    id: "luu-cong-huyen-ongles-record-guinness",
+    imageUrl: "https://mazilepost.web.app/images/luu-cong-huyen.jpg",
+    rubrique: "insolite",
+    tag: "Insolite",
+    titre: "Au Vietnam, un artiste nommé Lưu Công Huyền a passé 34 années sans couper ses ongles",
+    chapo: "34 ans sans couper ses ongles, 5,94 mètres au total : l'artiste vietnamien Lưu Công Huyền détient le record Guinness des ongles les plus longs sur une paire de mains chez un homme.",
+    legende: "Lưu Công Huyền présente ses ongles, longs de 5,94 mètres au total — photo Guinness World Records.",
+    auteur: "Stanley Mazile",
+    date: "29 novembre 2026",
+    dateIso: "2026-11-29",
+    lecture: "4 min de lecture",
+    corps: [
+      "<p>Lưu Công Huyền, artiste peintre de la province de Nam Định, au Vietnam, n'a pas coupé ses ongles depuis 34 ans. Résultat : des ongles en spirale, éclaboussés de la peinture de ses fresques, et un record du monde officiel à la clé.</p>",
+      "<h2>5,94 mètres d'ongles, mesurés à la ficelle</h2>",
+      "<p>Le 15 janvier 2025, Craig Glenday, rédacteur en chef de Guinness World Records, s'est rendu au domicile de l'artiste pour mesurer ses ongles à l'aide d'une ficelle suivant chaque courbe. Verdict : 594,45 centimètres au total, soit 5,94 mètres — plus que la taille d'une girafe adulte. La main gauche totalise 388,85 cm, la main droite 205,6 cm, et l'ongle le plus long est celui du pouce gauche, avec 127,5 cm. Lưu Công Huyền détient depuis lors le record des « ongles les plus longs sur une paire de mains (homme) » et figure dans l'édition Guinness World Records 2026.</p>",
+      "<h2>Sur les traces de son père, chaman</h2>",
+      "<p>Mais pourquoi les laisser pousser aussi longtemps ? L'homme explique qu'il avait commencé parce qu'il souhaitait suivre les traces de son père, chaman, et paraître plus majestueux. Son père l'a finalement dissuadé de suivre cette voie et l'a orienté vers la peinture — mais les ongles, eux, ont continué de pousser. L'artiste l'affirme : les couper ou les casser le rendrait malade. « Si je les coupais, je me sentirais vraiment mal à l'aise et épuisé, mentalement et physiquement. »</p>",
+      "<h2>Une vie quotidienne sous haute précaution</h2>",
+      "<p>Ses ongles sont devenus si longs qu'il doit prendre de nombreuses précautions dans ses activités quotidiennes. Il doit notamment les protéger de l'eau — elle les ramollit, et ils risquent de tomber — et éviter les endroits trop fréquentés, où un choc suffirait à les casser. S'habiller, dormir ou monter sur les échafaudages de ses chantiers exige une prudence extrême. Droitier, il a déjà payé le prix fort : sa main droite a subi deux casses importantes de l'annulaire, de 29,5 cm et de 19 cm. Il conserve les morceaux cassés dans une vitrine de son salon, des fragments qui ne comptent pas dans la mesure officielle du record.</p>",
+      "<h2>Il peint toujours, aidé par sa femme</h2>",
+      "<p>Malgré ces contraintes, il continue son activité artistique : il peint des fresques sur les maisons et les églises de sa province, ses ongles maculés des couleurs de ses chantiers. Sa femme, Thi Thuan, l'aide au quotidien comme dans son travail — un soutien sans lequel, de son propre aveu, il ne pourrait pas maintenir ses ongles en état.</p>",
+      "<h2>Le record absolu reste américain</h2>",
+      "<p>Une nuance s'impose : le record absolu de tous les temps chez les hommes appartient toujours à l'Américain Melvin Boothe, avec 9,85 mètres d'ongles. Mais Melvin Boothe est aujourd'hui décédé, et c'est bien Lưu Công Huyền qui détient le record actuel de la catégorie, avec ses 5,94 mètres cultivés pendant 34 ans.</p>",
+      "<p><strong>Sources :</strong> <a href='https://www.guinnessworldrecords.com/news/2025/9/vietnamese-man-has-longest-fingernails-after-spending-34-years-growing-them-to-over-19-ft'>Guinness World Records, article du 25 septembre 2025</a> ; <a href='https://www.guinnessworldrecords.com/world-records/86231-longest-fingernails-on-a-pair-of-hands-male'>fiche du record « Longest fingernails on a pair of hands (male) »</a>, Guinness World Records. Photo : Guinness World Records.</p>",
     ],
   },
   {

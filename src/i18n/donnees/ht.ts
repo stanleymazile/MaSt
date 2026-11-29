@@ -385,6 +385,26 @@ const donnees: ContenuLang = {
    "tag": "Seri",
    "titre": "Lupin : kat sezon seri Omar Sy a okipe an menm tan Top 10 mondyal Netflix la"
   },
+  "luu-cong-huyen-ongles-record-guinness": {
+   "chapo": "34 ane san koupe zong li, 5,94 mèt antou: atis vyetnamyen Lưu Công Huyền kenbe rekò Guinness pou zong ki pi long sou yon pè men kay yon gason.",
+   "corps": [
+    "<p>Lưu Công Huyền, yon pent nan pwovens Nam Định, nan Vyetnam, gen 34 ane depi li pa koupe zong li. Rezilta a: zong ki vire an espiral, ki plen tach penti travay li yo, epi yon rekò mondyal ofisyèl.</p>",
+    "<h2>5,94 mèt zong, yo mezire yo ak yon fil</h2>",
+    "<p>Nan dat 15 janvye 2025, Craig Glenday, redaktè an chèf Guinness World Records, te ale lakay atis la pou mezire zong li yo ak yon fil ki swiv chak koub. Rezilta a: 594,45 santimèt antou, sa vle di 5,94 mèt — plis pase wotè yon jiraf adilt. Men goch la fè 388,85 cm antou, men dwat la 205,6 cm, epi zong ki pi long la se sa ki nan gwo pous goch li, ak 127,5 cm. Depi lè sa a, Lưu Công Huyền kenbe rekò « zong ki pi long sou yon pè men (gason) » epi li parèt nan edisyon Guinness World Records 2026 la.</p>",
+    "<h2>Nan tras papa li, chaman</h2>",
+    "<p>Men poukisa kite yo pouse konsa? Mesye a eksplike li te kòmanse paske li te vle swiv tras papa li, ki te chaman, epi parèt pi majestue. Papa li te fini pa detounen li nan wout sa a epi oryante li nan penti — men zong yo te kontinye pouse. Atis la deklare: koupe yo oswa kase yo ta rann li malad. « Si m te koupe yo, m ta santi m vrèman malalèz epi fatige, mantalman ak fizikman. »</p>",
+    "<h2>Yon lavi chak jou ak anpil prekosyon</h2>",
+    "<p>Zong li yo vin si long li oblije pran anpil prekosyon nan aktivite chak jou li. Li dwe pwoteje yo kont dlo — dlo ramoli yo epi yo ka tonbe — epi evite kote ki gen twòp moun, kote yon sèl kou ta ase pou kase yo. Abiye, dòmi oswa monte sou echafodaj nan chantye li yo mande anpil pridans. Li dwatye, epi li deja peye pri a chè: men dwat li deja sibi de gwo kase nan dwèt bag li, 29,5 cm ak 19 cm. Li kenbe moso kase yo nan yon vitrin nan salon li, moso ki pa konte nan mezi ofisyèl rekò a.</p>",
+    "<h2>Li kontinye pentire, madanm li ap ede li</h2>",
+    "<p>Malgre tout kontrenn sa yo, li kontinye aktivite atistik li: li pentire fresk sou kay ak legliz nan pwovens li, zong li tache ak koulè chantye li yo. Madanm li, Thi Thuan, ede li nan lavi chak jou tankou nan travay li — yon soutyen san li, jan li rekonèt li menm, li pa ta ka kenbe zong li yo an bon eta.</p>",
+    "<h2>Rekò absoli a rete ameriken</h2>",
+    "<p>Yon nyans enpòtan: rekò absoli tout tan kay gason se toujou pou Ameriken Melvin Boothe, ak 9,85 mèt zong. Men Melvin Boothe mouri kounye a, epi se Lưu Công Huyền ki kenbe rekò aktyèl kategori a jodi a, ak 5,94 mèt li kiltive pandan 34 ane.</p>",
+    "<p><strong>Sous:</strong> <a href='https://www.guinnessworldrecords.com/news/2025/9/vietnamese-man-has-longest-fingernails-after-spending-34-years-growing-them-to-over-19-ft'>Guinness World Records, atik 25 septanm 2025</a>; <a href='https://www.guinnessworldrecords.com/world-records/86231-longest-fingernails-on-a-pair-of-hands-male'>fich rekò « Longest fingernails on a pair of hands (male) »</a>, Guinness World Records. Foto: Guinness World Records.</p>"
+   ],
+   "legende": "Lưu Công Huyền ap montre zong li yo, ki mezire 5,94 mèt antou — foto Guinness World Records.",
+   "tag": "Ensolite",
+   "titre": "Nan Vyetnam, yon atis ki rele Lưu Công Huyền pase 34 ane san li pa koupe zong li"
+  },
   "meta-direct-messagerie-instagram-sans-compte": {
    "chapo": "Meta lanse Direct, yon aplikasyon mesajri endepandan Instagram siyen, nan tès depi 17 novanm 2026 nan Tiki ak nan Tayland. Sipriz la : ou ka enskri ak yon senp imèl oswa yon nimewo telefòn, san okenn kont Instagram.",
    "corps": [

@@ -385,6 +385,26 @@ const donnees: ContenuLang = {
    "tag": "Serie",
    "titre": "Lupin: le quattro stagioni della serie di Omar Sy occupano contemporaneamente la Top 10 mondiale di Netflix"
   },
+  "luu-cong-huyen-ongles-record-guinness": {
+   "chapo": "34 anni senza tagliarsi le unghie, 5,94 metri in totale: l'artista vietnamita Lưu Công Huyền detiene il record Guinness delle unghie più lunghe su un paio di mani per un uomo.",
+   "corps": [
+    "<p>Lưu Công Huyền, pittore della provincia di Nam Định, in Vietnam, non si taglia le unghie da 34 anni. Il risultato: unghie a spirale, schizzate con la vernice dei suoi affreschi, e un record mondiale ufficiale.</p>",
+    "<h2>5,94 metri di unghie, misurati con uno spago</h2>",
+    "<p>Il 15 gennaio 2025, Craig Glenday, caporedattore di Guinness World Records, si è recato a casa dell'artista per misurare le sue unghie con uno spago che seguiva ogni curva. Il verdetto: 594,45 centimetri in totale, cioè 5,94 metri — più dell'altezza di una giraffa adulta. La mano sinistra totalizza 388,85 cm, la destra 205,6 cm, e l'unghia più lunga è quella del pollice sinistro, con 127,5 cm. Da allora Lưu Công Huyền detiene il record delle «unghie più lunghe su un paio di mani (uomo)» e figura nell'edizione Guinness World Records 2026.</p>",
+    "<h2>Sulle orme di suo padre, sciamano</h2>",
+    "<p>Ma perché lasciarle crescere così tanto? L'uomo spiega di aver iniziato perché desiderava seguire le orme di suo padre, sciamano, e apparire più maestoso. Suo padre lo ha poi dissuaso da quella strada e lo ha indirizzato verso la pittura — ma le unghie hanno continuato a crescere. L'artista lo assicura: tagliarle o romperle lo farebbe ammalare. «Se le tagliassi, mi sentirei davvero a disagio ed esausto, mentalmente e fisicamente.»</p>",
+    "<h2>Una vita quotidiana di estrema prudenza</h2>",
+    "<p>Le sue unghie sono diventate così lunghe che deve prendere molte precauzioni nelle attività quotidiane. Deve proteggerle dall'acqua — che le ammorbidisce e rischia di farle cadere — ed evitare i luoghi troppo affollati, dove un urto basterebbe a romperle. Vestirsi, dormire o salire sulle impalcature dei suoi cantieri richiede un'estrema prudenza. Destrimano, ha già pagato un prezzo alto: la mano destra ha subito due importanti rotture dell'anulare, di 29,5 cm e di 19 cm. Conserva i pezzi rotti in una vetrina del suo salotto, frammenti che non contano nella misurazione ufficiale del record.</p>",
+    "<h2>Dipinge ancora, aiutato da sua moglie</h2>",
+    "<p>Nonostante questi vincoli, continua la sua attività artistica: dipinge affreschi sulle case e sulle chiese della sua provincia, con le unghie macchiate dei colori dei suoi cantieri. Sua moglie, Thi Thuan, lo aiuta nella vita quotidiana e nel lavoro — un sostegno senza il quale, ammette lui stesso, non potrebbe mantenere le unghie in buono stato.</p>",
+    "<h2>Il record assoluto resta americano</h2>",
+    "<p>Una sfumatura importante: il record assoluto di tutti i tempi per gli uomini appartiene ancora all'americano Melvin Boothe, con 9,85 metri di unghie. Ma Melvin Boothe è ormai deceduto, ed è Lưu Công Huyền a detenere oggi il record attuale della categoria, con i suoi 5,94 metri coltivati in 34 anni.</p>",
+    "<p><strong>Fonti:</strong> <a href='https://www.guinnessworldrecords.com/news/2025/9/vietnamese-man-has-longest-fingernails-after-spending-34-years-growing-them-to-over-19-ft'>Guinness World Records, articolo del 25 settembre 2025</a>; <a href='https://www.guinnessworldrecords.com/world-records/86231-longest-fingernails-on-a-pair-of-hands-male'>scheda del record «Longest fingernails on a pair of hands (male)»</a>, Guinness World Records. Foto: Guinness World Records.</p>"
+   ],
+   "legende": "Lưu Công Huyền mostra le sue unghie, lunghe in totale 5,94 metri — foto Guinness World Records.",
+   "tag": "Insolito",
+   "titre": "In Vietnam, un artista di nome Lưu Công Huyền ha passato 34 anni senza tagliarsi le unghie"
+  },
   "meta-direct-messagerie-instagram-sans-compte": {
    "chapo": "Meta ha lanciato Direct, un'applicazione di messaggistica autonoma firmata Instagram, in test dal 17 novembre 2026 in Turchia e in Thailandia. La sorpresa: ci si può iscrivere con una semplice e-mail o un numero di telefono, senza alcun account Instagram.",
    "corps": [

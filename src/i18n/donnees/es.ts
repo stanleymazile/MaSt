@@ -385,6 +385,26 @@ const donnees: ContenuLang = {
    "tag": "Series",
    "titre": "Lupin: las cuatro temporadas de la serie de Omar Sy ocupan al mismo tiempo el Top 10 mundial de Netflix"
   },
+  "luu-cong-huyen-ongles-record-guinness": {
+   "chapo": "34 años sin cortarse las uñas, 5,94 metros en total: el artista vietnamita Lưu Công Huyền ostenta el récord Guinness de las uñas más largas en un par de manos en un hombre.",
+   "corps": [
+    "<p>Lưu Công Huyền, pintor de la provincia de Nam Định, en Vietnam, no se ha cortado las uñas desde hace 34 años. El resultado: unas uñas en espiral, salpicadas con la pintura de sus frescos, y un récord mundial oficial.</p>",
+    "<h2>5,94 metros de uñas, medidos con un cordel</h2>",
+    "<p>El 15 de enero de 2025, Craig Glenday, redactor jefe de Guinness World Records, acudió al domicilio del artista para medir sus uñas con un cordel que seguía cada curva. El veredicto: 594,45 centímetros en total, es decir, 5,94 metros — más que la altura de una jirafa adulta. La mano izquierda suma 388,85 cm, la derecha 205,6 cm, y la uña más larga es la del pulgar izquierdo, con 127,5 cm. Desde entonces, Lưu Công Huyền ostenta el récord de las «uñas más largas en un par de manos (hombre)» y aparece en la edición Guinness World Records 2026.</p>",
+    "<h2>Tras los pasos de su padre, chamán</h2>",
+    "<p>Pero ¿por qué dejarlas crecer tanto? El hombre explica que empezó porque deseaba seguir los pasos de su padre, chamán, y parecer más majestuoso. Su padre acabó disuadiéndolo de ese camino y lo orientó hacia la pintura, pero las uñas siguieron creciendo. El artista lo afirma: cortárselas o rompérselas lo enfermaría. «Si me las cortara, me sentiría realmente incómodo y agotado, mental y físicamente».</p>",
+    "<h2>Una vida cotidiana de extrema precaución</h2>",
+    "<p>Sus uñas se han vuelto tan largas que debe tomar muchas precauciones en sus actividades diarias. Debe protegerlas del agua — que las ablanda y puede hacer que se caigan — y evitar los lugares demasiado concurridos, donde un golpe bastaría para romperlas. Vestirse, dormir o subir a los andamios de sus obras exige una prudencia extrema. Diestro, ya ha pagado un alto precio: su mano derecha ha sufrido dos roturas importantes del dedo anular, de 29,5 cm y de 19 cm. Guarda los trozos rotos en una vitrina de su salón, fragmentos que no cuentan en la medición oficial del récord.</p>",
+    "<h2>Sigue pintando, ayudado por su esposa</h2>",
+    "<p>A pesar de estas limitaciones, continúa su actividad artística: pinta frescos en las casas y las iglesias de su provincia, con las uñas manchadas de los colores de sus obras. Su esposa, Thi Thuan, lo ayuda en la vida cotidiana y en su trabajo, un apoyo sin el cual, según él mismo admite, no podría mantener sus uñas en buen estado.</p>",
+    "<h2>El récord absoluto sigue siendo estadounidense</h2>",
+    "<p>Un matiz importante: el récord absoluto de todos los tiempos en hombres sigue perteneciendo al estadounidense Melvin Boothe, con 9,85 metros de uñas. Pero Melvin Boothe ya falleció, y es Lưu Công Huyền quien ostenta hoy el récord actual de la categoría, con sus 5,94 metros cultivados durante 34 años.</p>",
+    "<p><strong>Fuentes:</strong> <a href='https://www.guinnessworldrecords.com/news/2025/9/vietnamese-man-has-longest-fingernails-after-spending-34-years-growing-them-to-over-19-ft'>Guinness World Records, artículo del 25 de septiembre de 2025</a>; <a href='https://www.guinnessworldrecords.com/world-records/86231-longest-fingernails-on-a-pair-of-hands-male'>ficha del récord «Longest fingernails on a pair of hands (male)»</a>, Guinness World Records. Foto: Guinness World Records.</p>"
+   ],
+   "legende": "Lưu Công Huyền muestra sus uñas, de 5,94 metros de largo en total — foto Guinness World Records.",
+   "tag": "Insólito",
+   "titre": "En Vietnam, un artista llamado Lưu Công Huyền ha pasado 34 años sin cortarse las uñas"
+  },
   "meta-direct-messagerie-instagram-sans-compte": {
    "chapo": "Meta ha lanzado Direct, una aplicación de mensajería autónoma firmada por Instagram, en pruebas desde el 17 de noviembre de 2026 en Turquía y Tailandia. La sorpresa: se puede registrar con un simple correo electrónico o un número de teléfono, sin ninguna cuenta de Instagram.",
    "corps": [

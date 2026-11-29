@@ -385,6 +385,26 @@ const donnees: ContenuLang = {
    "tag": "Serien",
    "titre": "Lupin: Alle vier Staffeln der Serie mit Omar Sy gleichzeitig in den weltweiten Top 10 von Netflix"
   },
+  "luu-cong-huyen-ongles-record-guinness": {
+   "chapo": "34 Jahre ohne Nagelschnitt, 5,94 Meter insgesamt: Der vietnamesische Künstler Lưu Công Huyền hält den Guinness-Rekord für die längsten Fingernägel an einem Paar Männerhände.",
+   "corps": [
+    "<p>Lưu Công Huyền, Maler aus der Provinz Nam Định in Vietnam, hat seine Fingernägel seit 34 Jahren nicht geschnitten. Das Ergebnis: spiralförmige Nägel, bespritzt mit der Farbe seiner Fresken, und ein offizieller Weltrekord.</p>",
+    "<h2>5,94 Meter Nägel, mit einer Schnur gemessen</h2>",
+    "<p>Am 15. Januar 2025 besuchte Craig Glenday, Chefredakteur von Guinness World Records, den Künstler zu Hause, um seine Nägel mit einer Schnur zu messen, die jeder Kurve folgte. Das Ergebnis: 594,45 Zentimeter insgesamt, also 5,94 Meter — mehr als die Größe einer ausgewachsenen Giraffe. Die linke Hand kommt auf 388,85 cm, die rechte auf 205,6 cm, und der längste Nagel ist der des linken Daumens mit 127,5 cm. Lưu Công Huyền hält seither den Rekord für die „längsten Fingernägel an einem Paar Hände (männlich)“ und ist in der Ausgabe Guinness World Records 2026 vertreten.</p>",
+    "<h2>Auf den Spuren seines Vaters, eines Schamanen</h2>",
+    "<p>Doch warum lässt man sie so lange wachsen? Der Mann erklärt, er habe damit begonnen, weil er in die Fußstapfen seines Vaters, eines Schamanen, treten und majestätischer wirken wollte. Sein Vater brachte ihn schließlich von diesem Weg ab und lenkte ihn zur Malerei — doch die Nägel wuchsen weiter. Der Künstler versichert: Sie zu schneiden oder zu brechen, würde ihn krank machen. „Wenn ich sie schneiden würde, würde ich mich wirklich unwohl und erschöpft fühlen, geistig wie körperlich.“</p>",
+    "<h2>Ein Alltag unter höchster Vorsicht</h2>",
+    "<p>Seine Nägel sind so lang geworden, dass er im Alltag zahlreiche Vorsichtsmaßnahmen treffen muss. Er muss sie vor Wasser schützen — es macht sie weich, und sie könnten abfallen — und überfüllte Orte meiden, wo ein einziger Stoß genügen würde, sie zu brechen. Sich anzuziehen, zu schlafen oder auf die Gerüste seiner Baustellen zu steigen, erfordert äußerste Vorsicht. Als Rechtshänder hat er bereits einen hohen Preis gezahlt: Seine rechte Hand erlitt zwei schwere Brüche des Ringfingers, von 29,5 cm und 19 cm. Die abgebrochenen Stücke bewahrt er in einer Vitrine in seinem Wohnzimmer auf — Fragmente, die bei der offiziellen Rekordmessung nicht zählen.</p>",
+    "<h2>Er malt weiter, mit Hilfe seiner Frau</h2>",
+    "<p>Trotz dieser Einschränkungen geht er seiner künstlerischen Tätigkeit weiter nach: Er malt Fresken an die Häuser und Kirchen seiner Provinz, seine Nägel sind mit den Farben seiner Arbeiten bespritzt. Seine Frau Thi Thuan hilft ihm im Alltag wie bei der Arbeit — eine Unterstützung, ohne die er seine Nägel nach eigenem Eingeständnis nicht in gutem Zustand halten könnte.</p>",
+    "<h2>Der absolute Rekord bleibt amerikanisch</h2>",
+    "<p>Eine Nuance ist wichtig: Der absolute Rekord aller Zeiten bei den Männern gehört nach wie vor dem Amerikaner Melvin Boothe mit 9,85 Metern Nägeln. Doch Melvin Boothe ist inzwischen verstorben, und es ist Lưu Công Huyền, der heute den aktuellen Rekord der Kategorie hält, mit seinen in 34 Jahren gezüchteten 5,94 Metern.</p>",
+    "<p><strong>Quellen:</strong> <a href='https://www.guinnessworldrecords.com/news/2025/9/vietnamese-man-has-longest-fingernails-after-spending-34-years-growing-them-to-over-19-ft'>Guinness World Records, Artikel vom 25. September 2025</a>; <a href='https://www.guinnessworldrecords.com/world-records/86231-longest-fingernails-on-a-pair-of-hands-male'>Rekordseite „Longest fingernails on a pair of hands (male)“</a>, Guinness World Records. Foto: Guinness World Records.</p>"
+   ],
+   "legende": "Lưu Công Huyền zeigt seine Fingernägel, insgesamt 5,94 Meter lang — Foto Guinness World Records.",
+   "tag": "Kurioses",
+   "titre": "In Vietnam hat ein Künstler namens Lưu Công Huyền seine Fingernägel 34 Jahre lang nicht geschnitten"
+  },
   "meta-direct-messagerie-instagram-sans-compte": {
    "chapo": "Meta hat Direct gestartet, eine eigenständige Messenger-App von Instagram, seit dem 17. November 2026 in der Türkei und in Thailand im Test. Die Überraschung: Man kann sich mit einer einfachen E-Mail-Adresse oder Telefonnummer anmelden, ganz ohne Instagram-Konto.",
    "corps": [

@@ -385,6 +385,26 @@ const donnees: ContenuLang = {
    "tag": "Series",
    "titre": "Lupin: the four seasons of Omar Sy's series occupy Netflix's global Top 10 at the same time"
   },
+  "luu-cong-huyen-ongles-record-guinness": {
+   "chapo": "34 years without cutting his nails, 5.94 metres in total: Vietnamese artist Lưu Công Huyền holds the Guinness record for the longest fingernails on a pair of hands (male).",
+   "corps": [
+    "<p>Lưu Công Huyền, a painter from Nam Định province in Vietnam, has not cut his fingernails for 34 years. The result: spiral-shaped nails, splashed with paint from his murals, and an official world record to show for it.</p>",
+    "<h2>5.94 metres of nails, measured with a piece of string</h2>",
+    "<p>On January 15, 2025, Craig Glenday, Editor-in-Chief of Guinness World Records, travelled to the artist's home to measure his nails using a piece of string following every curve. The verdict: 594.45 centimetres in total, or 5.94 metres — more than the height of an adult giraffe. The left hand totals 388.85 cm, the right hand 205.6 cm, and the longest nail is on his left thumb, at 127.5 cm. Lưu Công Huyền has held the record for the 'longest fingernails on a pair of hands (male)' ever since, and he features in the Guinness World Records 2026 edition.</p>",
+    "<h2>Following in the footsteps of his father, a shaman</h2>",
+    "<p>But why let them grow so long? The man explains that he started because he wanted to follow in the footsteps of his father, a shaman, and look more majestic. His father eventually talked him out of that path and steered him towards painting — but the nails kept growing. The artist insists that trimming or breaking them would make him ill: 'If I were to trim them off, I'd feel really uncomfortable and exhausted, both mentally and physically.'</p>",
+    "<h2>Everyday life, under extreme caution</h2>",
+    "<p>His nails have become so long that he must take many precautions in his daily activities. He has to protect them from water — it softens them, and they might fall off — and avoid crowded places, where a single bump could break them. Getting dressed, sleeping or climbing the scaffolding on his jobs all require extreme care. Right-handed, he has already paid a heavy price: his right hand has suffered two major breaks of the ring finger, of 29.5 cm and 19 cm. He keeps the broken pieces in a display cabinet in his living room — fragments that do not count towards the official record measurement.</p>",
+    "<h2>He still paints, helped by his wife</h2>",
+    "<p>Despite these constraints, he continues his artistic work: he paints murals on the houses and churches of his province, his nails stained with the colours of his jobs. His wife, Thi Thuan, helps him in everyday life and in his work — support without which, by his own admission, he could not keep his nails in good condition.</p>",
+    "<h2>The all-time record remains American</h2>",
+    "<p>One nuance matters: the all-time record for men still belongs to American Melvin Boothe, with 9.85 metres of nails. But Melvin Boothe has since passed away, and it is Lưu Công Huyền who now holds the current record in the category, with his 5.94 metres grown over 34 years.</p>",
+    "<p><strong>Sources:</strong> <a href='https://www.guinnessworldrecords.com/news/2025/9/vietnamese-man-has-longest-fingernails-after-spending-34-years-growing-them-to-over-19-ft'>Guinness World Records, article of September 25, 2025</a>; <a href='https://www.guinnessworldrecords.com/world-records/86231-longest-fingernails-on-a-pair-of-hands-male'>record page 'Longest fingernails on a pair of hands (male)'</a>, Guinness World Records. Photo: Guinness World Records.</p>"
+   ],
+   "legende": "Lưu Công Huyền shows off his fingernails, 5.94 metres long in total — photo Guinness World Records.",
+   "tag": "Oddities",
+   "titre": "In Vietnam, an artist named Lưu Công Huyền has spent 34 years without cutting his fingernails"
+  },
   "meta-direct-messagerie-instagram-sans-compte": {
    "chapo": "Meta has launched Direct, a standalone messaging app brought to you by Instagram, in testing since November 17, 2026 in Türkiye and Thailand. The surprise: you can sign up with a simple email or phone number, with no Instagram account at all.",
    "corps": [

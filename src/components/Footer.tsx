@@ -20,7 +20,7 @@ const PAGES_PIED: { id: string; cle: string }[] = [
 
 export default function Footer({ onRubrique, onNewsletter, onPage }: FooterProps) {
   const { t } = useLang();
-  const rubriques = ["cine", "series", "tech", "telephones", "ia", "sport", "jeux", "business", "histoire"];
+  const rubriques = ["cine", "series", "tech", "telephones", "ia", "sport", "jeux", "business", "histoire", "insolite"];
 
   return (
     <footer className="mt-[60px] bg-noir text-[#e8e8e8]">

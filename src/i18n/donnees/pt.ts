@@ -385,6 +385,26 @@ const donnees: ContenuLang = {
    "tag": "Séries",
    "titre": "Lupin: as quatro temporadas da série de Omar Sy ocupam ao mesmo tempo o Top 10 mundial da Netflix"
   },
+  "luu-cong-huyen-ongles-record-guinness": {
+   "chapo": "34 anos sem cortar as unhas, 5,94 metros no total: o artista vietnamita Lưu Công Huyền detém o recorde do Guinness para as unhas mais longas num par de mãos, em homens.",
+   "corps": [
+    "<p>Lưu Công Huyền, pintor da província de Nam Định, no Vietname, não corta as unhas há 34 anos. O resultado: unhas em espiral, salpicadas com a tinta dos seus frescos, e um recorde mundial oficial.</p>",
+    "<h2>5,94 metros de unhas, medidos com um fio</h2>",
+    "<p>A 15 de janeiro de 2025, Craig Glenday, editor-chefe do Guinness World Records, deslocou-se a casa do artista para medir as suas unhas com um fio que seguia cada curva. O veredicto: 594,45 centímetros no total, ou seja, 5,94 metros — mais do que a altura de uma girafa adulta. A mão esquerda soma 388,85 cm, a direita 205,6 cm, e a unha mais longa é a do polegar esquerdo, com 127,5 cm. Desde então, Lưu Công Huyền detém o recorde das «unhas mais longas num par de mãos (homem)» e figura na edição Guinness World Records 2026.</p>",
+    "<h2>Nos passos do pai, xamã</h2>",
+    "<p>Mas porquê deixá-las crescer tanto? O homem explica que começou porque desejava seguir os passos do pai, xamã, e parecer mais majestoso. O pai acabou por o dissuadir desse caminho e orientou-o para a pintura — mas as unhas continuaram a crescer. O artista garante: cortá-las ou parti-las deixá-lo-ia doente. «Se as cortasse, sentir-me-ia realmente desconfortável e exausto, mental e fisicamente.»</p>",
+    "<h2>Um quotidiano de extrema precaução</h2>",
+    "<p>As suas unhas tornaram-se tão longas que tem de tomar muitas precauções nas atividades diárias. Tem de as proteger da água — que as amolece e pode fazê-las cair — e evitar locais muito frequentados, onde um choque bastaria para as partir. Vestir-se, dormir ou subir aos andaimes das suas obras exige uma prudência extrema. Destro, já pagou um preço elevado: a mão direita sofreu duas quebras importantes do dedo anelar, de 29,5 cm e de 19 cm. Guarda os pedaços partidos numa vitrina da sala, fragmentos que não contam para a medição oficial do recorde.</p>",
+    "<h2>Continua a pintar, ajudado pela mulher</h2>",
+    "<p>Apesar destes constrangimentos, continua a sua atividade artística: pinta frescos nas casas e igrejas da sua província, com as unhas manchadas das cores das suas obras. A sua mulher, Thi Thuan, ajuda-o no quotidiano e no trabalho — um apoio sem o qual, admite o próprio, não conseguiria manter as unhas em bom estado.</p>",
+    "<h2>O recorde absoluto continua americano</h2>",
+    "<p>Uma nuance importante: o recorde absoluto de sempre, nos homens, pertence ainda ao americano Melvin Boothe, com 9,85 metros de unhas. Mas Melvin Boothe já faleceu, e é Lưu Công Huyền quem detém hoje o recorde atual da categoria, com os seus 5,94 metros cultivados durante 34 anos.</p>",
+    "<p><strong>Fontes:</strong> <a href='https://www.guinnessworldrecords.com/news/2025/9/vietnamese-man-has-longest-fingernails-after-spending-34-years-growing-them-to-over-19-ft'>Guinness World Records, artigo de 25 de setembro de 2025</a>; <a href='https://www.guinnessworldrecords.com/world-records/86231-longest-fingernails-on-a-pair-of-hands-male'>ficha do recorde «Longest fingernails on a pair of hands (male)»</a>, Guinness World Records. Foto: Guinness World Records.</p>"
+   ],
+   "legende": "Lưu Công Huyền mostra as suas unhas, com 5,94 metros de comprimento no total — foto Guinness World Records.",
+   "tag": "Insólito",
+   "titre": "No Vietname, um artista chamado Lưu Công Huyền passou 34 anos sem cortar as unhas"
+  },
   "meta-direct-messagerie-instagram-sans-compte": {
    "chapo": "A Meta lançou o Direct, uma aplicação de mensagens autónoma assinada pelo Instagram, em testes desde 17 de novembro de 2026 na Turquia e na Tailândia. A surpresa: é possível registar-se com um simples e-mail ou número de telefone, sem qualquer conta do Instagram.",
    "corps": [
