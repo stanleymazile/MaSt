@@ -146,7 +146,7 @@ export const ARTICLES: Article[] = [
   },
   {
     id: "luu-cong-huyen-ongles-record-guinness",
-    imageUrl: "https://mazilepost.web.app/images/luu-cong-huyen.jpg",
+    imageUrl: "https://www.guinnessworldrecords.com/news/2025/9/images/fingernails-mr-huyen-holding-up-his-nails.jpg",
     rubrique: "insolite",
     tag: "Insolite",
     titre: "Au Vietnam, un artiste nommé Lưu Công Huyền a passé 34 années sans couper ses ongles",
