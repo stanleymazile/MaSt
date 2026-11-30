@@ -6,6 +6,7 @@ import { articleAnthropicIpo, articleMileyMariage, articlePittJolie, articleBond
   articleCincinnati,
   articleBlackFriday,
   articleCapacocha,
+  articlePeteEdochie,
 } from "./images";
 
 export interface Fiche {
@@ -142,6 +143,31 @@ export const ARTICLES: Article[] = [
       "<h2>La presse divisée, le public conquis</h2>",
       "<p>Les critiques, elles, sont partagées : le film affiche environ 68 % d'avis positifs sur Rotten Tomatoes et 56 sur 100 sur Metacritic. Le public, en revanche, a tranché : 94 % d'avis favorables sur Rotten Tomatoes et un CinemaScore de A-, supérieur au B+ du précédent préquel. Avec un budget de production estimé à 200 millions de dollars selon Collider, le film est déjà bien engagé sur la voie de la rentabilité. Prochain test dès cette semaine : le week-end de Thanksgiving, où il affrontera le nouveau film d'animation Disney, « Hexed ».</p>",
       "<p><strong>Sources :</strong> <a href='https://www.boxofficepro.com/weekend-box-office-hunger-games-sunrise-on-the-reaping-sweeps-the-competition-with-120m-debut/'>Boxoffice Pro</a> ; <a href='https://www.thewrap.com/creative-content/movies/hunger-games-sunrise-on-the-reaping-deadlifts-box-office-225-million-opening/'>TheWrap</a> ; <a href='https://ew.com/the-hunger-games-declares-victory-225-million-global-box-office-12273412'>Entertainment Weekly</a> ; <a href='https://collider.com/hunger-games-sunrise-on-the-reaping-box-office-250-million/'>Collider</a>. Photo : Gabriel Hutchinson / WikiPortraits, licence CC BY-SA 4.0, via Wikimedia Commons.</p>",
+    ],
+  },
+  {
+    id: "pete-edochie-mort-79-ans-fils-denonce-images-ia",
+    imageUrl: "https://upload.wikimedia.org/wikipedia/commons/5/59/Pete-edochie.jpg",
+    rubrique: "cine",
+    branche: "coulisses",
+    tag: "Célébrités",
+    titre: "Pete Edochie est mort à 79 ans — et son fils dénonce déjà les fausses images IA de dons de stars",
+    chapo: "La légende de Nollywood s'est éteinte le mercredi 25 novembre 2026 à Enugu, à 79 ans, après un long combat contre le cancer de la prostate. Quatre jours plus tard, son fils Linc a dû prendre la parole : des images générées par IA, qui prétendent montrer Wizkid et le président Tinubu offrant des millions à la famille, envahissent les réseaux — et tout est faux.",
+    image: articlePeteEdochie,
+    legende: "Pete Edochie, la légende de Nollywood, photographié en 2022. (Photo : Kelvin Jewel, CC BY-SA 4.0, via Wikimedia Commons)",
+    auteur: "Stanley Mazile",
+    date: "30 novembre 2026",
+    dateIso: "2026-11-30",
+    lecture: "4 min de lecture",
+    corps: [
+      "<p>« Un Iroko est tombé. » C'est par ces mots que la famille de Pete Edochie a annoncé, le mercredi 25 novembre 2026, la mort de l'acteur nigérian, à 79 ans, à 0 h 30 à Enugu, après un long combat contre le cancer de la prostate. En quatre décennies de carrière, l'homme à la voix grave était devenu bien plus qu'une star : l'incarnation du patriarche africain à l'écran, et le visage le plus célèbre de Nollywood, la puissante industrie du cinéma nigérian.</p>",
+      "<h2>Okonkwo, le rôle qui a fait de lui une légende</h2>",
+      "<p>Né le 7 mars 1947 à Zaria, dans le nord du Nigeria, Pete Edochie avait d'abord fait carrière à la radio : à 20 ans, en 1967, il rejoignait l'Eastern Nigerian Broadcasting Service, dont il deviendrait directeur des programmes. Mais c'est en 1987 qu'il est entré dans l'histoire, en incarnant Okonkwo, le héros tragique de « Things Fall Apart », le roman de Chinua Achebe adapté par la télévision nigériane. Sa prestation, saluée jusqu'à la BBC — qui avait dépêché une délégation pour l'interviewer —, a fait de lui une star dans tout le continent. Il a ensuite enchaîné les rôles de rois, de patriarches et de chefs traditionnels, dans des classiques comme « Igodo », « Billionaire's Club » ou « Lionheart », le premier film original nigérian de Netflix en 2018. En 2003, le Nigeria l'avait fait Membre de l'Ordre du Niger (MON).</p>",
+      "<blockquote>« J'ai vu des images de célébrités offrant des tonnes d'argent à notre famille. Ce sont des mensonges. Ce sont des images IA. Nous n'avons pas reçu un centime de qui que ce soit. » — Linc Edochie, fils de Pete Edochie, dans une vidéo publiée le dimanche 29 novembre 2026</blockquote>",
+      "<h2>500 millions de nairas de Tinubu, 100 millions de Wizkid : tout est faux</h2>",
+      "<p>Quatre jours après la mort de son père, Linc Edochie a donc dû sortir de son silence. Depuis le 27 novembre 2026, des images virales prétendent montrer le chanteur Wizkid offrant 100 millions de nairas à la famille, et le président Bola Tinubu 500 millions. Le site de fact-checking FactWatch Nigeria a examiné les deux images dès le samedi 28 novembre 2026 : trois outils de détection — DeepAI, Sight Engine et ZeroGPT — les ont signalées comme générées par intelligence artificielle, et ni la présidence ni Wizkid n'ont jamais annoncé un tel don. Le président Tinubu a bien présenté ses condoléances à la famille, sans parler d'argent. Linc Edochie l'a confirmé dans sa vidéo, tournée dans sa voiture : la famille n'a reçu que des visites de condoléances, les consultations pour les obsèques n'ont pas encore commencé, et aucune date d'enterrement n'est fixée.</p>",
+      "<p>Les hommages, eux, affluent depuis le monde entier. La star Genevieve Nnaji a salué sur X « un vrai lion » du cinéma africain, l'actrice Patience Ozokwor a confié à BBC News Pidgin qu'il était « un père » pour tous ceux qui racontent des histoires, et le président Tinubu a rendu hommage à l'un des acteurs les plus accomplis du pays. Son fils aîné Leo a confié à la BBC que son père, qui luttait contre le cancer depuis six ans après une opération à l'étranger, plaçait par-dessus tout deux valeurs : dire la vérité et rester honnête. Pete Edochie laisse sa femme Josephine, qu'il avait épousée il y a plus de cinquante ans, et six enfants, dont Yul et Linc, devenus acteurs comme lui.</p>",
+      "<p><strong>Sources :</strong> <a href='https://www.bellanaija.com/2026/11/pete-edochie-passes-away-at-79/'>BellaNaija</a> ; <a href='https://finwire.io/news/world-news/pete-edochie-how-nigerias-things-fall-apart-star-became-a-nollywood-legend'>BBC (nécrologie)</a> ; <a href='https://www.kemifilani.ng/entertainment/pete-edochies-son-leo-reacts-to-reports-of-donations-from-celebrities'>Kemi Filani</a> ; <a href='https://inknewsmedia.com/2026/11/29/linc-edochie-debunks-viral-celebrity-donation-pictures-says-family-has-not-received-a-dime/'>Ink News Media</a> ; <a href='https://thefactwatch.com/2026/11/28/pete-edochie-wizkid-tinubu/'>FactWatch Nigeria</a>. Photo : Kelvin Jewel, licence CC BY-SA 4.0, via Wikimedia Commons.</p>",
     ],
   },
   {
@@ -1057,6 +1083,7 @@ export const ARTICLES: Article[] = [
 ];
 
 export const FIL_INFO: string[] = [
+  "People : Pete Edochie, légende de Nollywood, est mort le mercredi 25 novembre 2026 à 79 ans — son fils dénonce les fausses images IA de dons de stars",
   "People : Mike Love, cofondateur des Beach Boys, est mort le samedi 28 novembre 2026 à 85 ans, entouré de sa famille",
   "IA : les modèles les plus puissants échouent aux tâches les plus simples — Google DeepMind lance « Humanity's First Exam »",
   "Football : exploit historique en MLS — Cincinnati, 9e, élimine Nashville, recordman de points, 1-0 deux fois",
@@ -1072,14 +1099,13 @@ export const FIL_INFO: string[] = [
   "Football : le PSG perd son invincibilité face à la Roma (2-2) et le Bayern tombe à Lille — nuit de folie en Ligue des champions",
   "IA : GPT-6 dessine des protéines qui fonctionnent vraiment en laboratoire — 35 designs sur 322 se sont accrochés à leur cible",
   "Business : Sanofi rachète Insmed pour 41 milliards de dollars, le plus gros rachat pharma de l'année",
-  "Cricket : à 15 ans, Vaibhav Sooryavanshi frappe 204 runs en 53 balles et pulvérise quatre records du monde",
 ];
 
 /** Sélection « Les plus lus » de la page d'accueil, dans l'ordre du design. */
 export const TOP_IDS: string[] = [
+  "pete-edochie-mort-79-ans-fils-denonce-images-ia",
   "mike-love-beach-boys-mort-85-ans",
   "google-deepmind-humanitys-first-exam-ia-taches-simples",
   "google-search-gemini-4-hydrogen-planete",
   "claude-fable-5-2-mythos-anthropic-records",
-  "crowdstrike-rachete-zscaler-439-milliards-record-cybersecurite",
 ];

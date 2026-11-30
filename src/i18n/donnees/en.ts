@@ -3,6 +3,7 @@ import type { ContenuLang } from "../contenu";
 
 const donnees: ContenuLang = {
  "filInfo": [
+  "Celebrities: Pete Edochie, Nollywood legend, died on Wednesday, November 25, 2026, at 79 — his son denounces fake AI images of celebrity donations",
   "Celebrities: Mike Love, Beach Boys co-founder, died on Saturday, November 28, 2026, at 85, surrounded by his family",
   "AI: the most powerful models fail at the simplest tasks — Google DeepMind launches “Humanity's First Exam”",
   "Soccer: historic MLS upset — Cincinnati, 9th seed, eliminates record points holders Nashville, 1-0 twice",
@@ -17,10 +18,25 @@ const donnees: ContenuLang = {
   "AI: Anthropic, the biggest IPO in history ($81.3 billion), is holding its price one week on",
   "Football: PSG lose their invincibility against Roma (2-2) and Bayern fall at Lille — a wild night in the Champions League",
   "AI: GPT-6 designs proteins that actually work in the lab — 35 designs out of 322 latched onto their target",
-  "Business: Sanofi buys Insmed for $41 billion, the biggest pharma deal of the year",
-  "Cricket: at 15, Vaibhav Sooryavanshi smashes 204 runs off 53 balls and shatters four world records"
+  "Business: Sanofi buys Insmed for $41 billion, the biggest pharma deal of the year"
  ],
  "articles": {
+  "pete-edochie-mort-79-ans-fils-denonce-images-ia": {
+   "chapo": "The Nollywood legend died on Wednesday, November 25, 2026, in Enugu, at 79, after a long battle with prostate cancer. Four days later, his son Linc had to speak out: AI-generated images claiming to show Wizkid and President Tinubu giving millions to the family are flooding social media — and it is all fake.",
+   "corps": [
+    "<p>“An Iroko has fallen.” Those were the words with which Pete Edochie's family announced, on Wednesday, November 25, 2026, the death of the Nigerian actor, at 79, at 12:30 a.m. in Enugu, after a long battle with prostate cancer. Across four decades, the deep-voiced actor had become far more than a star: the embodiment of the African patriarch on screen, and the most famous face of Nollywood, Nigeria's powerful film industry.</p>",
+    "<h2>Okonkwo, the role that made him a legend</h2>",
+    "<p>Born on March 7, 1947, in Zaria, in northern Nigeria, Pete Edochie first built a career in radio: at 20, in 1967, he joined the Eastern Nigerian Broadcasting Service, where he would become director of programmes. But it was in 1987 that he made history, playing Okonkwo, the tragic hero of “Things Fall Apart,” Chinua Achebe's novel adapted by Nigerian television. His performance, praised as far as the BBC — which sent a delegation to interview him — made him a star across the continent. He went on to play kings, patriarchs and traditional rulers in classics such as “Igodo,” “Billionaire's Club” and “Lionheart,” the first Nigerian Netflix original film in 2018. In 2003, Nigeria made him a Member of the Order of the Niger (MON).</p>",
+    "<blockquote>“I've been seeing pictures of notable celebrities gifting our family tons of money. It's all lies. They're AI pictures. We have not received a dime from anybody.” — Linc Edochie, son of Pete Edochie, in a video posted on Sunday, November 29, 2026</blockquote>",
+    "<h2>Tinubu's 500 million naira, Wizkid's 100 million: it is all fake</h2>",
+    "<p>Four days after his father's death, Linc Edochie had to break his silence. Since November 27, 2026, viral images have claimed to show singer Wizkid giving 100 million naira to the family, and President Bola Tinubu 500 million. Fact-checking site FactWatch Nigeria examined both images on Saturday, November 28, 2026: three detection tools — DeepAI, Sight Engine and ZeroGPT — flagged them as AI-generated, and neither the presidency nor Wizkid ever announced such a donation. President Tinubu did send his condolences to the family, with no mention of money. Linc Edochie confirmed it in his video, filmed in his car: the family has received only condolence visits, funeral consultations have not yet begun, and no burial date has been set.</p>",
+    "<p>Tributes, meanwhile, have poured in from around the world. Star Genevieve Nnaji hailed on X “a true lion” of African cinema, actress Patience Ozokwor told BBC News Pidgin he was “a father” to all storytellers, and President Tinubu paid tribute to one of the country's most accomplished actors. His eldest son Leo told the BBC that his father, who had battled cancer for six years after surgery abroad, valued two things above all: telling the truth and remaining honest. Pete Edochie is survived by his wife Josephine, whom he married more than fifty years ago, and six children, including Yul and Linc, who became actors like him.</p>",
+    "<p><strong>Sources:</strong> <a href='https://www.bellanaija.com/2026/11/pete-edochie-passes-away-at-79/'>BellaNaija</a> ; <a href='https://finwire.io/news/world-news/pete-edochie-how-nigerias-things-fall-apart-star-became-a-nollywood-legend'>BBC (obituary)</a> ; <a href='https://www.kemifilani.ng/entertainment/pete-edochies-son-leo-reacts-to-reports-of-donations-from-celebrities'>Kemi Filani</a> ; <a href='https://inknewsmedia.com/2026/11/29/linc-edochie-debunks-viral-celebrity-donation-pictures-says-family-has-not-received-a-dime/'>Ink News Media</a> ; <a href='https://thefactwatch.com/2026/11/28/pete-edochie-wizkid-tinubu/'>FactWatch Nigeria</a>. Photo: Kelvin Jewel, CC BY-SA 4.0 licence, via Wikimedia Commons.</p>"
+   ],
+   "legende": "Pete Edochie, the Nollywood legend, photographed in 2022. (Photo: Kelvin Jewel, CC BY-SA 4.0, via Wikimedia Commons)",
+   "tag": "Celebrities",
+   "titre": "Pete Edochie dies at 79 — and his son is already denouncing fake AI images of celebrity donations"
+  },
   "anthropic-ipo-record-813-milliards-une-semaine-apres": {
    "chapo": "980 million shares sold at $83 each, $81.3 billion raised, a $1.5 trillion valuation: the maker of Claude smashed SpaceX's record and is holding its price one week after its Nasdaq debut. Artificial intelligence has just bought its way onto Wall Street.",
    "corps": [

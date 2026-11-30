@@ -3,6 +3,7 @@ import type { ContenuLang } from "../contenu";
 
 const donnees: ContenuLang = {
  "filInfo": [
+  "Selèb: Pete Edochie, lejand Nollywood, mouri mèkredi 25 novanm 2026 a 79 an — pitit gason l denonse fo imaj IA don selebrite yo",
   "Selèb: Mike Love, youn nan fondatè Beach Boys yo, mouri samdi 28 novanm 2026 a 85 an, antoure ak fanmi li",
   "IA: modèl ki pi pwisan yo echwe nan travay ki pi senp yo — Google DeepMind lanse «Humanity's First Exam»",
   "Foutbòl: eksplwa istorik nan MLS — Cincinnati, 9yèm, elimine Nashville, ki te gen rekò pwen, 1-0 de fwa",
@@ -17,10 +18,25 @@ const donnees: ContenuLang = {
   "IA : Anthropic, pi gwo antre nan Bous nan istwa (81,3 milya dola), kenbe pri li yon semèn apre",
   "Foutbòl : PSG pèdi envensibilite li devan Roma (2-2) epi Bayern tonbe nan Lille — nwit foli nan Lig chanpyon",
   "IA : GPT-6 desine pwoteyin ki mache tout bon nan laboratwa — 35 design sou 322 mare sou sib yo",
-  "Biznis : Sanofi achte Insmed pou 41 milya dola, pi gwo racha pharma ane a",
-  "Krikèt : a 15 an, Vaibhav Sooryavanshi frape 204 runs nan 53 bal epi li kraze kat rekò mondyal"
+  "Biznis : Sanofi achte Insmed pou 41 milya dola, pi gwo racha pharma ane a"
  ],
  "articles": {
+  "pete-edochie-mort-79-ans-fils-denonce-images-ia": {
+   "chapo": "Lejand Nollywood la te mouri mèkredi 25 novanm 2026 nan Enugu, a 79 an, apre yon long konba kont kansè pwostat. Kat jou apre, pitit gason l Linc te oblije pran lapawòl : imaj IA yo kreye, ki pretann montre Wizkid ak prezidan Tinubu ap bay fanmi an plizyè milyon, anvayi rezo yo — epi tout se manti.",
+   "corps": [
+    "<p>«Yon iroko tonbe.» Se ak mo sa yo fanmi Pete Edochie te anonse, mèkredi 25 novanm 2026, lanmò aktè nijeryen an, a 79 an, a 12è30 nan maten nan Enugu, apre yon long konba kont kansè pwostat. Nan kat deseni karyè, nonm ki te gen vwa grav sa a te vin pi plis pase yon zetwal : li te enkane patriyach afriken an sou ekran, epi li te figi ki pi popilè nan Nollywood, gwo endistri sinema nijeryen an.</p>",
+    "<h2>Okonkwo, wòl ki fè l tounen yon lejand</h2>",
+    "<p>Li te fèt 7 mas 1947 nan Zaria, nan nò Nijerya, Pete Edochie te fè karyè l nan radyo anvan : a 20 an, an 1967, li te antre nan Eastern Nigerian Broadcasting Service, kote li t ap vin direktè pwogram. Men se an 1987 li te antre nan listwa, lè li te jwe Okonkwo, ewo trajik «Things Fall Apart», woman Chinua Achebe televizyon nijeryen an te adapte. Jwèt li a, yo te fè lwanj li jouk nan BBC — ki te voye yon delegasyon pou entèvyouve l —, te fè l tounen yon zetwal nan tout kontinan an. Apre sa, li te jwe wa, patriyach ak chèf tradisyonèl nan klasik tankou «Igodo», «Billionaire's Club» oswa «Lionheart», premye fim orijinal nijeryen Netflix an 2018. An 2003, Nijerya te fè l Manm Lòd Nijè (MON).</p>",
+    "<blockquote>«Mwen wè imaj selebrite k ap bay fanmi nou yon pakè lajan. Se manti. Se imaj IA. Nou pa resevwa yon santim nan men pèsòn.» — Linc Edochie, pitit gason Pete Edochie, nan yon videyo li te pibliye dimanch 29 novanm 2026</blockquote>",
+    "<h2>500 milyon nayra Tinubu, 100 milyon Wizkid : tout se manti</h2>",
+    "<p>Kat jou apre lanmò papa l, Linc Edochie te oblije soti nan silans li. Depi 27 novanm 2026, imaj viral yo pretann montre chantè Wizkid ap bay fanmi an 100 milyon nayra, epi prezidan Bola Tinubu 500 milyon. Sit verifikasyon FactWatch Nigeria te egzamine de imaj yo samdi 28 novanm 2026 : twa zouti deteksyon — DeepAI, Sight Engine ak ZeroGPT — te siyal yo kòm imaj entèlijans atifisyèl te kreye, epi ni prezidans lan ni Wizkid pa janm anonse yon don konsa. Prezidan Tinubu te prezante kondoleyans li bay fanmi an, san li pa pale de lajan. Linc Edochie te konfime sa nan videyo l la, li te filme nan machin li : fanmi an te resevwa sèlman vizit kondoleyans, konsiltasyon pou fineray yo poko kòmanse, epi yo poko fikse okenn dat pou antèman an.</p>",
+    "<p>Omaj yo, menm, ap rive soti toupatou nan mond lan. Zetwal Genevieve Nnaji te salye sou X «yon vrè lyon» nan sinema afriken an, aktris Patience Ozokwor te di BBC News Pidgin li te «yon papa» pou tout moun k ap rakonte istwa, epi prezidan Tinubu te rann omaj a youn nan aktè ki pi konplete nan peyi a. Pitit gason pi gran l lan, Leo, te di BBC papa l, ki t ap lite kont kansè depi siz an apre yon operasyon lòt bò dlo, te mete de valè anwo tout bagay : di verite a epi rete onèt. Pete Edochie kite madanm li Josephine, li te marye avè l depi plis pase senkant an, ak sis pitit, pami yo Yul ak Linc, ki tounen aktè tankou li.</p>",
+    "<p><strong>Sous:</strong> <a href='https://www.bellanaija.com/2026/11/pete-edochie-passes-away-at-79/'>BellaNaija</a> ; <a href='https://finwire.io/news/world-news/pete-edochie-how-nigerias-things-fall-apart-star-became-a-nollywood-legend'>BBC (nekwoloji)</a> ; <a href='https://www.kemifilani.ng/entertainment/pete-edochies-son-leo-reacts-to-reports-of-donations-from-celebrities'>Kemi Filani</a> ; <a href='https://inknewsmedia.com/2026/11/29/linc-edochie-debunks-viral-celebrity-donation-pictures-says-family-has-not-received-a-dime/'>Ink News Media</a> ; <a href='https://thefactwatch.com/2026/11/28/pete-edochie-wizkid-tinubu/'>FactWatch Nigeria</a>. Foto: Kelvin Jewel, lisans CC BY-SA 4.0, via Wikimedia Commons.</p>"
+   ],
+   "legende": "Pete Edochie, lejand Nollywood la, yo te pran foto l an 2022. (Foto : Kelvin Jewel, CC BY-SA 4.0, via Wikimedia Commons)",
+   "tag": "Selèb",
+   "titre": "Pete Edochie mouri a 79 an — epi pitit gason l lan deja ap denonse fo imaj IA don selebrite yo"
+  },
   "anthropic-ipo-record-813-milliards-une-semaine-apres": {
    "chapo": "980 milyon aksyon vann 83 dola pyès, 81,3 milya leve, yon valè 1 500 milya : kreyatè Claude la kraze rekò SpaceX la epi li kenbe pri li yon semèn apre premye jou li nan Nasdaq. Entèlijans atifisyèl la sot achte plas li nan Wall Street.",
    "corps": [

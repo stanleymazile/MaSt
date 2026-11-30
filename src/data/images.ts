@@ -108,3 +108,5 @@ export const articleCincinnati = "https://thumb.wikimedia.org/wikipedia/commons/
 export const articleBlackFriday = "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Black_Friday_Shopping.jpg/1280px-Black_Friday_Shopping.jpg";
 
 export const articleCapacocha = "https://upload.wikimedia.org/wikipedia/commons/9/9f/Llullaillaco_mummies_in_Salta_city%2C_Argentina.jpg";
+
+export const articlePeteEdochie = "https://upload.wikimedia.org/wikipedia/commons/5/59/Pete-edochie.jpg";

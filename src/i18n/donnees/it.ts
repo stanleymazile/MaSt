@@ -3,6 +3,7 @@ import type { ContenuLang } from "../contenu";
 
 const donnees: ContenuLang = {
  "filInfo": [
+  "Celebrità: Pete Edochie, leggenda di Nollywood, è morto mercoledì 25 novembre 2026 a 79 anni — suo figlio denuncia le false immagini IA di donazioni delle star",
   "Celebrità: Mike Love, cofondatore dei Beach Boys, è morto sabato 28 novembre 2026 a 85 anni, circondato dalla famiglia",
   "IA: i modelli più potenti falliscono nei compiti più semplici — Google DeepMind lancia «Humanity's First Exam»",
   "Calcio: impresa storica in MLS — Cincinnati, nona, elimina Nashville, primatista di punti, 1-0 due volte",
@@ -17,10 +18,25 @@ const donnees: ContenuLang = {
   "IA: Anthropic, la più grande quotazione in Borsa della storia (81,3 miliardi di dollari), tiene il suo prezzo una settimana dopo",
   "Calcio: il PSG perde l'imbattibilità contro la Roma (2-2) e il Bayern cade a Lille — notte folle in Champions League",
   "IA: GPT-6 disegna proteine che funzionano davvero in laboratorio — 35 design su 322 si sono legati al loro bersaglio",
-  "Business: Sanofi acquista Insmed per 41 miliardi di dollari, la più grande acquisizione farmaceutica dell'anno",
-  "Cricket: a 15 anni, Vaibhav Sooryavanshi colpisce 204 run in 53 palle e polverizza quattro record mondiali"
+  "Business: Sanofi acquista Insmed per 41 miliardi di dollari, la più grande acquisizione farmaceutica dell'anno"
  ],
  "articles": {
+  "pete-edochie-mort-79-ans-fils-denonce-images-ia": {
+   "chapo": "La leggenda di Nollywood si è spenta mercoledì 25 novembre 2026 a Enugu, a 79 anni, dopo una lunga lotta contro il cancro alla prostata. Quattro giorni dopo, suo figlio Linc ha dovuto prendere la parola: immagini generate dall'IA, che pretendono di mostrare Wizkid e il presidente Tinubu mentre offrono milioni alla famiglia, invadono i social — ed è tutto falso.",
+   "corps": [
+    "<p>«Un iroko è caduto.» Con queste parole la famiglia di Pete Edochie ha annunciato, mercoledì 25 novembre 2026, la morte dell'attore nigeriano, a 79 anni, alle 0.30 a Enugu, dopo una lunga lotta contro il cancro alla prostata. In quattro decenni di carriera, l'uomo dalla voce profonda era diventato molto più di una star: l'incarnazione del patriarca africano sullo schermo e il volto più famoso di Nollywood, la potente industria del cinema nigeriano.</p>",
+    "<h2>Okonkwo, il ruolo che lo ha reso una leggenda</h2>",
+    "<p>Nato il 7 marzo 1947 a Zaria, nel nord della Nigeria, Pete Edochie aveva prima fatto carriera alla radio: a 20 anni, nel 1967, era entrato nell'Eastern Nigerian Broadcasting Service, di cui sarebbe diventato direttore dei programmi. Ma è nel 1987 che è entrato nella storia, interpretando Okonkwo, l'eroe tragico di «Things Fall Apart», il romanzo di Chinua Achebe adattato dalla televisione nigeriana. La sua interpretazione, lodata fino alla BBC — che aveva inviato una delegazione per intervistarlo —, lo ha reso una star in tutto il continente. Poi ha inanellato ruoli di re, patriarchi e capi tradizionali in classici come «Igodo», «Billionaire's Club» o «Lionheart», il primo film originale nigeriano di Netflix nel 2018. Nel 2003 la Nigeria lo ha nominato Membro dell'Ordine del Niger (MON).</p>",
+    "<blockquote>«Ho visto immagini di celebrità che regalano tonnellate di soldi alla nostra famiglia. Sono bugie. Sono immagini IA. Non abbiamo ricevuto un centesimo da nessuno.» — Linc Edochie, figlio di Pete Edochie, in un video pubblicato domenica 29 novembre 2026</blockquote>",
+    "<h2>500 milioni di naira da Tinubu, 100 milioni da Wizkid: è tutto falso</h2>",
+    "<p>Quattro giorni dopo la morte del padre, Linc Edochie ha dovuto rompere il silenzio. Dal 27 novembre 2026, immagini virali pretendono di mostrare il cantante Wizkid mentre offre 100 milioni di naira alla famiglia, e il presidente Bola Tinubu 500 milioni. Il sito di fact-checking FactWatch Nigeria ha esaminato entrambe le immagini sabato 28 novembre 2026: tre strumenti di rilevamento — DeepAI, Sight Engine e ZeroGPT — le hanno segnalate come generate dall'intelligenza artificiale, e né la presidenza né Wizkid hanno mai annunciato una donazione del genere. Il presidente Tinubu ha sì presentato le sue condoglianze alla famiglia, senza parlare di soldi. Linc Edochie lo ha confermato nel suo video, girato in auto: la famiglia ha ricevuto solo visite di condoglianze, le consultazioni per il funerale non sono ancora iniziate e non è stata fissata alcuna data per la sepoltura.</p>",
+    "<p>Gli omaggi, intanto, arrivano da tutto il mondo. La star Genevieve Nnaji ha salutato su X «un vero leone» del cinema africano, l'attrice Patience Ozokwor ha detto a BBC News Pidgin che era «un padre» per tutti quelli che raccontano storie, e il presidente Tinubu ha reso omaggio a uno degli attori più affermati del Paese. Suo figlio maggiore Leo ha detto alla BBC che suo padre, che lottava contro il cancro da sei anni dopo un'operazione all'estero, metteva al di sopra di tutto due valori: dire la verità e restare onesto. Pete Edochie lascia la moglie Josephine, sposata da oltre cinquant'anni, e sei figli, tra cui Yul e Linc, diventati attori come lui.</p>",
+    "<p><strong>Fonti:</strong> <a href='https://www.bellanaija.com/2026/11/pete-edochie-passes-away-at-79/'>BellaNaija</a> ; <a href='https://finwire.io/news/world-news/pete-edochie-how-nigerias-things-fall-apart-star-became-a-nollywood-legend'>BBC (necrologio)</a> ; <a href='https://www.kemifilani.ng/entertainment/pete-edochies-son-leo-reacts-to-reports-of-donations-from-celebrities'>Kemi Filani</a> ; <a href='https://inknewsmedia.com/2026/11/29/linc-edochie-debunks-viral-celebrity-donation-pictures-says-family-has-not-received-a-dime/'>Ink News Media</a> ; <a href='https://thefactwatch.com/2026/11/28/pete-edochie-wizkid-tinubu/'>FactWatch Nigeria</a>. Foto: Kelvin Jewel, licenza CC BY-SA 4.0, via Wikimedia Commons.</p>"
+   ],
+   "legende": "Pete Edochie, la leggenda di Nollywood, fotografato nel 2022. (Foto: Kelvin Jewel, CC BY-SA 4.0, via Wikimedia Commons)",
+   "tag": "Celebrità",
+   "titre": "Pete Edochie è morto a 79 anni — e suo figlio denuncia già le false immagini IA di donazioni delle star"
+  },
   "anthropic-ipo-record-813-milliards-une-semaine-apres": {
    "chapo": "980 milioni di azioni vendute a 83 dollari l'una, 81,3 miliardi raccolti, una valutazione di 1.500 miliardi: il creatore di Claude ha polverizzato il record di SpaceX e tiene il suo prezzo una settimana dopo il debutto al Nasdaq. L'intelligenza artificiale si è appena comprata Wall Street.",
    "corps": [
