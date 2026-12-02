@@ -1,0 +1,16 @@
+User-agent: *
+Allow: /
+
+# Googlebot & Google Discover
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-News
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+# Sitemap
+Sitemap: https://mazilepost.web.app/sitemap.xml
+Sitemap: https://mazilepost.web.app/news-sitemap.xml
