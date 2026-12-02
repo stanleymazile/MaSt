@@ -264,6 +264,22 @@
     <a class="logo" href="/" data-accueil aria-label="MaSt — retour à l'accueil">Ma<span>St</span></a>
     <p class="baseline">Ciné, Tech, IA &amp; Sport — l'actualité sélectionnée et décryptée chaque jour.</p>
     <div class="entete-actions">
+      <div class="langue-selecteur">
+        <button type="button" id="btn-langue" aria-label="Choisir la langue" aria-haspopup="true" aria-expanded="false" aria-controls="menu-langue">
+          <span aria-hidden="true">🌐</span>
+          <span id="btn-langue-code">FR</span>
+          <span class="langue-chevron" aria-hidden="true">▾</span>
+        </button>
+        <div id="menu-langue" role="menu" aria-label="Langues" hidden>
+          <button type="button" role="menuitemradio" aria-checked="true" class="actif" data-langue="fr"><span>Français</span><span class="langue-code">FR</span></button>
+          <button type="button" role="menuitemradio" aria-checked="false" data-langue="en"><span>English</span><span class="langue-code">EN</span></button>
+          <button type="button" role="menuitemradio" aria-checked="false" data-langue="es"><span>Español</span><span class="langue-code">ES</span></button>
+          <button type="button" role="menuitemradio" aria-checked="false" data-langue="pt"><span>Português</span><span class="langue-code">PT</span></button>
+          <button type="button" role="menuitemradio" aria-checked="false" data-langue="de"><span>Deutsch</span><span class="langue-code">DE</span></button>
+          <button type="button" role="menuitemradio" aria-checked="false" data-langue="it"><span>Italiano</span><span class="langue-code">IT</span></button>
+          <button type="button" role="menuitemradio" aria-checked="false" data-langue="ht"><span>Kreyòl Ayisyen</span><span class="langue-code">HT</span></button>
+        </div>
+      </div>
       <button type="button" id="btn-recherche" aria-label="Rechercher">🔍</button>
     </div>
   </div>

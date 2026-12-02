@@ -1,0 +1,11 @@
+{
+  "name": "mast-static",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "node server.cjs",
+    "start": "node server.cjs",
+    "build": "node -e \"const fs=require('fs');['index.html','styles.css','app.js'].forEach(f=>{if(!fs.existsSync(f))throw new Error('Missing '+f)});console.log('Static site verified.');\"",
+    "lint": "node --check app.js && node --check server.cjs"
+  }
+}

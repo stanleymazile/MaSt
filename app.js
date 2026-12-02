@@ -242,19 +242,62 @@
   });
   window.addEventListener('popstate', lireRoute);
 
-  /* ---------- Menu mobile & recherche ---------- */
+  /* ---------- Menu mobile, langue (sans traduction) & recherche ---------- */
   var btnMenu = $('#btn-menu');
   if (btnMenu) btnMenu.addEventListener('click', function () {
     var ouvert = document.body.classList.toggle('menu-ouvert');
     btnMenu.setAttribute('aria-expanded', ouvert ? 'true' : 'false');
   });
+
+  var btnLangue = $('#btn-langue');
+  var menuLangue = $('#menu-langue');
+  var codeLangueEl = $('#btn-langue-code');
+  var langueActuelle = lireJSON('mast-langue', 'fr');
+  function majLangueUI(code) {
+    langueActuelle = code;
+    if (codeLangueEl) codeLangueEl.textContent = code.toUpperCase();
+    $$('#menu-langue [data-langue]').forEach(function (item) {
+      var actif = item.getAttribute('data-langue') === code;
+      item.classList.toggle('actif', actif);
+      item.setAttribute('aria-checked', actif ? 'true' : 'false');
+    });
+  }
+  function fermerMenuLangue() {
+    if (!menuLangue || !btnLangue) return;
+    menuLangue.hidden = true;
+    btnLangue.setAttribute('aria-expanded', 'false');
+  }
+  if (btnLangue && menuLangue) {
+    majLangueUI(langueActuelle);
+    btnLangue.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var ouvrir = menuLangue.hidden;
+      menuLangue.hidden = !ouvrir;
+      btnLangue.setAttribute('aria-expanded', ouvrir ? 'true' : 'false');
+    });
+    menuLangue.addEventListener('click', function (e) {
+      var opt = e.target.closest('[data-langue]');
+      if (!opt) return;
+      var code = opt.getAttribute('data-langue');
+      ecrireJSON('mast-langue', code);
+      majLangueUI(code);
+      fermerMenuLangue();
+    });
+    document.addEventListener('click', function (e) {
+      if (!e.target.closest('.langue-selecteur')) fermerMenuLangue();
+    });
+  }
+
   var btnRech = $('#btn-recherche');
   if (btnRech) btnRech.addEventListener('click', function () {
     afficherAccueil();
     if (champ) { champ.focus(); champ.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
   });
   document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape') document.body.classList.remove('menu-ouvert');
+    if (e.key === 'Escape') {
+      document.body.classList.remove('menu-ouvert');
+      fermerMenuLangue();
+    }
   });
 
   /* ---------- Fil d'info (titres défilants) ---------- */
