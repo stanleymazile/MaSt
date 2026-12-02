@@ -4,7 +4,24 @@
     "ignore": [
       "firebase.json",
       "**/.*",
-      "**/node_modules/**"
+      "**/node_modules/**",
+      "package.json",
+      "server.cjs",
+      "data/mast.db*"
+    ],
+    "redirects": [
+      { "source": "/rubrique/cine", "destination": "/cinema.html", "type": 301 },
+      { "source": "/rubrique/series", "destination": "/series.html", "type": 301 },
+      { "source": "/rubrique/tech", "destination": "/tech.html", "type": 301 },
+      { "source": "/rubrique/telephones", "destination": "/telephones.html", "type": 301 },
+      { "source": "/rubrique/ia", "destination": "/ia.html", "type": 301 },
+      { "source": "/rubrique/sport", "destination": "/sport.html", "type": 301 },
+      { "source": "/rubrique/streaming", "destination": "/streaming.html", "type": 301 },
+      { "source": "/rubrique/jeux", "destination": "/jeux.html", "type": 301 },
+      { "source": "/rubrique/business", "destination": "/business.html", "type": 301 },
+      { "source": "/rubrique/histoire", "destination": "/histoire.html", "type": 301 },
+      { "source": "/rubrique/insolite", "destination": "/insolite.html", "type": 301 },
+      { "source": "/auteur/stanley-mazile/**", "destination": "/auteur.html", "type": 301 }
     ],
     "headers": [
       {
@@ -27,12 +44,6 @@
             "value": "camera=(), microphone=(), geolocation=()"
           }
         ]
-      }
-    ],
-    "rewrites": [
-      {
-        "source": "**",
-        "destination": "/index.html"
       }
     ]
   }
