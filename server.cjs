@@ -282,8 +282,57 @@ const MIME_TYPES = {
   '.ico': 'image/x-icon',
 };
 
+const SECURITY_HEADERS = {
+  'X-Content-Type-Options': 'nosniff',
+  'Referrer-Policy': 'strict-origin-when-cross-origin',
+  'Permissions-Policy': 'camera=(), microphone=(), geolocation=()',
+  'X-DNS-Prefetch-Control': 'off',
+};
+
+const ALLOWED_LANGS = new Set([
+  'fr', 'en', 'es', 'pt', 'de', 'it', 'ht', 'ar', 'zh-CN', 'zh-TW',
+  'ja', 'ko', 'hi', 'ru', 'nl', 'pl', 'tr', 'sv', 'da', 'no', 'fi',
+  'el', 'cs', 'ro', 'uk', 'vi', 'th', 'id', 'ms', 'sw', 'he', 'fa',
+  'bn', 'ur', 'ta', 'te', 'mr', 'pa', 'tl', 'hu', 'bg', 'hr', 'sk',
+  'sl', 'sr', 'ca', 'eu', 'gl', 'et', 'lv', 'lt', 'sq', 'am', 'yo',
+  'ig', 'ha', 'zu', 'af'
+]);
+
+const ALLOWED_PUBLIC_EXTS = new Set([
+  '.html', '.css', '.js', '.json', '.xml', '.txt',
+  '.svg', '.png', '.jpg', '.jpeg', '.webp', '.ico'
+]);
+
+const BLOCKED_EXACT_PATHS = new Set([
+  'server.cjs', 'package.json', 'package-lock.json', 'bun.lock', 'bun.lockb',
+  'firebase.json', 'firebase-blueprint.json', 'firestore.rules',
+  'metadata.json', 'readme.md', 'walkthrough.md'
+]);
+
+const translateRateMap = new Map();
+function checkTranslateRateLimit(req) {
+  const fwd = String(req.headers['x-forwarded-for'] || '').split(',')[0].trim();
+  const ip = fwd || (req.socket && req.socket.remoteAddress) || 'unknown';
+  const now = Date.now();
+  const windowMs = 60 * 1000;
+  const maxReq = 80;
+  if (translateRateMap.size > 2000) translateRateMap.clear();
+  const recent = (translateRateMap.get(ip) || []).filter((ts) => now - ts < windowMs);
+  if (recent.length >= maxReq) {
+    translateRateMap.set(ip, recent);
+    return false;
+  }
+  recent.push(now);
+  translateRateMap.set(ip, recent);
+  return true;
+}
+
 function sendJson(res, payload, statusCode = 200) {
-  res.writeHead(statusCode, { 'Content-Type': 'application/json; charset=utf-8' });
+  res.writeHead(statusCode, {
+    ...SECURITY_HEADERS,
+    'Content-Type': 'application/json; charset=utf-8',
+    'Cache-Control': 'no-store',
+  });
   res.end(JSON.stringify(payload));
 }
 
@@ -297,9 +346,10 @@ function loadJsonFallback() {
 
 function handleApi(req, res, pathname, searchParams) {
   if (pathname === '/api/articles') {
-    const category = (searchParams.get('category') || '').trim();
-    const sub = (searchParams.get('sub') || '').trim();
-    const q = (searchParams.get('q') || '').trim().toLowerCase();
+    if (req.method !== 'GET') return sendJson(res, { error: 'Method not allowed' }, 405);
+    const category = (searchParams.get('category') || '').trim().slice(0, 40);
+    const sub = (searchParams.get('sub') || '').trim().slice(0, 40);
+    const q = (searchParams.get('q') || '').trim().slice(0, 120).toLowerCase();
     const limit = Math.min(Math.max(parseInt(searchParams.get('limit') || '50', 10) || 50, 1), 100);
     const offset = Math.max(parseInt(searchParams.get('offset') || '0', 10) || 0, 0);
 
@@ -337,7 +387,9 @@ function handleApi(req, res, pathname, searchParams) {
   }
 
   if (pathname.startsWith('/api/articles/')) {
+    if (req.method !== 'GET') return sendJson(res, { error: 'Method not allowed' }, 405);
     const slug = pathname.slice('/api/articles/'.length).replace(/\/+$/, '');
+    if (!/^[a-z0-9-]+$/i.test(slug)) return sendJson(res, { error: 'Invalid slug' }, 400);
     if (db) {
       const row = db.prepare(`
         SELECT slug, url, canonical, title, chapo, category, category_label AS categoryLabel,
@@ -357,8 +409,9 @@ function handleApi(req, res, pathname, searchParams) {
   }
 
   if (pathname === '/api/telephones') {
-    const brand = (searchParams.get('brand') || '').trim().toLowerCase();
-    const q = (searchParams.get('q') || '').trim().toLowerCase();
+    if (req.method !== 'GET') return sendJson(res, { error: 'Method not allowed' }, 405);
+    const brand = (searchParams.get('brand') || '').trim().slice(0, 40).toLowerCase();
+    const q = (searchParams.get('q') || '').trim().slice(0, 120).toLowerCase();
     if (db) {
       const clauses = [];
       const params = [];
@@ -380,7 +433,9 @@ function handleApi(req, res, pathname, searchParams) {
   }
 
   if (pathname.startsWith('/api/telephones/')) {
+    if (req.method !== 'GET') return sendJson(res, { error: 'Method not allowed' }, 405);
     const slug = pathname.slice('/api/telephones/'.length).replace(/\/+$/, '');
+    if (!/^[a-z0-9-]+$/i.test(slug)) return sendJson(res, { error: 'Invalid slug' }, 400);
     if (db) {
       const row = db.prepare(`SELECT * FROM telephones WHERE slug = ?`).get(slug);
       if (!row) return sendJson(res, { error: 'Telephone not found' }, 404);
@@ -404,6 +459,7 @@ function handleApi(req, res, pathname, searchParams) {
   }
 
   if (pathname === '/api/stats') {
+    if (req.method !== 'GET') return sendJson(res, { error: 'Method not allowed' }, 405);
     if (db) {
       const articlesTotal = db.prepare('SELECT COUNT(*) AS count FROM articles').get().count;
       const telephonesTotal = db.prepare('SELECT COUNT(*) AS count FROM telephones').get().count;
@@ -415,10 +471,13 @@ function handleApi(req, res, pathname, searchParams) {
   }
 
   if (pathname === '/api/translate') {
+    if (!checkTranslateRateLimit(req)) {
+      return sendJson(res, { error: 'Too many requests' }, 429);
+    }
     if (req.method === 'GET') {
       const targetLang = (searchParams.get('tl') || '').trim();
-      const q = (searchParams.get('q') || '').trim();
-      if (!/^[a-zA-Z]{2,3}(-[a-zA-Z0-9]{2,4})?$/.test(targetLang) || !q) {
+      const q = (searchParams.get('q') || '').trim().slice(0, 2500);
+      if (!ALLOWED_LANGS.has(targetLang) || !q) {
         return sendJson(res, { error: 'Invalid parameters' }, 400);
       }
       return translateBatch([q], targetLang)
@@ -426,11 +485,17 @@ function handleApi(req, res, pathname, searchParams) {
         .catch(() => sendJson(res, { error: 'Translation failed' }, 502));
     }
     if (req.method === 'POST') {
+      const ct = String(req.headers['content-type'] || '').toLowerCase();
+      if (!ct.includes('application/json')) {
+        return sendJson(res, { error: 'Unsupported content type' }, 415);
+      }
       return readJsonBody(req)
         .then((body) => {
           const targetLang = String(body && body.targetLang || '').trim();
-          const texts = Array.isArray(body && body.texts) ? body.texts.slice(0, 80) : [];
-          if (!/^[a-zA-Z]{2,3}(-[a-zA-Z0-9]{2,4})?$/.test(targetLang)) {
+          const texts = Array.isArray(body && body.texts)
+            ? body.texts.slice(0, 40).map((t) => (typeof t === 'string' ? t.slice(0, 2500) : ''))
+            : [];
+          if (!ALLOWED_LANGS.has(targetLang)) {
             return sendJson(res, { error: 'Invalid targetLang' }, 400);
           }
           return translateBatch(texts, targetLang)
@@ -444,43 +509,99 @@ function handleApi(req, res, pathname, searchParams) {
   return sendJson(res, { error: 'Endpoint not found' }, 404);
 }
 
+function isBlockedStaticPath(cleanedRelPath) {
+  const lower = cleanedRelPath.toLowerCase();
+  if (BLOCKED_EXACT_PATHS.has(lower)) return true;
+  if (lower.startsWith('data/mast.db')) return true;
+  if (lower === 'node_modules' || lower.startsWith('node_modules/')) return true;
+  if (lower === 'workspace' || lower.startsWith('workspace/')) return true;
+  return false;
+}
+
 function safeResolve(baseDir, relPath) {
   const cleaned = relPath.replace(/^\/+/, '');
-  const resolved = path.resolve(baseDir, cleaned);
-  if (resolved !== baseDir && !resolved.startsWith(baseDir + path.sep)) {
+  if (!cleaned || cleaned.includes('\0')) return null;
+  const segments = cleaned.split('/').filter(Boolean);
+  if (segments.some((seg) => seg.startsWith('.') || seg === '..')) {
     return null;
   }
-  const segments = cleaned.split('/').filter(Boolean);
-  if (segments.some((seg) => seg.startsWith('.'))) {
+  if (isBlockedStaticPath(cleaned)) return null;
+  const resolved = path.resolve(baseDir, cleaned);
+  if (resolved !== baseDir && !resolved.startsWith(baseDir + path.sep)) {
     return null;
   }
   return resolved;
 }
 
-function sendFile(res, filePath, statusCode) {
-  const ext = path.extname(filePath).toLowerCase();
+function sendFile(res, baseDir, filePath, statusCode) {
+  let realFile;
+  try {
+    const realBase = fs.realpathSync(baseDir);
+    realFile = fs.realpathSync(filePath);
+    if (realFile !== realBase && !realFile.startsWith(realBase + path.sep)) {
+      res.writeHead(403, { ...SECURITY_HEADERS, 'Content-Type': 'text/plain; charset=utf-8' });
+      res.end('Forbidden');
+      return;
+    }
+  } catch {
+    res.writeHead(404, { ...SECURITY_HEADERS, 'Content-Type': 'text/plain; charset=utf-8' });
+    res.end('Not Found');
+    return;
+  }
+
+  const ext = path.extname(realFile).toLowerCase();
+  if (!ALLOWED_PUBLIC_EXTS.has(ext)) {
+    res.writeHead(403, { ...SECURITY_HEADERS, 'Content-Type': 'text/plain; charset=utf-8' });
+    res.end('Forbidden');
+    return;
+  }
   const contentType = MIME_TYPES[ext] || 'application/octet-stream';
-  fs.readFile(filePath, (err, data) => {
+  let cacheControl = 'public, max-age=86400, stale-while-revalidate=604800';
+  if (ext === '.html') cacheControl = 'no-cache';
+  else if (ext === '.xml' || ext === '.txt' || ext === '.json') cacheControl = 'public, max-age=3600, must-revalidate';
+
+  fs.readFile(realFile, (err, data) => {
     if (err) {
-      res.writeHead(500, { 'Content-Type': 'text/plain; charset=utf-8' });
+      res.writeHead(500, { ...SECURITY_HEADERS, 'Content-Type': 'text/plain; charset=utf-8' });
       res.end('Internal Server Error');
       return;
     }
-    res.writeHead(statusCode || 200, { 'Content-Type': contentType });
+    res.writeHead(statusCode || 200, { ...SECURITY_HEADERS, 'Content-Type': contentType, 'Cache-Control': cacheControl });
     res.end(data);
   });
 }
 
 const server = http.createServer((req, res) => {
-  const parsedUrl = new URL(req.url || '/', 'http://localhost');
-  const urlPath = decodeURIComponent(parsedUrl.pathname);
+  let parsedUrl;
+  let urlPath;
+  try {
+    parsedUrl = new URL(req.url || '/', 'http://localhost');
+    urlPath = decodeURIComponent(parsedUrl.pathname);
+  } catch {
+    res.writeHead(400, { ...SECURITY_HEADERS, 'Content-Type': 'text/plain; charset=utf-8' });
+    res.end('Bad Request');
+    return;
+  }
+
+  if (urlPath.includes('\0')) {
+    res.writeHead(400, { ...SECURITY_HEADERS, 'Content-Type': 'text/plain; charset=utf-8' });
+    res.end('Bad Request');
+    return;
+  }
 
   if (urlPath.startsWith('/api/')) {
     return handleApi(req, res, urlPath, parsedUrl.searchParams);
   }
 
-  if (urlPath === '/data/mast.db' || urlPath.startsWith('/data/mast.db-')) {
-    res.writeHead(403, { 'Content-Type': 'text/plain; charset=utf-8' });
+  if (req.method !== 'GET' && req.method !== 'HEAD') {
+    res.writeHead(405, { ...SECURITY_HEADERS, 'Content-Type': 'text/plain; charset=utf-8' });
+    res.end('Method Not Allowed');
+    return;
+  }
+
+  const lowerUrl = urlPath.toLowerCase();
+  if (isBlockedStaticPath(lowerUrl.replace(/^\/+/, ''))) {
+    res.writeHead(403, { ...SECURITY_HEADERS, 'Content-Type': 'text/plain; charset=utf-8' });
     res.end('Forbidden');
     return;
   }
@@ -492,32 +613,32 @@ const server = http.createServer((req, res) => {
   if (rootCandidate && fs.existsSync(rootCandidate)) {
     const stat = fs.statSync(rootCandidate);
     if (stat.isFile()) {
-      return sendFile(res, rootCandidate, 200);
+      return sendFile(res, ROOT, rootCandidate, 200);
     }
     if (stat.isDirectory()) {
       const dirIndex = path.join(rootCandidate, 'index.html');
       if (fs.existsSync(dirIndex) && fs.statSync(dirIndex).isFile()) {
-        return sendFile(res, dirIndex, 200);
+        return sendFile(res, ROOT, dirIndex, 200);
       }
     }
   }
 
   const htmlCandidate = safeResolve(ROOT, mapped.replace(/\/+$/, '') + '.html');
   if (htmlCandidate && fs.existsSync(htmlCandidate) && fs.statSync(htmlCandidate).isFile()) {
-    return sendFile(res, htmlCandidate, 200);
+    return sendFile(res, ROOT, htmlCandidate, 200);
   }
 
   const publicCandidate = safeResolve(PUBLIC_DIR, mapped);
   if (publicCandidate && fs.existsSync(publicCandidate) && fs.statSync(publicCandidate).isFile()) {
-    return sendFile(res, publicCandidate, 200);
+    return sendFile(res, PUBLIC_DIR, publicCandidate, 200);
   }
 
   const notFoundPage = path.join(ROOT, '404.html');
   if (fs.existsSync(notFoundPage)) {
-    return sendFile(res, notFoundPage, 404);
+    return sendFile(res, ROOT, notFoundPage, 404);
   }
 
-  res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' });
+  res.writeHead(404, { ...SECURITY_HEADERS, 'Content-Type': 'text/plain; charset=utf-8' });
   res.end('Not Found');
 });
 

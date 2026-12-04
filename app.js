@@ -15,9 +15,12 @@
   function ecrireJSON(cle, valeur) {
     try { localStorage.setItem(cle, JSON.stringify(valeur)); } catch (e) { /* stockage indisponible */ }
   }
-  var favoris = lireJSON('mast-favoris', []);
-  var notes = lireJSON('mast-notes', {});
-  var claps = lireJSON('mast-claps', {});
+  var favorisBrut = lireJSON('mast-favoris', []);
+  var favoris = Array.isArray(favorisBrut) ? favorisBrut : [];
+  var notesBrut = lireJSON('mast-notes', {});
+  var notes = (notesBrut && typeof notesBrut === 'object' && !Array.isArray(notesBrut)) ? notesBrut : {};
+  var clapsBrut = lireJSON('mast-claps', {});
+  var claps = (clapsBrut && typeof clapsBrut === 'object' && !Array.isArray(clapsBrut)) ? clapsBrut : {};
 
   /* ---------- Compatibilité anciens liens à ancre (#article-..., #telephone-...) ---------- */
   (function () {
@@ -521,9 +524,59 @@
     }
   };
 
-  /* ---------- État & cache de traduction ---------- */
-  var langueActuelle = lireJSON('mast-langue', 'fr');
-  if (!LANGUES_PAR_CODE[langueActuelle]) langueActuelle = 'fr';
+  /* ---------- Détection automatique & état de traduction ---------- */
+  function normaliserCodeLangue(brut) {
+    if (!brut || typeof brut !== 'string') return null;
+    var s = brut.trim().replace(/_/g, '-');
+    if (!s) return null;
+    if (LANGUES_PAR_CODE[s]) return s;
+    var lower = s.toLowerCase();
+    if (lower === 'zh-tw' || lower === 'zh-hant' || lower.indexOf('zh-hant-') === 0 || lower === 'zh-hk' || lower === 'zh-mo') {
+      return 'zh-TW';
+    }
+    if (lower === 'zh' || lower === 'zh-cn' || lower === 'zh-hans' || lower.indexOf('zh-hans-') === 0 || lower === 'zh-sg') {
+      return 'zh-CN';
+    }
+    if (lower === 'nb' || lower === 'nn') return 'no';
+    if (lower === 'fil') return 'tl';
+    if (lower === 'iw') return 'he';
+    if (lower === 'in') return 'id';
+    if (lower === 'jw') return 'id';
+    var base = lower.split('-')[0];
+    if (LANGUES_PAR_CODE[base]) return base;
+    return null;
+  }
+
+  function detecterLangueInitiale() {
+    try {
+      var params = new URLSearchParams(window.location.search);
+      var paramLang = normaliserCodeLangue(params.get('lang') || params.get('hl'));
+      if (paramLang) return paramLang;
+    } catch (e) { /* ignore URLSearchParams error */ }
+
+    try {
+      var sauvegarde = localStorage.getItem('mast-langue');
+      if (sauvegarde !== null) {
+        var parsed = JSON.parse(sauvegarde);
+        var codeSauve = normaliserCodeLangue(parsed);
+        if (codeSauve) return codeSauve;
+      }
+    } catch (e) { /* ignore localStorage error */ }
+
+    var langsNav = [];
+    if (Array.isArray(navigator.languages) && navigator.languages.length) {
+      langsNav = navigator.languages;
+    } else if (navigator.language || navigator.userLanguage) {
+      langsNav = [navigator.language || navigator.userLanguage];
+    }
+    for (var i = 0; i < langsNav.length; i++) {
+      var codeNav = normaliserCodeLangue(langsNav[i]);
+      if (codeNav) return codeNav;
+    }
+    return 'fr';
+  }
+
+  var langueActuelle = detecterLangueInitiale();
 
   var cachesLangues = {};
   var origTitle = document.title;
@@ -742,9 +795,9 @@
     });
   }
 
-  function traduireTexteNavigateur(texte, code) {
+  function appelGtx(q, code) {
     var urlGtx = 'https://translate.googleapis.com/translate_a/single?client=gtx&sl=fr&tl=' +
-      encodeURIComponent(code) + '&dt=t&q=' + encodeURIComponent(texte);
+      encodeURIComponent(code) + '&dt=t&q=' + encodeURIComponent(q);
     return fetch(urlGtx).then(function (r) {
       if (!r.ok) throw new Error('GTX ' + r.status);
       return r.json();
@@ -754,37 +807,97 @@
         if (joined && joined.trim()) return joined;
       }
       throw new Error('GTX empty');
-    }).catch(function () {
-      var chunks = scinderMorceaux(texte, 440);
-      return Promise.all(chunks.map(function (c) {
-        var urlMm = 'https://api.mymemory.translated.net/get?q=' + encodeURIComponent(c) +
-          '&langpair=' + encodeURIComponent('fr|' + code);
-        return fetch(urlMm).then(function (r) { return r.json(); }).then(function (d) {
-          if (d && d.responseStatus === 200 && d.responseData && d.responseData.translatedText) {
-            return d.responseData.translatedText;
-          }
-          return c;
-        });
-      })).then(function (arr) { return arr.join(' '); });
+    });
+  }
+
+  function appelMyMemory(texte, code) {
+    var chunks = scinderMorceaux(texte, 440);
+    return Promise.all(chunks.map(function (c) {
+      var urlMm = 'https://api.mymemory.translated.net/get?q=' + encodeURIComponent(c) +
+        '&langpair=' + encodeURIComponent('fr|' + code);
+      return fetch(urlMm).then(function (r) { return r.json(); }).then(function (d) {
+        if (d && d.responseStatus === 200 && d.responseData && d.responseData.translatedText) {
+          var tr = d.responseData.translatedText;
+          if (!/MYMEMORY WARNING|INVALID LANGUAGE PAIR/i.test(tr)) return tr;
+        }
+        return '';
+      });
+    })).then(function (arr) {
+      var res = arr.filter(Boolean).join(' ').trim();
+      return res || '';
+    });
+  }
+
+  function traduireTexteNavigateur(texte, code) {
+    return appelGtx(texte, code).catch(function () {
+      return appelMyMemory(texte, code);
     });
   }
 
   function traduireLotFallback(lot, code) {
     var out = {};
-    var idx = 0;
-    var workers = [];
-    var n = Math.min(4, lot.length);
-    function run() {
-      if (idx >= lot.length) return Promise.resolve();
-      var src = lot[idx++];
-      return traduireTexteNavigateur(src, code).then(function (res) {
-        if (res && res.trim()) out[src] = res;
-      }).catch(function () {
-        /* ignore erreur isolée */
-      }).then(run);
+    if (!lot.length) return Promise.resolve(out);
+
+    var sousLots = [];
+    var cur = [];
+    var curLen = 0;
+    for (var i = 0; i < lot.length; i++) {
+      var s = lot[i];
+      if (cur.length && (cur.length >= 10 || curLen + s.length > 1300)) {
+        sousLots.push(cur);
+        cur = [];
+        curLen = 0;
+      }
+      cur.push(s);
+      curLen += s.length + 8;
     }
-    for (var i = 0; i < n; i++) workers.push(run());
-    return Promise.all(workers).then(function () { return out; });
+    if (cur.length) sousLots.push(cur);
+
+    function traduireIndividuellement(items) {
+      var idx = 0;
+      var workers = [];
+      var n = Math.min(4, items.length);
+      function run() {
+        if (idx >= items.length) return Promise.resolve();
+        var src = items[idx++];
+        return traduireTexteNavigateur(src, code).then(function (res) {
+          if (res && res.trim()) out[src] = res;
+        }).catch(function () {
+          /* ignore erreur isolée */
+        }).then(run);
+      }
+      for (var w = 0; w < n; w++) workers.push(run());
+      return Promise.all(workers);
+    }
+
+    var pIdx = 0;
+    var pWorkers = [];
+    var pMax = Math.min(2, sousLots.length);
+    function runSousLot() {
+      if (pIdx >= sousLots.length) return Promise.resolve();
+      var groupe = sousLots[pIdx++];
+      if (groupe.length === 1) {
+        return traduireIndividuellement(groupe).then(runSousLot);
+      }
+      var sep = '\n94728193\n';
+      var payload = groupe.map(function (x) { return x.replace(/\r?\n+/g, ' '); }).join(sep);
+      return appelGtx(payload, code).then(function (joined) {
+        var parts = joined.split(/\s*94728193\s*/);
+        if (parts.length === groupe.length) {
+          for (var k = 0; k < groupe.length; k++) {
+            var val = (parts[k] || '').trim();
+            if (val) out[groupe[k]] = val;
+          }
+          return null;
+        }
+        return traduireIndividuellement(groupe);
+      }).catch(function () {
+        return traduireIndividuellement(groupe);
+      }).then(runSousLot);
+    }
+
+    for (var j = 0; j < pMax; j++) pWorkers.push(runSousLot());
+    return Promise.all(pWorkers).then(function () { return out; });
   }
 
   /* ---------- Favoris ---------- */
@@ -1085,36 +1198,50 @@
     }
 
     var backendDispo = true;
-    var chaine = Promise.resolve();
+    var lotIdx = 0;
 
-    lots.forEach(function (lot) {
-      chaine = chaine.then(function () {
-        if (monRun !== tradRunId) return;
-        var requete = backendDispo
-          ? traduireViaBackend(lot, code).catch(function () {
-              backendDispo = false;
-              return traduireLotFallback(lot, code);
-            })
-          : traduireLotFallback(lot, code);
+    function appliquerResultatLot(tradMap) {
+      if (monRun !== tradRunId) return;
+      var recues = {};
+      var cles = Object.keys(tradMap || {});
+      for (var c = 0; c < cles.length; c++) {
+        var k = cles[c];
+        if (tradMap[k] && tradMap[k] !== k) recues[k] = tradMap[k];
+      }
+      if (Object.keys(recues).length) {
+        sauvegarderCacheLangue(code, recues);
+        appliquerTraductionsDOM(code);
+        rafraichirContenusDynamiques();
+      }
+    }
 
-        return requete.then(function (tradMap) {
-          if (monRun !== tradRunId) return;
-          var recues = {};
-          var cles = Object.keys(tradMap || {});
-          for (var c = 0; c < cles.length; c++) {
-            var k = cles[c];
-            if (tradMap[k] && tradMap[k] !== k) recues[k] = tradMap[k];
-          }
-          if (Object.keys(recues).length) {
-            sauvegarderCacheLangue(code, recues);
-            appliquerTraductionsDOM(code);
-            rafraichirContenusDynamiques();
-          }
-        });
+    function traiterLot(lot) {
+      if (monRun !== tradRunId) return Promise.resolve();
+      if (!backendDispo) {
+        return traduireLotFallback(lot, code).then(appliquerResultatLot);
+      }
+      return traduireViaBackend(lot, code).then(function (tradMap) {
+        if (monRun !== tradRunId) return null;
+        appliquerResultatLot(tradMap);
+        var restants = lot.filter(function (s) { return !tradMap || !tradMap[s]; });
+        if (!restants.length) return null;
+        if (restants.length === lot.length) backendDispo = false;
+        return traduireLotFallback(restants, code).then(appliquerResultatLot);
+      }).catch(function () {
+        backendDispo = false;
+        return traduireLotFallback(lot, code).then(appliquerResultatLot);
       });
-    });
+    }
 
-    chaine.catch(function () { /* ignore */ }).then(function () {
+    var workersLot = [];
+    var maxConcurrent = Math.min(2, lots.length);
+    function suivantLot() {
+      if (monRun !== tradRunId || lotIdx >= lots.length) return Promise.resolve();
+      return traiterLot(lots[lotIdx++]).then(suivantLot);
+    }
+    for (var w = 0; w < maxConcurrent; w++) workersLot.push(suivantLot());
+
+    Promise.all(workersLot).catch(function () { /* ignore */ }).then(function () {
       if (monRun === tradRunId && btnLangue) {
         btnLangue.removeAttribute('aria-busy');
       }
@@ -1129,7 +1256,12 @@
 
   if (btnLangue && menuLangue) {
     construireMenuLangues();
-    traduirePage(langueActuelle);
+    if (langueActuelle !== 'fr') {
+      traduirePage(langueActuelle);
+    } else {
+      majLangueUI('fr');
+      majBoutonsFav();
+    }
 
     btnLangue.addEventListener('click', function (e) {
       e.stopPropagation();

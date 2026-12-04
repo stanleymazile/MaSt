@@ -3,9 +3,17 @@
     "public": ".",
     "ignore": [
       "firebase.json",
+      "firebase-blueprint.json",
+      "firestore.rules",
+      "metadata.json",
+      "README.md",
+      "walkthrough.md",
       "**/.*",
       "**/node_modules/**",
+      "workspace/**",
       "package.json",
+      "package-lock.json",
+      "bun.lock*",
       "server.cjs",
       "data/mast.db*"
     ],
@@ -42,6 +50,24 @@
           {
             "key": "Permissions-Policy",
             "value": "camera=(), microphone=(), geolocation=()"
+          }
+        ]
+      },
+      {
+        "source": "**/*.@(css|js|svg|png|jpg|jpeg|webp|ico)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=86400, stale-while-revalidate=604800"
+          }
+        ]
+      },
+      {
+        "source": "**/*.@(xml|txt)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=3600, must-revalidate"
           }
         ]
       }

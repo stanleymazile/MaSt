@@ -146,7 +146,7 @@ a, button, input, select, textarea { touch-action: manipulation; }
   color: var(--accent-clair); border-bottom-color: var(--accent-clair);
 }
 .fil-info {
-  display: flex; align-items: center; gap: 12px;
+  display: flex; align-items: center; gap: 12px; min-height: 40px;
   background: var(--fond-alt); border-bottom: 1px solid var(--bordure);
   padding: 8px 16px; max-width: 1180px; margin: 0 auto;
 }
@@ -249,6 +249,7 @@ main { padding-bottom: 56px; }
 .carte {
   background: var(--carte); border: 1px solid var(--bordure); border-radius: 12px;
   overflow: hidden; box-shadow: var(--ombre); display: flex; flex-direction: column;
+  content-visibility: auto; contain-intrinsic-size: auto 380px;
 }
 .carte-lien { text-decoration: none; color: inherit; display: block; flex: 1; }
 .carte img { width: 100%; aspect-ratio: 3/2; object-fit: cover; }
@@ -408,7 +409,10 @@ main { padding-bottom: 56px; }
 [hidden] { display: none !important; }
 
 /* ----- Pied de page ----- */
-footer { background: var(--noir); color: #e8e8e8; margin-top: 60px; }
+footer {
+  background: var(--noir); color: #e8e8e8; margin-top: 60px;
+  content-visibility: auto; contain-intrinsic-size: auto 260px;
+}
 .pied { display: grid; gap: 24px; padding-top: 34px; padding-bottom: 30px; }
 @media (min-width: 760px) { .pied { grid-template-columns: 1.4fr 1fr 1fr; } }
 footer h3 { color: var(--accent-clair); font-size: 14px; text-transform: uppercase; letter-spacing: 1px; }

@@ -1,16 +1,23 @@
 User-agent: *
 Allow: /
+Disallow: /api/
+Disallow: /data/mast.db
 
-# Googlebot & Google Discover
+# Googlebot, Discover, News, Images & AdSense
 User-agent: Googlebot
 Allow: /
+Disallow: /api/
 
 User-agent: Googlebot-News
 Allow: /
+Disallow: /api/
 
 User-agent: Googlebot-Image
 Allow: /
 
-# Sitemap
+User-agent: AdsBot-Google
+Allow: /
+
+# Sitemaps
 Sitemap: https://mazilepost.web.app/sitemap.xml
 Sitemap: https://mazilepost.web.app/news-sitemap.xml
